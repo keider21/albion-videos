@@ -93,9 +93,9 @@ const spc=(n,txt,cls,y,t,a='up')=>C(`<div class="sp"><img src="${SP(n)}"><div cl
 const SC=[
 [0,
  C(`<div class="tag">BUILD PVE · EN GRUPO</div>`,10,S(0)+0.05)+
- C(`<div class="h1">Limpia <span class="g">mazmorras</span> a toda <span class="r">velocidad</span></div>`,56,at(0,'mazmorras'),'stamp')+
+ C(`<div class="h1">Limpia <span class="g">mazmorras</span> a toda <span class="r">velocidad</span></div>`,56,S(0)+0.1,'stamp')+
  photo(H('mazmorra_oscura.jpg'),'MAZMORRAS EN GRUPO',40,190,300,180,at(0,'grupo'))+
- T(`<div class="chip ko" style="font-size:26px">🔥 Fuego</div>`,360,250,at(0,'velocidad'),'right')+
+ T(`<div class="chip ko" style="font-size:26px">🔥 Fuego</div>`,360,250,at(0,'velocidad'),'pop')+
  item(WEP,'Bastón ígneo','BLAZING STAFF',170,270,390,at(0,'baston'))],
 [1,
  C(`<div class="tag">Q · BURNING FIELD</div>`,10,S(1)+0.05)+
@@ -126,8 +126,9 @@ const SC=[
  C(`<div class="tag">BOTAS + CAPA</div>`,10,S(5)+0.05)+
  item('T4_SHOES_LEATHER_AVALON','Zapatos de tenacidad','BOTAS',130,140,60,at(5,'zapatos'))+
  item('T4_CAPEITEM_DEMON','Capa demoníaca','CAPA',130,400,60,at(5,'capa'))+
- spc('Blind_Spot','👻 Invisible y +60% velocidad','bl',290,at(5,'invisible'))+
- spc('Opening_to_Hell','🌋 Charco de lava bajo el enemigo','ko',380,at(5,'lava'))],
+ spc('Blind_Spot','👻 Invisible','bl',270,at(5,'blind'))+
+ C(`<div class="chip ok" style="font-size:24px">🏃 +60% velocidad</div>`,345,at(5,'sesenta'),'stamp')+
+ spc('Opening_to_Hell','🌋 Charco de lava bajo el enemigo','ko',420,at(5,'lava'))],
 [6,
  C(`<div class="tag">CONSUMIBLES</div>`,10,S(6)+0.05)+
  item('T8_MEAL_STEW','Estofado de res','+ DAÑO',150,140,90,at(6,'estofado'))+
@@ -135,9 +136,9 @@ const SC=[
  photo(H('mazmorra_oscura.jpg'),'',90,340,360,160,at(6,'dano'))],
 [7,
  C(`<div class="tag">EL COMBO</div>`,0,S(7)+0.05)+
- `<div class="e" data-t="${S(7)+0.3}" data-a="up" style="left:6px;top:60px;width:528px;display:flex;gap:6px;justify-content:center;flex-wrap:wrap">
+ `<div class="e" data-t="${S(7)+0.05}" data-a="up" style="left:6px;top:60px;width:528px;display:flex;gap:6px;justify-content:center;flex-wrap:wrap">
   ${key('✨','RUNA',at(7,'magic'),SP('Magic_Rune'))}${key('👻','BLIND',at(7,'blind'),SP('Blind_Spot'))}${key('E','TORNADO',at(7,'tornado'),SP('Flame_Tornado'))}${key('Q','FIELD',at(7,'q'),SP('Burning_Field'))}${key('W','FLARE',at(7,'w'),SP('Raging_Flare'))}</div>`+
- C(`<div class="h2" style="font-size:30px">Runa · Blind · <span class="r">E</span> · <span class="g">Q</span> · <span class="p">W</span></div>`,220,S(7)+0.3)+
+ C(`<div class="h2" style="font-size:30px">Runa · Blind · <span class="r">E</span> · <span class="g">Q</span> · <span class="p">W</span></div>`,220,S(7)+0.05)+
  spc('Meditation','🧘 Al acabar: medita','bl',300,at(7,'medita'))+
  photo(H('dragon.jpg'),'',90,390,360,150,at(7,'remata'))],
 [8,
