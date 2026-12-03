@@ -34,7 +34,7 @@ html,body{width:540px;height:960px;overflow:hidden;background:#0b0a14;font-famil
 .pip{width:26px;height:26px;border-radius:50%;border:3px solid #7fe3a0;background:#1b1530}
 .pip.on{background:#7fe3a0;box-shadow:0 0 18px #7fe3a0}
 #sub{position:absolute;left:24px;right:24px;bottom:150px;text-align:center;font-weight:900;font-size:34px;line-height:1.2;color:#fff;text-shadow:0 3px 0 #000,0 0 18px rgba(0,0,0,.9);-webkit-text-stroke:1px #000}
-#sub span{display:inline-block;margin:0 7px}
+#sub span{display:inline-block;margin:0 10px}
 #sub .on{color:#f2b84b;transform:scale(1.12)}
 #sub .hl{color:#c9a6ff}
 #sub .on.hl{color:#ffd77a}
@@ -61,7 +61,7 @@ html,body{width:540px;height:960px;overflow:hidden;background:#0b0a14;font-famil
 #hpm{position:absolute;left:40%;top:-6px;bottom:-6px;width:4px;background:#ffd77a;box-shadow:0 0 12px #ffd77a}
 .dbar{width:58px;border-radius:8px 8px 0 0;background:linear-gradient(#c9a6ff,#6a3fc0);transform-origin:50% 100%}
 .dcol{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:220px;font-weight:900;font-size:16px;color:#e2d2ff}
-.key{height:124px}.key small{white-space:nowrap;font-size:8px;letter-spacing:0}
+.key{height:124px;min-width:74px;width:auto;padding:0 6px}.key small{white-space:nowrap;font-size:12px;letter-spacing:0}
 .sp{display:flex;align-items:center;gap:10px}.sp img{width:58px;height:58px;border-radius:50%}
 .zc{width:220px;height:96px;border-radius:16px;border:3px solid;background:rgba(14,10,28,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:900;box-shadow:0 10px 24px rgba(0,0,0,.5)}
 .zc b{font-size:17px;letter-spacing:2px}.zc span{font-size:30px;line-height:1}.zc small{font-size:14px;color:#e8e0ff}
@@ -120,7 +120,7 @@ const SC=[
  C(`<div class="chip gd" style="font-size:26px">🐢 −40% velocidad · 5 s</div>`,475,at(2,'cuarenta'),'stamp')],
 [3, C(`<div class="tag">E · TORMENTA FURIOSA</div>`,10,S(3)+0.05)+
  C(key('E','TORMENTA',at(3,'e'),SP('Raging_Storm')),60,at(3,'e'),'pop')+
- C(`<div id="storm" style="font-size:120px;line-height:1;filter:drop-shadow(0 0 30px #8fd0ff)">⛈️</div>`,200,at(3,'nube'),'pop')+
+ C(`<div id="storm" class="bigsp"><img src="${SP('Raging_Storm')}"><div>Nube de rayos</div></div>`,200,at(3,'nube'),'zoom')+
  C(`<div class="chip ko" style="font-size:24px">✋ Interrumpe cada hechizo</div>`,350,at(3,'interrumpe'),'stamp')+
  spc('Piercing_Arrows','Pasiva: − defensa por básico','ok',430,at(3,'pasiva'))],
 [4, C(`<div class="tag">CABEZA + PECHO</div>`,10,S(4)+0.05)+
@@ -136,7 +136,7 @@ const SC=[
  spc('Vanisher','👻 Poca vida: invisible','ko',390,at(5,'invisible'))],
 [6, C(`<div class="tag">CONSUMIBLES</div>`,10,S(6)+0.05)+
  item('T7_MEAL_OMELETTE','Tortilla de cerdo','− RECARGAS',150,140,90,at(6,'tortilla'))+
- item('T6_POTION_HEAL','Poción de curación mayor','',150,400,90,at(6,'pocion'))+
+ item('T6_POTION_HEAL','Poción de curación','MAYOR',150,380,90,at(6,'pocion'))+
  photo(H('dragon.jpg'),'',90,360,360,150,at(6,'tortilla'))],
 [7, C(`<div class="tag">¿DÓNDE IR?</div>`,10,S(7)+0.05)+
  C(`<div style="display:flex;gap:10px;flex-wrap:wrap;justify-content:center;width:500px"><div class="chip ok">✅ Mundo abierto</div><div class="chip ok">✅ Mazmorras corruptas</div><div class="chip ok">✅ Nieblas en solitario</div></div>`,60,at(7,'mundo'),'up')+

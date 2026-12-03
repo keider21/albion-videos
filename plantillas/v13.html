@@ -34,7 +34,7 @@ html,body{width:540px;height:960px;overflow:hidden;background:#0b0a14;font-famil
 .pip{width:26px;height:26px;border-radius:50%;border:3px solid #7fe3a0;background:#1b1530}
 .pip.on{background:#7fe3a0;box-shadow:0 0 18px #7fe3a0}
 #sub{position:absolute;left:24px;right:24px;bottom:150px;text-align:center;font-weight:900;font-size:34px;line-height:1.2;color:#fff;text-shadow:0 3px 0 #000,0 0 18px rgba(0,0,0,.9);-webkit-text-stroke:1px #000}
-#sub span{display:inline-block;margin:0 7px}
+#sub span{display:inline-block;margin:0 10px}
 #sub .on{color:#f2b84b;transform:scale(1.12)}
 #sub .hl{color:#c9a6ff}
 #sub .on.hl{color:#ffd77a}
@@ -61,7 +61,7 @@ html,body{width:540px;height:960px;overflow:hidden;background:#0b0a14;font-famil
 #hpm{position:absolute;left:40%;top:-6px;bottom:-6px;width:4px;background:#ffd77a;box-shadow:0 0 12px #ffd77a}
 .dbar{width:58px;border-radius:8px 8px 0 0;background:linear-gradient(#c9a6ff,#6a3fc0);transform-origin:50% 100%}
 .dcol{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:220px;font-weight:900;font-size:16px;color:#e2d2ff}
-.key{height:124px}.key small{white-space:nowrap;font-size:8px;letter-spacing:0}
+.key{height:124px;min-width:74px;width:auto;padding:0 6px}.key small{white-space:nowrap;font-size:12px;letter-spacing:0}
 .sp{display:flex;align-items:center;gap:10px}.sp img{width:58px;height:58px;border-radius:50%}
 .zc{width:220px;height:96px;border-radius:16px;border:3px solid;background:rgba(14,10,28,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:900;box-shadow:0 10px 24px rgba(0,0,0,.5)}
 .zc b{font-size:17px;letter-spacing:2px}.zc span{font-size:30px;line-height:1}.zc small{font-size:14px;color:#e8e0ff}
@@ -142,7 +142,7 @@ const SC=[
  zone('roja','⚠️','Pierdes todo',40,150,at(7,'rojas'))+zone('negra','⚠️','Pierdes todo',280,150,at(7,'negras'))+
  C(`<div class="chip ok" style="font-size:24px">👥 Entra en grupo</div>`,275,at(7,'grupo'),'pop')+
  C(`<div class="chip ko" style="font-size:22px">Con equipo que puedas perder</div>`,345,at(7,'perder'),'pop')+
- photo(H('mapa_mundo.jpg'),'',90,420,360,150,at(7,'perder'))],
+ photo(H('mapa_mundo.jpg'),'',90,420,360,150,at(7,'quinientos'))],
 [8, C(`<div class="tag">EL COMBO</div>`,0,S(8)+0.05)+
  `<div class="e" data-t="${S(8)+0.05}" data-a="up" style="left:6px;top:60px;width:528px;display:flex;gap:8px;justify-content:center">
  ${key('Q','FRENA',at(8,'q'),SP('Frozen_Surge'))}${key('W','−RESIST.',at(8,'w'),SP('Frost_Lance'))}${key('E','KITEA',at(8,'mientras'),SP('Arctic_Volley'))}${key('🥾','SALTA',at(8,'salta'),SP('Raging_Blink'))}</div>`+
@@ -154,7 +154,7 @@ const BG={0:'pvp_grupo.jpg',1:'corr_04.jpeg',2:'corr_09.png',3:'pvp_combate.jpg'
 const HLWL=['baston','artico','ralentiza','grupos','pvp','caminos','avalon','q','ola','helada','veinte','w','lanza','hielo','doce','e','descarga','seis','furioso','capucha','asesino','purificacion','aturdido','tunica','magia','salvaje','miedo','escudo','zapatos','acechador','siete','capa','contrabandista','guiso','pocion','t4','t5','quinientos','rojas','negras','grupo','combo','manana','sigueme'];
 const SHAKE=[at(0,'baston'),at(2,'explota'),at(3,'seis')];
 const CUSTOM=t=>{const a=at(3,'seis');for(let i=0;i<6;i++){const p=document.getElementById('q'+i);if(p)p.classList.toggle('on',t>=a+0.25*i);}
- const w=Math.floor((t-at(5,'cambia'))/0.6)%3;for(let i=0;i<3;i++){const c=document.getElementById('wm'+i);if(c){c.style.transform=(t>=at(5,'cambia')&&i===w)?'scale(1.15)':'scale(1)';c.style.opacity=(t>=at(5,'cambia')&&i!==w)?0.55:1;}}};
+ const wt=[at(5,'miedo'),at(5,'escudo'),at(5,'fragmentos')];let w=-1;wt.forEach((x,i)=>{if(t>=x)w=i;});for(let i=0;i<3;i++){const c=document.getElementById('wm'+i);if(c){c.style.transform=(w===i)?'scale(1.15)':'scale(1)';c.style.opacity=(w>=0&&i!==w)?0.55:1;}}};
 
 const SE=SC.map((s,i)=>[i===0?0:(L[i].s-0.15), i===SC.length-1?TOTAL+1:(L[i+1].s-0.15)]);
 document.getElementById('scenes').innerHTML=SC.map((s,i)=>`<div class="sc" id="sc${i}">${s[1]}</div>`).join('');

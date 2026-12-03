@@ -34,7 +34,7 @@ html,body{width:540px;height:960px;overflow:hidden;background:#0b0a14;font-famil
 .pip{width:26px;height:26px;border-radius:50%;border:3px solid #7fe3a0;background:#1b1530}
 .pip.on{background:#7fe3a0;box-shadow:0 0 18px #7fe3a0}
 #sub{position:absolute;left:24px;right:24px;bottom:150px;text-align:center;font-weight:900;font-size:34px;line-height:1.2;color:#fff;text-shadow:0 3px 0 #000,0 0 18px rgba(0,0,0,.9);-webkit-text-stroke:1px #000}
-#sub span{display:inline-block;margin:0 7px}
+#sub span{display:inline-block;margin:0 10px}
 #sub .on{color:#f2b84b;transform:scale(1.12)}
 #sub .hl{color:#c9a6ff}
 #sub .on.hl{color:#ffd77a}
@@ -61,7 +61,7 @@ html,body{width:540px;height:960px;overflow:hidden;background:#0b0a14;font-famil
 #hpm{position:absolute;left:40%;top:-6px;bottom:-6px;width:4px;background:#ffd77a;box-shadow:0 0 12px #ffd77a}
 .dbar{width:58px;border-radius:8px 8px 0 0;background:linear-gradient(#c9a6ff,#6a3fc0);transform-origin:50% 100%}
 .dcol{display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:6px;height:220px;font-weight:900;font-size:16px;color:#e2d2ff}
-.key{height:124px}.key small{white-space:nowrap;font-size:8px;letter-spacing:0}
+.key{height:124px;min-width:74px;width:auto;padding:0 6px}.key small{white-space:nowrap;font-size:12px;letter-spacing:0}
 .sp{display:flex;align-items:center;gap:10px}.sp img{width:58px;height:58px;border-radius:50%}
 .zc{width:220px;height:96px;border-radius:16px;border:3px solid;background:rgba(14,10,28,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:900;box-shadow:0 10px 24px rgba(0,0,0,.5)}
 .zc b{font-size:17px;letter-spacing:2px}.zc span{font-size:30px;line-height:1}.zc small{font-size:14px;color:#e8e0ff}
@@ -147,9 +147,9 @@ const SC=[
  C(`<div class="chip ko" style="font-size:22px">Lleva equipo que puedas perder</div>`,450,at(7,'perder'),'pop')],
 [8, C(`<div class="tag">EL COMBO</div>`,0,S(8)+0.05)+
  `<div class="e" data-t="${S(8)+0.05}" data-a="up" style="left:6px;top:50px;width:528px;display:flex;gap:6px;justify-content:center;flex-wrap:wrap">
- ${key('1','EMBOSC.',at(8,'emboscada'),SP('Ambush'))}${key('2','SANDAL.',at(8,'sandalias'),SP('Defenseless_Rush'))}${key('W','CARRERA',at(8,'carrera'),SP('Dash'))}${key('🧪','VENENO',at(8,'pocion'))}${key('E','DESTRIP.',at(8,'destripar'),SP('Disembowel'))}</div>`+
+ ${key('R','EMBOSC.',at(8,'emboscada'),SP('Ambush'))}${key('F','SANDAL.',at(8,'sandalias'),SP('Defenseless_Rush'))}${key('W','CARRERA',at(8,'carrera'),SP('Dash'))}${key('','VENENO',at(8,'pocion'),I('T6_POTION_COOLDOWN'))}${key('E','DESTRIP.',at(8,'destripar'),SP('Disembowel'))}</div>`+
  spc('Purge','Si se pone un buff: Purga','ko',230,at(8,'buff'))+
- photo(H('pvp_combate.jpg'),'',90,320,360,190,at(8,'lava'))],
+ spc('Opening_to_Hell','Dentro de la lava (capa)','ok',320,at(8,'lava'))],
 [9, cta(9,[WEP,'T4_HEAD_CLOTH_HELL','T4_ARMOR_LEATHER_SET3','T4_SHOES_CLOTH_ROYAL','T4_CAPEITEM_DEMON','T8_MEAL_STEW_FISH','T6_POTION_COOLDOWN'])]
 ];
 const BG={0:'pvp_combate.jpg',1:'pvp_grupo.jpg',2:'corr_04.jpeg',3:'pvp_combate.jpg',4:'corr_10.png',5:'corr_07.jpeg',6:'mazmorra_oscura.jpg',7:'mapa_mundo.jpg',8:'pvp_grupo.jpg',9:'mapa_mundo.jpg'};
