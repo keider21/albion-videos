@@ -75,7 +75,7 @@ html,body{width:540px;height:960px;overflow:hidden;background:#0b0a14;font-famil
 <div class="brand">BUILD DEL DÍA · ALBION ONLINE</div>
 <div id="scenes"></div>
 </div>
-<div id="sub"></div>
+<div id="kit"><img src="ico/T4_2H_DUALSWORD.png"><img src="ico/T4_HEAD_CLOTH_HELL.png"><img src="ico/T4_ARMOR_LEATHER_SET1.png"><img src="ico/T4_SHOES_PLATE_SET1.png"><img src="ico/T4_CAPEITEM_FW_THETFORD.png"><img src="ico/T8_MEAL_STEW.png"><img src="ico/T6_POTION_HEAL.png"></div><div id="sub"></div><style>#kit{position:absolute;left:0;right:0;top:14px;display:flex;justify-content:center;gap:6px;opacity:0}#kit img{width:40px;height:40px;border-radius:9px;background:rgba(10,8,20,.75);border:2px solid rgba(255,255,255,.35)}.brand{top:60px!important;font-size:11px!important}</style>
 <div class="bar" id="bar"></div>
 <div id="flash"></div>
 <script>
@@ -142,7 +142,7 @@ window.render=function(t){
    const bx=e.querySelector('.box');if(bx&&p>1)bx.style.transform=`translateY(${Math.sin(t*2.2+ +e.dataset.t)*4}px)`;});
   el.querySelectorAll('.key').forEach(k=>k.classList.toggle('on',t>=+k.dataset.k));
  });
- CUSTOM(t);
+ CUSTOM(t);{const k=document.getElementById('kit');const a=cl((t-0.8)/0.4),b=cl((SE[SC.length-1][0]-t)/0.3);k.style.opacity=Math.min(a,b);}
  let punch=0;for(const e of EV.concat(KEYEV)){const x=t-e;if(x>=0&&x<0.35)punch=Math.max(punch,(1-x/0.35)*0.035);}
  let sx=0,sy=0;for(const e of SHAKE){const x=t-e;if(x>=0&&x<0.4){const k=(1-x/0.4)*9;sx+=Math.sin(t*90)*k;sy+=Math.cos(t*77)*k;}}
  document.getElementById('cam').style.transform=`translate(${sx}px,${sy}px) scale(${1+punch+0.02*Math.sin(t/3)})`;
