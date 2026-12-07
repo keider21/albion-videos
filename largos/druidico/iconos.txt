@@ -29,7 +29,7 @@ SPELL:Brambleseed
 SPELL:Calmness
 SPELL:Cleanse Heal
 SPELL:Inferno Shield
-SPELL:Nature Resilience
+SPELL:Protection of Nature
 SPELL:Rejuvenating Sprint
 SPELL:Rejuvenation
 SPELL:Revitalize
