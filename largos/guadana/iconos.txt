@@ -31,7 +31,6 @@ SPELL:Deep Cuts
 SPELL:Electric Field
 SPELL:Energizing Shield
 SPELL:Energy Reserve
-SPELL:Life Leech
 SPELL:Life Steal Aura
 SPELL:Mist Cloud
 SPELL:Premonition

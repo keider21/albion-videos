@@ -1,0 +1,4 @@
+largos/*/lin/
+largos/*/parts/
+largos/*/*.wav
+__pycache__/

@@ -86,7 +86,7 @@ SCENES={
 'pve8':C(R(chip('Mazmorras en solitario','gd',kw='mazmorras',a='up'),chip('Mundo abierto','gd',kw='mundo',a='up')),R(zone('azul',OK,'Nivel 4-5',kw='azules'),zone('amarilla',OK,'Nivel 4-5',kw='amarillas'))),
 'esc0':C(big('VARIANTE 3',kw='variante'),chip('Escape · Nieblas en solitario','bl',kw='escape',fs=22),big2('Moverte con <span class="b">poco riesgo</span>',kw='moverte',a='up')),
 'esc1':R(bigsp('Rending Rage','Q · INMOVILIZA',kw='furia'),bigsp('Battle Rush','W · CARRERA DE BATALLA',kw='carrera'),C(chip('Salto hacia delante','bl',kw='salto'),chip('Aterrizas junto a un enemigo: curas','ok',kw='aterrizas'))),
-'esc2':R(bigsp('Life Leech','PASIVA · DRENAR SANGRE',kw='drenar'),chip('Cada golpe roba vida','ok',kw='cada')),
+'esc2':R(item(WEP,'Drenar sangre','PASIVA',kw='drenar',size=120),chip('Cada golpe roba vida','ok',kw='cada')),
 'esc3':R(item('T8_HEAD_LEATHER_SET2','Capucha de cazador','CABEZA',kw='capucha'),C(spell('Retaliate','Contraataque','bl',kw='contraataque'),chip('+ resistencia','gd',kw='resistencia'),chip('Refleja daño','ko',kw='refleja'))),
 'esc4':R(item('T8_ARMOR_LEATHER_FEY','Chaqueta de caminanieblas','PECHO',kw='chaqueta'),C(spell('Mist Cloud','Nube de niebla','bl',kw='nube'),chip('Inmune a todo','ok',kw='inmune'))),
 'esc5':R(item('T8_SHOES_PLATE_SET1','Botas de soldado','BOTAS',kw='botas',size=95),item('T8_CAPEITEM_UNDEAD','Capa de muerto viviente','CAPA',kw='capa',size=95),C(spell('Rejuvenating Sprint','Sprint rejuvenecedor','bl',kw='sprint'),spell('Vanisher','Desvanecer: invisible','ok',kw='invisible'))),
@@ -108,6 +108,15 @@ def PG(title,items,note):return {'title':title,'items':items,'note':note}
 PANEL={
 'pvp':PG('PvP · HELLGATES',[[WEP,'ARMA'],['Rending Rage','Q',1],['Adrenaline Boost','W',1],['Bloody Reap','E',1],['T8_HEAD_CLOTH_SET1','CABEZA'],[ARM,'PECHO'],['T8_SHOES_PLATE_AVALON','BOTAS'],['T8_CAPEITEM_FW_MARTLOCK','CAPA'],['T8_MEAL_STEW','COMIDA'],['T7_POTION_STONESKIN','POCIÓN']],'Amarilla y roja con nivel 4-5<br>Negra: 6+'),
 'pve':PG('FAMA · PvE RÁPIDO',[[WEP,'ARMA'],['Rending Spin','Q',1],['Raging Blades','W',1],['Deep Cuts','PASIVA',1],['T8_HEAD_CLOTH_SET1','CABEZA'],['T8_ARMOR_LEATHER_MORGANA','PECHO'],['T8_SHOES_PLATE_SET1','BOTAS'],['T8_CAPEITEM_FW_THETFORD','CAPA'],['T8_MEAL_STEW_AVALON','COMIDA'],['T6_POTION_HEAL','POCIÓN']],'Azul y amarilla con nivel 4-5'),
-'esc':PG('ESCAPE · NIEBLAS',[[WEP,'ARMA'],['Rending Rage','Q',1],['Battle Rush','W',1],['Life Leech','PASIVA',1],['T8_HEAD_LEATHER_SET2','CABEZA'],['T8_ARMOR_LEATHER_FEY','PECHO'],['T8_SHOES_PLATE_SET1','BOTAS'],['T8_CAPEITEM_UNDEAD','CAPA'],['T7_MEAL_ROAST_FISH','COMIDA'],['T6_POTION_HEAL','POCIÓN']],'Nieblas y negra: 6+ para pelear<br>Nivel 4: solo recolectar'),
+'esc':PG('ESCAPE · NIEBLAS',[[WEP,'ARMA'],['Rending Rage','Q',1],['Battle Rush','W',1],['T8_HEAD_LEATHER_SET2','CABEZA'],['T8_ARMOR_LEATHER_FEY','PECHO'],['T8_SHOES_PLATE_SET1','BOTAS'],['T8_CAPEITEM_UNDEAD','CAPA'],['T7_MEAL_ROAST_FISH','COMIDA'],['T6_POTION_HEAL','POCIÓN']],'Nieblas y negra: 6+ para pelear<br>Nivel 4: solo recolectar'),
 'base':PG('LA GUADAÑA',[[WEP,'ARMA'],['Rending Rage','Q',1],['Adrenaline Boost','W',1],['Bloody Reap','E',1]],'Sangrado hasta 3 cargas<br>E: remata bajo 40 % de vida'),
 }
+MINI=dict(c1='#7a2410',c2='#2a0c06',g='rgba(255,120,40,.55)',top='3 BUILDS · PvP · FAMA · ESCAPE',weapon='T8_2H_SCYTHE_HELL',
+ left=[('SPELL_Bloody_Reap','REMATA','#ff7a3a'),('SPELL_Rending_Rage','INMOVILIZA','#ffd23f')],
+ right=[('SPELL_Life_Steal_Aura','CURA','#7ff0b0'),('SPELL_Mist_Cloud','ESCAPA','#6fc3ff')],
+ text='REMATA A <span>TODOS</span>',fs=136)
+PUB=dict(title='REMATA A TODOS 🪓 | Guadaña infernal: 3 Builds PvP, PvE y Escape | Albion Online',
+ desc='La Guadaña infernal remata a cualquiera por debajo del 40 % de vida. Te enseño 3 builds cambiando solo unas piezas (PvP en Hellgates, fama y PvE rápido, escape en nieblas), el combo exacto, los errores más comunes y contra qué armas ganas o pierdes.',
+ base='Cómo funciona la guadaña',pvp='PvP en Hellgates y mundo abierto',pve='Fama y PvE rápido',esc='Escape y nieblas',
+ fuentes='metabattle.com (Small Scale Infernal Scythe PvP, ZvZ), albionfreemarket.com (builds de hacha en PvE y nieblas, adaptadas a la guadaña)',
+ tags='#AlbionOnline #Albion #BuildAlbion #GuadañaInfernal #AlbionPvP #AlbionPvE #GuiaAlbion')
