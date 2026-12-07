@@ -1,0 +1,115 @@
+import sys,os
+sys.path.insert(0,os.path.join(os.path.dirname(os.path.abspath(__file__)),'..','motor'))
+from kit import *
+WEP='T8_2H_CLAYMORE'
+BRAND='ALBION ONLINE · CLAYMORE'
+LINES=[
+("hook1","La Claymore te da un daño explosivo: acumulas tres cargas heroicas y la Carga te hace inmune a todo mientras golpeas con el daño máximo."),
+("hook2","Te enseño tres builds para PvP en solitario, para Hellgates dos contra dos y para mazmorras corruptas, el combo, los errores y contra qué armas gana o pierde."),
+("base1","Primero, lo básico. Es una espada de dos manos con una mecánica: las cargas heroicas. Cada carga te sube la velocidad de ataque, hasta tres."),
+("base2","La Q, Golpe heroico: corres hacia el enemigo, ganas velocidad de movimiento y una carga heroica."),
+("base3","La W cambia según el combate. Corte separador agrieta el suelo en línea y inmoviliza. Ciclón de cuchillas gira atravesando enemigos. Y Voluntad férrea te da velocidad y defensa."),
+("base4","La E, Carga: te lanzas al enemigo, eres inmune a controles, debuffs y daño mientras cargas, y lo aturdes al impactar. Hace más daño cuantas más cargas heroicas tengas, hasta tres."),
+("base5","La pasiva Lucha heroica te da una carga extra cada pocos auto ataques."),
+("base6","Regla de oro: usa la Carga con tres cargas, salvo que el enemigo ya esté a punto de morir."),
+("pvp0","Variante uno: PvP en solitario, mundo abierto y nieblas. Esta es la build de explotar."),
+("pvp1","En el arma: Q Golpe heroico, W Corte separador, E Carga, y de pasiva, Lucha heroica."),
+("pvp2","En la cabeza, Hábito de diablo con Purga, que le quita los buffs al enemigo, y Agresión de pasiva."),
+("pvp3","En el pecho, Chaqueta de mercenario con Sed de sangre, que te cura con cada golpe, y Mente equilibrada."),
+("pvp4","En los pies, Botas de soldado con Sprint rejuvenecedor y Dureza. Y la capa de Thetford: tus auto ataques lanzan una cadena de relámpagos."),
+("pvp5","Comida: guiso de ternera. Poción: curación mayor."),
+("pvp6","El combo. Uno: Golpe heroico, tres veces, para llegar a tres cargas."),
+("pvp7","Dos: Corte separador para inmovilizarlo. Tres: Carga, con las tres cargas, para el daño máximo."),
+("pvp8","Si no hay tiempo, carga antes si ya está bajo de vida. No esperes por esperar."),
+("pvp9","Dónde usarla: mundo abierto, mazmorras corruptas, nieblas en solitario y profundidades, con equipo de nivel cuatro o cinco en zonas amarillas y rojas."),
+("pve0","Variante dos: Hellgates dos contra dos. Aquí tu compañero cura mientras tú entras."),
+("pve1","Cambias la W a Ciclón de cuchillas y la pasiva a Cortes profundos, que causan sangrado."),
+("pve2","Cabeza: Hábito de diablo. Pecho: Túnica de pureza, con Emisión energética. Pies: Sandalias de sectario con Suelo putrefacto."),
+("pve3","Capa de Thetford. Comida: guiso de ternera. Poción: fuego infernal mayor."),
+("pve4","El plan: construye tres cargas, obliga al enemigo a gastar sus defensas y entonces comprométete con la Carga mientras tu sanador te apoya."),
+("pve5","Ojo: el Ciclón de cuchillas puede consumir una carga heroica. Cuéntalas antes de cargar."),
+("pve6","Dónde: Hellgates dos contra dos, con nivel cuatro o cinco."),
+("esc0","Variante tres: mazmorras corruptas. Esta es para aguantar mejor y moverte."),
+("esc1","Q Golpe heroico, W Ciclón de cuchillas, E Carga, y de pasiva, Lucha heroica. Si necesitas correr, la W puede ser Voluntad férrea."),
+("esc2","Cabeza: Capucha de cazador. Pecho: Túnica de clérigo. Pies: Botas de soldado. Capa de Brecilien, que te da una barrera al usar tu primer hechizo."),
+("esc3","Comida: guiso de ternera. Poción: gigantismo mayor."),
+("esc4","Cuidado: la Carga te compromete hacia delante. Piensa tu salida antes de usarla en zonas rojas o negras."),
+("esc5","Dónde: mazmorras corruptas, y nieblas en solitario con nivel seis o más si quieres pelear."),
+("err1","Errores comunes. Primero: usar la Carga sin cargas heroicas y sin motivo."),
+("err2","Segundo: esperar a tener las tres cuando el enemigo ya está al alcance de la muerte."),
+("err3","Tercero: cargar contra una defensa grande sin forzarla antes."),
+("err4","Cuarto: usar siempre la misma W. Cámbiala según el rival, y no persigas una ráfaga fallida: reinicia."),
+("vs1","¿Y contra qué armas? Según los datos de duelos en solitario del último mes, a igual poder de objeto, la Claymore sufre contra el Martillo largo, la Lanza de trinidad, la Calavera maldita, la Lanza de garza y el Martillo de la tumba."),
+("vs2","Entre treinta y seis y cuarenta y un por ciento de victorias. Son armas largas que te frenan antes de que llegues."),
+("vs3","En cambio, es una de las armas que mejor gana al Bastón sagrado, hasta un setenta y tres por ciento, al Arco de Badon, a la Gran hacha, a la Ballesta, al Bastón druida y al Arco largo."),
+("vs4","Contra las que te ganan, no entres de frente: fuerza su defensa y entonces métete con la Carga."),
+("fin1","Resumen: si vas a empezar, la más barata es la de PvP en solitario, porque con piezas sencillas ya haces plata para pagar las otras dos."),
+("fin2","¿Qué arma quieres que analice así en el próximo vídeo largo? Déjamelo en los comentarios y suscríbete."),
+]
+SECTIONS=[list(s) for s in SECTIONS]
+for s in SECTIONS:
+    if s[0]=='pvp': s[1]='VARIANTE 1 · <b>PvP SOLO</b>'
+    if s[0]=='pve': s[1]='VARIANTE 2 · <b>HELLGATE 2v2</b>';s[5]='HELLGATE'
+    if s[0]=='esc': s[1]='VARIANTE 3 · <b>CORRUPTAS</b>';s[5]='CORRUPTAS'
+T='T8_'
+FIEND=T+'HEAD_CLOTH_HELL';MERC=T+'ARMOR_LEATHER_SET1';SOLD=T+'SHOES_PLATE_SET1';THET=T+'CAPEITEM_FW_THETFORD';PUR=T+'ARMOR_CLOTH_AVALON';CULT=T+'SHOES_CLOTH_MORGANA'
+HUNT=T+'HEAD_LEATHER_SET2';CLER=T+'ARMOR_CLOTH_SET2';BREC=T+'CAPEITEM_FW_BRECILIEN'
+SCENES={
+'hook1':R(C(item(WEP,'Claymore','ESPADA 2 MANOS',kw='claymore',size=150)),C(chip('3 cargas heroicas','gd',kw='tres'),chip('Carga: inmune a todo','ok',kw='inmune'),chip('Daño máximo','ko',kw='maximo'))),
+'hook2':C(big('<span class="g">3 BUILDS</span> completas',kw='tres'),R(chip('Solo','ko',kw='solitario'),chip('Hellgate 2v2','gd',kw='hellgates'),chip('Corruptas','bl',kw='corruptas'))),
+'base1':R(item(WEP,'Claymore','CARGAS HEROICAS',kw='espada',size=120),C(chip('Cada carga: + vel. de ataque','gd',kw='carga'),chip('Hasta 3 cargas','ko',kw='tres'))),
+'base2':R(bigsp('Heroic Strike','Q · GOLPE HEROICO',kw='golpe'),C(chip('Corres hacia el enemigo','ko',kw='corres'),chip('+ velocidad de movimiento','bl',kw='velocidad'),chip('+1 carga heroica','gd',kw='carga'))),
+'base3':R(bigsp('Splitting Slash','CORTE SEPARADOR',kw='corte'),bigsp('Blade Cyclone','CICLÓN',kw='ciclon'),bigsp('Iron Will','VOLUNTAD FÉRREA',kw='voluntad')),
+'base4':R(bigsp('Charge','E · CARGA',kw='carga'),C(chip('Inmune a todo al cargar','ok',kw='inmune'),chip('Aturde al impactar','bl',kw='aturdes'),chip('+ cargas = + daño','ko',kw='cuantas'))),
+'base5':R(bigsp('Heroic Fighting','PASIVA · LUCHA HEROICA',kw='lucha'),chip('Carga extra cada pocos golpes','gd',kw='extra')),
+'base6':C(big('REGLA DE ORO',kw='regla'),chip('Carga con 3 cargas','ok',kw='carga',fs=22),chip('Antes si ya va a morir','gd',kw='salvo',fs=20)),
+'pvp0':C(big('VARIANTE 1',kw='variante'),chip('PvP en solitario · Mundo abierto y nieblas','ko',kw='pvp',fs=20),big2('La build de <span class="r">explotar</span>',kw='explotar',a='up')),
+'pvp1':R(bigsp('Heroic Strike','Q',kw='q'),bigsp('Splitting Slash','W',kw='w'),bigsp('Charge','E',kw='e'),bigsp('Heroic Fighting','PASIVA',kw='pasiva')),
+'pvp2':R(item(FIEND,'Hábito de diablo','CABEZA',kw='habito'),C(spell('Purge','Purga: quita buffs','ko',kw='purga'),spell('Aggression','Agresión','gd',kw='agresion'))),
+'pvp3':R(item(MERC,'Chaqueta de mercenario','PECHO',kw='chaqueta'),C(spell('Bloodlust','Sed de sangre','ok',kw='sed'),spell('Balanced Mind','Mente equilibrada','gd',kw='mente'))),
+'pvp4':R(item(SOLD,'Botas de soldado','BOTAS',kw='botas',size=95),item(THET,'Capa de Thetford','CAPA',kw='capa',size=95),C(spell('Rejuvenating Sprint','Sprint rejuvenecedor','bl',kw='sprint'),spell('Chain Lightning','Cadena de relámpagos','gd',kw='cadena'))),
+'pvp5':R(item('T8_MEAL_STEW','Guiso de ternera','COMIDA',kw='comida'),item('T6_POTION_HEAL','Poción de curación mayor','POCIÓN',kw='pocion')),
+'pvp6':C(big2('EL COMBO',kw='combo'),keys([('1','Heroic Strike','GOLPE','golpe'),('2','Heroic Strike','GOLPE',None),('3','Heroic Strike','GOLPE',None)],kw=''),chip('3 cargas heroicas','gd',kw='tres')),
+'pvp7':C(big2('EL COMBO',kw='dos'),keys([('4','Splitting Slash','CORTE','corte'),('5','Charge','CARGA','carga')],kw=''),chip('Daño máximo','ko',kw='maximo')),
+'pvp8':C(chip('Ya está bajo de vida','ko',kw='bajo',fs=22),chip('Carga antes, no esperes','ok',kw='carga',a='up')),
+'pvp9':C(R(zone('amarilla',OK,'Nivel 4-5',kw='amarillas'),zone('roja',OK,'Nivel 4-5',kw='rojas')),R(chip('Mundo abierto','ko',kw='mundo',a='up'),chip('Mazmorras corruptas','gd',kw='corruptas',a='up'),chip('Nieblas · Profundidades','bl',kw='nieblas',a='up'))),
+'pve0':C(big('VARIANTE 2',kw='variante'),chip('Hellgate 2v2','gd',kw='hellgates',fs=22),big2('Tú entras, tu compañero <span class="g">cura</span>',kw='compañero',a='up')),
+'pve1':R(bigsp('Blade Cyclone','W · CICLÓN DE CUCHILLAS',kw='ciclon'),bigsp('Deep Cuts','PASIVA · CORTES PROFUNDOS',kw='cortes'),chip('Sangrado','ko',kw='sangrado')),
+'pve2':R(item(FIEND,'Hábito de diablo','CABEZA',kw='habito',size=90),item(PUR,'Túnica de pureza','PECHO',kw='tunica',size=90),item(CULT,'Sandalias de sectario','BOTAS',kw='sandalias',size=90),C(spell('Energy Emission','Emisión energética','bl',kw='emision'),spell('Rotten Ground','Suelo putrefacto','ko',kw='suelo'))),
+'pve3':R(item(THET,'Capa de Thetford','CAPA',kw='capa',size=95),item('T8_MEAL_STEW','Guiso de ternera','COMIDA',kw='comida',size=95),item('T8_POTION_LAVA','Fuego infernal mayor','POCIÓN',kw='pocion',size=95)),
+'pve4':C(big2('EL PLAN',kw='plan'),keys([('1','Heroic Strike','3 CARGAS','construye'),('2','Purge','DEFENSAS','obliga'),('3','Charge','CARGA','carga')],kw=''),chip('Tu sanador te apoya','ok',kw='sanador',a='up')),
+'pve5':C(spell('Blade Cyclone','El Ciclón puede gastar una carga','gd',kw='ciclon'),chip('Cuenta tus cargas antes de cargar','ko',kw='cuentalas',fs=20)),
+'pve6':C(R(zone('amarilla',OK,'Nivel 4-5',kw='cuatro'),zone('roja',OK,'Nivel 4-5',kw='cuatro')),chip('Hellgates 2 vs 2','gd',kw='hellgates',a='up')),
+'esc0':C(big('VARIANTE 3',kw='variante'),chip('Mazmorras corruptas','bl',kw='corruptas',fs=22),big2('Aguantar y <span class="b">moverte</span>',kw='aguantar',a='up')),
+'esc1':R(bigsp('Heroic Strike','Q',kw='q'),bigsp('Blade Cyclone','W',kw='w'),bigsp('Charge','E',kw='e'),bigsp('Iron Will','W alt: CORRE',kw='voluntad')),
+'esc2':R(item(HUNT,'Capucha de cazador','CABEZA',kw='capucha',size=90),item(CLER,'Túnica de clérigo','PECHO',kw='tunica',size=90),item(SOLD,'Botas de soldado','BOTAS',kw='botas',size=90),item(BREC,'Capa de Brecilien','CAPA',kw='capa',size=90)),
+'esc3':R(item('T8_MEAL_STEW','Guiso de ternera','COMIDA',kw='comida'),item('T7_POTION_REVIVE','Poción de gigantismo mayor','POCIÓN',kw='pocion')),
+'esc4':C(spell('Charge','La Carga te compromete hacia delante','ko',kw='compromete'),chip('Piensa tu salida antes','gd',kw='salida',fs=22),R(zone('roja','!','Cuidado',kw='rojas'),zone('negra','!','Cuidado',kw='negras'))),
+'esc5':R(chip('Mazmorras corruptas','gd',kw='corruptas'),zone('negra','6+','Nieblas para pelear',kw='seis')),
+'err1':C(big('ERRORES <span class="r">COMUNES</span>',kw='errores'),chip('1 · Carga sin cargas heroicas','ko',kw='primero',a='up'),chip('Sin motivo','gd',kw='motivo',a='up')),
+'err2':C(chip('2 · Esperar las 3 cargas','ko',kw='segundo',fs=22),chip('Si ya va a morir, carga','ok',kw='muerte',a='up')),
+'err3':C(chip('3 · Cargar contra una defensa grande','ko',kw='tercero',fs=22),spell('Purge','Fuérzala antes','gd',kw='forzarla')),
+'err4':C(chip('4 · Siempre la misma W','ko',kw='cuarto',fs=22),chip('Cámbiala según el rival','gd',kw='cambiala',a='up'),chip('No persigas una ráfaga fallida','bl',kw='persigas',a='up')),
+'vs1':C(big2('¿Contra qué armas <span class="r">sufre</span>?',kw='armas'),chip('Duelos en solitario · último mes · igual poder de objeto · albionfreemarket.com','bl',kw='segun',fs=12,a='up'),R(vs('T8_2H_POLEHAMMER','Martillo largo','36-38 %','lose',kw='martillo'),vs('T8_2H_TRIDENT_UNDEAD','Lanza de trinidad','36-40 %','lose',kw='trinidad'),vs('T8_2H_SKULLORB_HELL','Calavera maldita','40 %','lose',kw='calavera'),vs('T8_MAIN_SPEAR_KEEPER','Lanza de garza','37 %','lose',kw='garza'),vs('T8_2H_HAMMER_UNDEAD','Martillo de la tumba','38-41 %','lose',kw='tumba'),nw=True)),
+'vs2':C(R(chip('Armas largas','ko',kw='largas'),chip('Te frenan antes de llegar','ko',kw='frenan'),chip('36 - 41 % de victorias','gd',kw='cuarenta'))),
+'vs3':C(big2('Le <span class="v">gana</span> a...',kw='cambio'),R(vs('T8_MAIN_HOLYSTAFF','Bastón sagrado','66-73 %','win',kw='sagrado'),vs('T8_2H_BOW_KEEPER','Arco de Badon','69 %','win',kw='badon'),vs('T8_2H_AXE','Gran hacha','68 %','win',kw='gran'),vs('T8_2H_CROSSBOW','Ballesta','66 %','win',kw='ballesta'),vs('T8_MAIN_NATURESTAFF_KEEPER','Bastón druida','65 %','win',kw='druida'),vs('T8_2H_LONGBOW','Arco largo','66 %','win',kw='arco'),nw=True)),
+'vs4':C(chip('No entres de frente','ko',kw='entres',fs=24),chip('Fuerza su defensa','gd',kw='fuerza',a='up'),bigsp('Charge','Y ENTONCES, CARGA',kw='metes')),
+'fin1':C(big('La más barata: <span class="g">PvP SOLO</span>',kw='barata',c='big2'),R(item(MERC,'','',kw='piezas',size=80),item(SOLD,'','',kw='',size=80),item('T6_POTION_HEAL','','',kw='',size=80)),chip('Haces plata para las otras dos','ok',kw='plata',a='up')),
+'fin2':C(big2('¿Qué arma <span class="g">analizo</span> después?',kw='arma'),chip('Déjalo en los comentarios','gd',kw='comentarios',fs=22,a='up'),chip('Suscríbete','ko',kw='suscribete',fs=24)),
+}
+def PG(title,items,note):return {'title':title,'items':items,'note':note}
+PANEL={
+'pvp':PG('PvP SOLO',[[WEP,'ARMA'],['Heroic Strike','Q',1],['Splitting Slash','W',1],['Charge','E',1],[FIEND,'CABEZA'],[MERC,'PECHO'],[SOLD,'BOTAS'],[THET,'CAPA'],['T8_MEAL_STEW','COMIDA'],['T6_POTION_HEAL','POCIÓN']],'Amarilla y roja con nivel 4-5<br>Nieblas: 6+'),
+'pve':PG('HELLGATE 2v2',[[WEP,'ARMA'],['Heroic Strike','Q',1],['Blade Cyclone','W',1],['Deep Cuts','PASIVA',1],[FIEND,'CABEZA'],[PUR,'PECHO'],[CULT,'BOTAS'],[THET,'CAPA'],['T8_MEAL_STEW','COMIDA'],['T8_POTION_LAVA','POCIÓN']],'Hellgates 2v2 con nivel 4-5'),
+'esc':PG('MAZMORRAS CORRUPTAS',[[WEP,'ARMA'],['Heroic Strike','Q',1],['Blade Cyclone','W',1],['Heroic Fighting','PASIVA',1],[HUNT,'CABEZA'],[CLER,'PECHO'],[SOLD,'BOTAS'],[BREC,'CAPA'],['T8_MEAL_STEW','COMIDA'],['T7_POTION_REVIVE','POCIÓN']],'Corruptas con nivel 4-5<br>Piensa tu salida'),
+'base':PG('LA CLAYMORE',[[WEP,'ARMA'],['Heroic Strike','Q',1],['Splitting Slash','W',1],['Charge','E',1],['Heroic Fighting','PASIVA',1]],'Hasta 3 cargas heroicas<br>Carga: daño máximo con 3'),
+}
+MINI=dict(c1='#1a3a6a',c2='#08122a',g='rgba(80,150,255,.55)',top='3 BUILDS · SOLO · 2v2 · CORRUPTAS',weapon=WEP,
+ left=[('SPELL_Heroic_Strike','3 CARGAS','#6fc3ff'),('SPELL_Splitting_Slash','INMOVILIZA','#ffd23f')],
+ right=[('SPELL_Charge','CARGA','#ff6b6b'),('SPELL_Bloodlust','CURA','#7ff0b0')],
+ text='DAÑO <span>EXPLOSIVO</span>',fs=124)
+PUB=dict(title='DAÑO EXPLOSIVO ⚔️ | Claymore: 3 Builds PvP, Hellgate y Corruptas | Albion Online',
+ desc='La Claymore acumula tres cargas heroicas y la Carga te hace inmune a todo mientras golpeas con el daño máximo. Te enseño 3 builds (PvP en solitario, Hellgate 2v2 y mazmorras corruptas), el combo, los errores más comunes y contra qué armas ganas o pierdes.',
+ base='Cómo funciona la Claymore',pvp='PvP en solitario',pve='Hellgate 2v2',esc='Mazmorras corruptas',
+ fuentes='metabattle.com (Claymore Solo PvP), heaven-guardian.com (guía de Claymore, 2026) y albionfreemarket.com (equipo más usado y matchups)',
+ tags='#AlbionOnline #Albion #BuildAlbion #Claymore #AlbionPvP #GuiaAlbion #Espada')
