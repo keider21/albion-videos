@@ -1,0 +1,220 @@
+<!doctype html>
+<html><head><meta charset="utf-8">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{width:960px;height:540px;overflow:hidden;background:#07040a;font-family:Inter,'Segoe UI',sans-serif;color:#f3ead6}
+#cam{position:absolute;inset:0;transform-origin:40% 45%}
+#bg{position:absolute;inset:-40px;background:radial-gradient(circle at 40% 40%,#4a0d1c 0%,#22060f 45%,#07040a 80%)}
+.bgimg{position:absolute;inset:-30px;background-size:cover;background-position:center;opacity:0;filter:blur(5px) brightness(.32) saturate(1.2)}
+.dots{position:absolute;inset:0;background-image:radial-gradient(#5a1a2a 1px,transparent 1px);background-size:22px 22px;opacity:.28}
+.vig{position:absolute;inset:0;background:radial-gradient(ellipse at 40% 45%,transparent 45%,rgba(0,0,0,.7) 100%)}
+#moon{position:absolute;right:250px;top:-90px;width:260px;height:260px;border-radius:50%;background:radial-gradient(circle at 40% 40%,#ff6b6b,#b3122e 55%,#5a0616 80%);box-shadow:0 0 120px 30px rgba(220,30,60,.35);opacity:.22}
+#brand{position:absolute;top:14px;left:20px;font-size:11px;letter-spacing:3px;color:#d49aa6;font-weight:800}
+#sect{position:absolute;top:32px;left:20px;font-size:20px;font-weight:900;letter-spacing:1px;color:#fff;text-shadow:0 2px 10px #000}
+#sect b{color:#ff5a77}
+.sc{position:absolute;left:20px;width:660px;top:70px;height:360px;opacity:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px}
+.row{display:flex;gap:18px;justify-content:center;align-items:flex-start;flex-wrap:wrap}
+.col{display:flex;flex-direction:column;gap:8px;align-items:center}
+.e{opacity:0}
+.box{border-radius:18px;background:radial-gradient(circle,#4a1424 0%,#1e0810 70%);border:2px solid #c23a55;display:flex;align-items:center;justify-content:center;box-shadow:0 14px 34px rgba(0,0,0,.6)}
+.box img{display:block}
+.lab{margin-top:6px;font-weight:900;font-size:16px;white-space:nowrap;text-shadow:0 2px 8px #000;text-align:center}
+.sub{font-size:10px;color:#e0a5b2;letter-spacing:2px;font-weight:800;margin-top:2px;white-space:nowrap;text-align:center}
+.chip{padding:7px 14px;border-radius:11px;font-weight:900;font-size:17px;white-space:nowrap;box-shadow:0 8px 20px rgba(0,0,0,.45)}
+.ok{background:#173a2b;color:#7ff0b0;border:2px solid #2f7a55}.ko{background:#3e1b25;color:#ff8fa3;border:2px solid #84344a}.gd{background:#3a2c0c;color:#ffd77a;border:2px solid #8a6a1f}.bl{background:#11283d;color:#8fd0ff;border:2px solid #2d5f8a}
+.sp{display:flex;align-items:center;gap:10px}.sp img{width:46px;height:46px;border-radius:50%;border:2px solid #ffb3c0;background:#2a0a14}
+.big{font-weight:900;font-size:40px;line-height:1.05;text-align:center;text-shadow:0 4px 18px rgba(0,0,0,.8);max-width:640px}
+.big2{font-weight:900;font-size:30px;line-height:1.1;text-align:center;text-shadow:0 4px 18px rgba(0,0,0,.8);max-width:640px}
+.r{color:#ff5a77}.g{color:#f2b84b}.b{color:#6fc3ff}.v{color:#7ff0b0}
+.key{min-width:76px;height:104px;padding:0 8px;border-radius:14px;background:#2a0a14;border:2px solid #c23a55;font-weight:900;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px}
+.key img{width:50px;height:50px;border-radius:50%}
+.key .L{font-size:22px;line-height:1}.key small{font-size:10px;color:#e0a5b2;white-space:nowrap}
+.key.on{background:#f2b84b;color:#1a1300;border-color:#ffe2a0;box-shadow:0 0 24px rgba(242,184,75,.7)}.key.on small{color:#4a3500}
+.pip{width:30px;height:30px;border-radius:50%;border:3px solid #ff5a77;background:#1e0810}
+.pip.on{background:#ff5a77;box-shadow:0 0 16px #ff5a77}
+.zc{width:170px;height:78px;border-radius:14px;border:3px solid;background:rgba(14,6,10,.85);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;font-weight:900}
+.zc b{font-size:14px;letter-spacing:2px}.zc span{font-size:22px;line-height:1}.zc small{font-size:12px;color:#eee}
+.bigsp img{width:120px;height:120px;border-radius:50%;border:4px solid #f2b84b;box-shadow:0 0 40px rgba(242,184,75,.55)}
+.bigsp{display:flex;flex-direction:column;align-items:center;gap:6px;font-weight:900;font-size:18px;letter-spacing:2px}
+.vsw{display:flex;flex-direction:column;align-items:center;width:76px}
+.vsw .box{width:72px;height:72px}.vsw .box img{width:68px}
+.vsw .n{font-size:11px;font-weight:900;text-align:center;margin-top:4px;line-height:1.1}
+.vsw .pc{font-size:13px;font-weight:900;margin-top:2px}
+.lose .box{border-color:#ff4f6e;background:radial-gradient(circle,#4a0f1c,#1e0810)}.lose .pc{color:#ff8fa3}
+.win .box{border-color:#3fd68a;background:radial-gradient(circle,#0f3a26,#081e12)}.win .pc{color:#7ff0b0}
+/* panel derecho */
+#panel{position:absolute;right:14px;top:14px;width:240px;bottom:96px;border-radius:16px;background:rgba(18,6,12,.78);border:2px solid rgba(255,90,119,.45);padding:10px;opacity:0;box-shadow:0 10px 30px rgba(0,0,0,.5)}
+#panel h3{font-size:12px;letter-spacing:2px;color:#ff8fa3;font-weight:900;text-align:center}
+#panel h4{font-size:15px;font-weight:900;text-align:center;margin:2px 0 8px}
+.pg{display:grid;grid-template-columns:repeat(4,1fr);gap:6px}
+.pg div{display:flex;flex-direction:column;align-items:center}
+.pg img{width:48px;height:48px;border-radius:9px;background:rgba(40,10,20,.9);border:2px solid rgba(255,255,255,.25)}
+.pg small{font-size:8px;font-weight:800;color:#e0a5b2;letter-spacing:1px;margin-top:2px}
+.pg img.s{border-radius:50%}
+.pnote{margin-top:8px;font-size:11px;line-height:1.3;color:#f3d6dc;font-weight:700;text-align:center}
+#sub{position:absolute;left:20px;width:680px;bottom:52px;text-align:center;font-weight:900;font-size:24px;line-height:1.2;color:#fff;text-shadow:0 3px 0 #000,0 0 14px rgba(0,0,0,.9);-webkit-text-stroke:.8px #000}
+#sub span{display:inline-block;margin:0 6px}
+#sub .on{color:#f2b84b;transform:scale(1.1)}
+#chap{position:absolute;left:20px;right:20px;bottom:14px;height:26px;display:flex;gap:4px}
+#chap div{flex:1;border-radius:6px;background:rgba(255,255,255,.08);position:relative;overflow:hidden;font-size:10px;font-weight:900;letter-spacing:1px;display:flex;align-items:center;justify-content:center;color:#c9a0aa}
+#chap div i{position:absolute;left:0;top:0;bottom:0;background:linear-gradient(90deg,#b3122e,#ff5a77);opacity:.55}
+#chap div span{position:relative}
+#chap div.cur{color:#fff}
+#flash{position:absolute;inset:0;background:#fff;opacity:0;pointer-events:none}
+</style></head><body>
+<div id="cam">
+<div id="bg"></div><div class="dots"></div><div id="moon"></div><div class="vig"></div>
+<div id="scenes"></div>
+</div>
+<div id="brand">ALBION ONLINE · GUÍA COMPLETA</div>
+<div id="sect"></div>
+<div id="panel"></div>
+<div id="sub"></div>
+<div id="chap"></div>
+<div id="flash"></div>
+<script>
+const CFG=window.CFG;
+const W=CFG.words, L=CFG.lines, TOTAL=CFG.total; window.TOTAL=TOTAL;
+const K={};L.forEach((l,i)=>K[l.k]=i);
+const norm=w=>w.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[.,:;¿?¡!"()]/g,'');
+const at=(k,kw,off=0.15)=>{const li=K[k];if(kw){const n=norm(kw);const w=W.find(w=>w.line===li&&norm(w.w).startsWith(n));if(w)return w.s;console.warn('kw',k,kw);}return L[li].s+off;};
+const I=n=>`ico/${n}.png`, SP=n=>`ico/SPELL_${n.replace(/ /g,'_')}.png`;
+// elementos: cada uno se muestra en t
+const E=(html,t,a='up')=>`<div class="e" data-t="${t}" data-a="${a}">${html}</div>`;
+const item=(id,name,sub,t,size=110)=>E(`<div class="col" style="gap:0"><div class="box" style="width:${size}px;height:${size}px"><img src="${I(id)}" style="width:${size*.95}px"></div>${name?`<div class="lab">${name}</div>`:''}${sub?`<div class="sub">${sub}</div>`:''}</div>`,t,'pop');
+const spell=(n,txt,cls,t)=>E(`<div class="sp"><img src="${SP(n)}"><div class="chip ${cls}">${txt}</div></div>`,t,'left');
+const chip=(txt,cls,t,a='stamp',fs=18)=>E(`<div class="chip ${cls}" style="font-size:${fs}px">${txt}</div>`,t,a);
+const big=(html,t,a='stamp',c='big')=>E(`<div class="${c}">${html}</div>`,t,a);
+const bigsp=(n,cap,t)=>E(`<div class="bigsp"><img src="${SP(n)}"><div>${cap}</div></div>`,t,'zoom');
+const key=(Lt,n,lab,t)=>`<div class="key" data-k="${t}"><img src="${SP(n)}"><span class="L">${Lt}</span><small>${lab}</small></div>`;
+const keys=(arr,t)=>E(`<div class="row" style="gap:8px">${arr.map(a=>key(...a)).join('')}</div>`,t,'up');
+const ZC={azul:'#4aa8ff',amarilla:'#ffd23f',roja:'#ff4f5e',negra:'#c9c9d6'};
+const zone=(z,mark,txt,t)=>E(`<div class="zc" style="border-color:${ZC[z]}"><b style="color:${ZC[z]}">ZONA ${z.toUpperCase()}</b><span>${mark}</span><small>${txt}</small></div>`,t,'pop');
+const pips=(id,n,t)=>E(`<div class="row" style="gap:12px">${[...Array(n)].map((_,i)=>`<div id="${id}${i}" class="pip"></div>`).join('')}</div>`,t,'up');
+const vs=(id,n,pc,cls,t)=>E(`<div class="vsw ${cls}"><div class="box"><img src="${I(id)}"></div><div class="n">${n}</div><div class="pc">${pc}</div></div>`,t,'pop');
+const R=(...a)=>`<div class="row">${a.join('')}</div>`;
+const C=(...a)=>`<div class="col">${a.join('')}</div>`;
+const WEP='T4_2H_SHAPESHIFTER_MORGANA', WEP8='T8_2H_SHAPESHIFTER_MORGANA';
+const OK='<span class="v">SÍ</span>', NO='<span class="r">NO</span>';
+
+// ===== escenas (una por línea) =====
+const S={
+hook1:R(C(item(WEP8,'Bastón de luna sangrienta','UN ARMA',at('hook1','sola'),150)),C(chip('Cazar jugadores','ko',at('hook1','cazar')),chip('Farmear fama','gd',at('hook1','farmear')),chip('Escapar en zona negra','bl',at('hook1','escapar')))),
+hook2:C(big('No subas <span class="r">5 ramas</span>',at('hook2','no')),big('1 ARMA = <span class="g">TODO</span>',at('hook2','ramas')+0.2,'stamp')),
+hook3:R(item(WEP,'Luna sangrienta','BASTÓN CAMBIAFORMAS',at('hook3','baston'),130),bigsp('Werewolf Transformation','HOMBRE LOBO',at('hook3','hombre')))+R(chip('PvP','ko',at('hook3','tres')),chip('Fama / PvE','gd',at('hook3','tres')+0.25),chip('Escape','bl',at('hook3','tres')+0.5)),
+hook4:C(big('¿Cuál es la <span class="g">más barata</span>?',at('hook4','barata'),'stamp','big2'),chip('Al final del vídeo','bl',at('hook4','final'),'up')),
+base1:R(item(WEP,'Forma humana','MAGIA',at('base1','humana'),120),C(chip('Cada golpe = 1 carga de cambio','gd',at('base1','carga'))))+pips('pa',5,at('base1','golpe')),
+base2:C(pips('pb',5,at('base2','acumular')),R(chip('Máx. 5 cargas','gd',at('base2','cinco')),chip('Duran 15 s','bl',at('base2','quince'))),chip('Montura = pierdes todas','ko',at('base2','montura'))),
+base3:R(bigsp('Werewolf Transformation','E · HOMBRE LOBO',at('base3','e')),C(chip('Hasta 20 s','gd',at('base3','veinte')),chip('Energía muy alta','bl',at('base3','energia')),chip('2 habilidades','ok',at('base3','dos')))),
+base4:R(bigsp('Tear Open','DESGARRAR',at('base4','desgarrar')),C(chip('Zarpazo en cono','ko',at('base4','zarpazo')),chip('Charco de sangre','ko',at('base4','charco')),chip('Te curas','ok',at('base4','curas')),chip('+40 % velocidad · 3 s','gd',at('base4','cuarenta')))),
+base5:R(bigsp('Rip Through','DESTROZA A TU PASO',at('base5','destroza')),C(chip('Necesita 2 cargas','gd',at('base5','necesita')),chip('Salto al enemigo','ko',at('base5','lanzas')),chip('Caes 3 m detrás','bl',at('base5','metros')))),
+base6:R(bigsp('Frenzied Slashes','TAJOS FRENÉTICOS',at('base6','auto')),C(chip('+10 % vel. ataque por golpe','gd',at('base6','diez')),chip('Hasta 5 veces','gd',at('base6','cinco')),chip('Menos de 40 % vida: robas vida','ok',at('base6','debajo')))),
+base7:C(big('REGLA DE ORO',at('base7','regla')),pips('pc',5,at('base7','tres')),R(chip('3 a 5 cargas','ok',at('base7','tres')),chip('Nunca con 0','ko',at('base7','nunca')))),
+pvp0:C(big('VARIANTE 1',at('pvp0','variante')),chip('PvP 1 contra 1 · Mundo abierto','ko',at('pvp0','uno'),'up',22),big('La build de <span class="r">cazar</span>',at('pvp0','cazar'),'up','big2')),
+pvp1:R(C(E(`<div class="row">${key('Q','Pulse Shock','CHOQUE',at('pvp1','q'))}</div>`,at('pvp1','q'),'pop')),bigsp('Pulse Shock','CHOQUE DE PULSOS',at('pvp1','choque')),C(chip('Onda en cono','ko',at('pvp1','onda')),chip('Baja resistencias','gd',at('pvp1','resistencias')),chip('Se acumula','bl',at('pvp1','acumula')))),
+pvp2:R(bigsp('Distortion','W · DISTORSIÓN',at('pvp2','w')),C(chip('Daño + ralentiza','ko',at('pvp2','nube'))))+R(spell('Innate Power','Pasiva: Poder innato','gd',at('pvp2','pasiva')),chip('Más cargas en forma humana','bl',at('pvp2','cargas'),'up')),
+pvp3:R(item('T4_HEAD_LEATHER_MORGANA','Capucha de acechador','CABEZA',at('pvp3','cabeza')),C(spell('Mortal Agony','Agonía mortal: + daño','ko',at('pvp3','agonia')),chip('Enemigo bajo de vida: - resistencia','gd',at('pvp3','bajo')),chip('La más usada en PvP (48-64 %)','bl',at('pvp3','mas')))),
+pvp4:R(item('T4_ARMOR_LEATHER_SET1','Chaqueta de mercenario','PECHO',at('pvp4','pecho')),C(spell('Bloodlust','Sed de sangre','ko',at('pvp4','sed')),chip('Te cura con cada golpe','ok',at('pvp4','cura')))),
+pvp5:R(item('T4_SHOES_PLATE_SET1','Botas de soldado','BOTAS',at('pvp5','botas')),C(spell('Rejuvenating Sprint','Sprint rejuvenecedor','bl',at('pvp5','sprint')),chip('Corres y te curas','ok',at('pvp5','correr')))),
+pvp6:R(item('T4_CAPEITEM_FW_CAERLEON','Capa de Caerleon','CAPA',at('pvp6','capa')),C(spell('Opportunist','Reinicia tu Q','gd',at('pvp6','reinicia')),E(`<div class="row" style="gap:8px">${key('Q','Pulse Shock','CHOQUE',at('pvp6','dos'))}${key('Q','Pulse Shock','CHOQUE',at('pvp6','dos')+0.5)}</div>`,at('pvp6','dos'),'up'),chip('Doble bajada de resistencias','ko',at('pvp6','doble')))),
+pvp7:R(item('T8_MEAL_STEW','Guiso de ternera','COMIDA',at('pvp7','comida')),item('T4_POTION_HEAL','Poción de curación','POCIÓN',at('pvp7','pocion'))),
+pvp8:C(big('EL COMBO',at('pvp8','combo'),'stamp','big2'),keys([['1','Distortion','DISTORSIÓN',at('pvp8','uno')],['2','Pulse Shock','CHOQUE',at('pvp8','dos')],['2','Pulse Shock','CHOQUE',at('pvp8','dos')+0.4],['3','Mortal Agony','AGONÍA',at('pvp8','tres')],['4','Werewolf Transformation','E LOBO',at('pvp9','cuatro')],['5','Rip Through','DESTROZA',at('pvp9','cinco')],['6','Tear Open','DESGARRAR',at('pvp9','seis')]],at('pvp8','combo'))),
+pvp9:C(big('EL COMBO',at('pvp9','cuatro')-0.3,'up','big2'),keys([['1','Distortion','DISTORSIÓN',0],['2','Pulse Shock','CHOQUE',0],['2','Pulse Shock','CHOQUE',0],['3','Mortal Agony','AGONÍA',0],['4','Werewolf Transformation','E LOBO',at('pvp9','cuatro')],['5','Rip Through','DESTROZA',at('pvp9','cinco')],['6','Tear Open','DESGARRAR',at('pvp9','seis')]],at('pvp9','cuatro')-0.3),chip('3+ cargas antes de la E','gd',at('pvp9','tres')),chip('Auto ataques sin parar','ko',at('pvp9','auto'))),
+pvp10:R(spell('Bloodlust','Bajo de vida: Sed de sangre','ok',at('pvp10','sed')),bigsp('Tear Open','PISA EL CHARCO',at('pvp10','pisa'))),
+pvp11:C(chip('Nivel 4-5','gd',at('pvp11','cuatro'),'stamp',22),R(zone('amarilla',OK,'Nivel 4-5',at('pvp11','amarillas')),zone('roja',OK,'Nivel 4-5',at('pvp11','rojas')),zone('negra','6+','Y nieblas',at('pvp11','negra')))),
+pve0:C(big('VARIANTE 2',at('pve0','variante')),chip('Fama · PvE rápido','gd',at('pve0','fama'),'up',22),big('Limpiar <span class="g">grupos</span> de monstruos',at('pve0','limpiar'),'up','big2')),
+pve1:R(bigsp('Reality Fissure','Q · FISURA DE REALIDAD',at('pve1','fisura')),C(chip('2 golpes en línea','ko',at('pve1','dos')),chip('Hasta 16 m','gd',at('pve1','dieciseis')),chip('Cargas a distancia','bl',at('pve1','cargas')))),
+pve2:R(bigsp('Positional Drift','W · DERIVA POSICIONAL',at('pve2','deriva')),C(chip('Arrastra hacia ti','ko',at('pve2','arrastran')),chip('Inmoviliza','gd',at('pve2','inmovilizan')),chip('Juntas el grupo','ok',at('pve2','juntas')))),
+pve3:R(bigsp('Altered Beast','PASIVA · BESTIA ALTERADA',at('pve3','bestia')),C(chip('+ vida máx. por carga','ok',at('pve3','vida')),chip('Más cargas = más aguante','gd',at('pve3','aguante')))),
+pve4:R(item('T4_HEAD_LEATHER_MORGANA','Acechador','SE QUEDA',at('pve4','capucha'),90),item('T4_ARMOR_LEATHER_HELL','Chaqueta de vándalo','PECHO',at('pve4','vandalo')),C(spell('Life Steal Aura','Aura de robo vital','ko',at('pve4','aura')),chip('Más enemigos = más cura','ok',at('pve4','cuantos')))),
+pve5:R(item('T4_ARMOR_LEATHER_SET1','Chaqueta de mercenario','ALTERNATIVA BARATA',at('pve5','mercenario')),chip('Justo de plata','gd',at('pve5','plata'))),
+pve6:R(item('T4_SHOES_PLATE_SET1','Botas de soldado','BOTAS',at('pve6','botas'),95),item('T4_CAPEITEM_FW_THETFORD','Capa de Thetford','CAPA',at('pve6','thetford')),C(spell('Chain Lightning','Cadena de relámpagos','bl',at('pve6','cadena')),chip('Salta entre enemigos','gd',at('pve6','salta')))),
+pve7:R(item('T7_MEAL_ROAST_FISH','Pargo asado','COMIDA',at('pve7','comida')),item('T4_POTION_HEAL','Poción de curación','POCIÓN',at('pve7','pocion'))),
+pve8:C(big('LA ROTACIÓN',at('pve8','rotacion'),'stamp','big2'),keys([['1','Positional Drift','DERIVA',at('pve8','deriva')],['2','Reality Fissure','FISURA',at('pve8','fisuras')],['2','Reality Fissure','FISURA',at('pve8','fisuras')+0.4],['3','Mortal Agony','AGONÍA',at('pve8','agonia')],['4','Werewolf Transformation','E LOBO',at('pve8','transformas')],['5','Life Steal Aura','AURA',at('pve8','aura')]],at('pve8','rotacion'))),
+pve9:C(spell('Life Steal Aura','No con la vida llena','ko',at('pve9','actives')),chip('Espera a ~70 % de vida','gd',at('pve9','setenta'),'stamp',24)),
+pve10:C(R(chip('Mazmorras en solitario','gd',at('pve10','mazmorras'),'up'),chip('Mundo abierto','gd',at('pve10','mundo'),'up')),R(zone('azul',OK,'Nivel 4-5',at('pve10','azules')),zone('amarilla',OK,'Nivel 4-5',at('pve10','amarillas')),zone('roja','!','Ten la variante 3',at('pve10','roja')))),
+esc0:C(big('VARIANTE 3',at('esc0','variante')),chip('Escape y recolección · Zona negra y nieblas','bl',at('esc0','escape'),'up',20),big('Moverte con <span class="b">poco riesgo</span>',at('esc0','moverte'),'up','big2')),
+esc1:R(bigsp('Unstable Projectile','Q · PROYECTIL INESTABLE',at('esc1','proyectil')),C(chip('Alcance 12 m','gd',at('esc1','doce')),chip('Sin tiempo de espera','ok',at('esc1','sin')),chip('Cargas desde lejos','bl',at('esc1','lejos')))),
+esc2:R(bigsp('Distortion','W · DISTORSIÓN',at('esc2','distorsion')),C(chip('Ralentiza al que te persigue','ko',at('esc2','ralentiza')),spell('Innate Power','Pasiva: Poder innato','gd',at('esc2','pasiva')))),
+esc3:R(item('T4_HEAD_LEATHER_SET1','Capucha de mercenario','CABEZA',at('esc3','capucha')),C(spell('Howl','Aullido','ko',at('esc3','aullido')),chip('Ralentiza','bl',at('esc3','ralentiza')),chip('- daño enemigo','gd',at('esc3','baja')),chip('Interrumpe hechizos','ko',at('esc3','interrumpe')))),
+esc4:R(item('T4_ARMOR_LEATHER_SET1','Chaqueta de mercenario','PECHO',at('esc4','pecho')),spell('Bloodlust','Sed de sangre','ok',at('esc4','sed'))),
+esc5:R(item('T4_SHOES_CLOTH_AVALON','Sandalias de pureza','LA CLAVE',at('esc5','sandalias'),130),C(spell('Hover','Flotar','bl',at('esc5','flotar')),chip('Inmune a inmovilizar','ok',at('esc5','inmunidad')),chip('Inmune a ralentizar','ok',at('esc5','ralentizaciones')),chip('Las botas más usadas','gd',at('esc5','mas')))),
+esc6:R(item('T4_CAPEITEM_KEEPER','Capa de guardián','CAPA',at('esc6','capa')),C(spell('Berserk','Berserker','ko',at('esc6','vida')),chip('Daño extra sin purga','gd',at('esc6','purgar')))),
+esc7:R(item('T7_MEAL_ROAST','Cerdo asado','COMIDA',at('esc7','comida')),item('T8_POTION_CLEANSE','Poción de invisibilidad','ÚLTIMA SALIDA',at('esc7','invisibilidad'))),
+esc8:C(big('CÓMO ESCAPAR',at('esc8','escapar'),'stamp','big2'),keys([['1','Howl','AULLIDO',at('esc8','aullido')],['2','Distortion','DISTORSIÓN',at('esc8','distorsion')],['3','Hover','FLOTAR',at('esc8','flotar')]],at('esc8','escapar'))),
+esc9:C(R(bigsp('Werewolf Transformation','TRANSFÓRMATE',at('esc9','transformate')),bigsp('Rip Through','SALTO ADELANTE',at('esc9','destroza')),bigsp('Tear Open','CHARCO +40 %',at('esc9','charco')))),
+esc10:C(chip('Montar a caballo = pierdes las cargas','ko',at('esc10','montas'),'stamp',22),pips('pd',5,at('esc10','recuerda')),chip('No montes en mitad de la pelea','gd',at('esc10','subas'),'up')),
+esc11:R(zone('negra','6+','Para pelear',at('esc11','negra')),zone('negra','4','Solo recolectar y huir',at('esc11','cuatro'))),
+err1:C(big('ERRORES <span class="r">COMUNES</span>',at('err1','errores')),R(chip('1 · Transformarte sin cargas','ko',at('err1','primero'),'up'),spell('Rip Through','Sin 2 cargas: no hay salto','gd',at('err1','sin')))),
+err2:C(chip('2 · Subirte a la montura','ko',at('err2','segundo'),'stamp',22),pips('pe',5,at('err2','segundo')),chip('Cargas perdidas','gd',at('err2','perderlas'),'up')),
+err3:C(chip('3 · El lobo es cuerpo a cuerpo','ko',at('err3','tercero'),'stamp',22),chip('Te ganan los que ralentizan y huyen','gd',at('err3','ralentizan'),'up'),spell('Distortion','Guarda Distorsión para cuando huyan','bl',at('err3','guarda'))),
+err4:C(chip('4 · Aturdimientos y silencios','ko',at('err4','cuarto'),'stamp',22),spell('Cleanse','¿Tiene Purificación?','gd',at('err4','purificacion')),chip('Espera a que lo gaste','ok',at('err4','espera'),'up')),
+err5:C(bigsp('Distortion','DISTORSIÓN',at('err5','distorsion')),chip('Su daño no se puede reflejar','ok',at('err5','reflejar'),'stamp',22)),
+vs1:C(big('¿Contra qué armas <span class="r">sufre</span>?',at('vs1','armas'),'stamp','big2'),E(`<div class="chip bl" style="font-size:12px">Duelos en solitario, último mes, igual poder de objeto · albionfreemarket.com</div>`,at('vs1','segun'),'up'),`<div class="row" style="gap:6px;flex-wrap:nowrap">`+[vs('T4_MAIN_DAGGER','Daga','38 %','lose',at('vs1','daga')),vs('T4_2H_BOW','Arco','39 %','lose',at('vs1','arco')),vs('T4_2H_DUALCROSSBOW_HELL','Lanzasaetas','39 %','lose',at('vs1','lanzasaetas')),vs('T4_2H_DUALSWORD','Dos espadas','37 %','lose',at('vs1','dos')),vs('T4_MAIN_SPEAR','Lanza','40 %','lose',at('vs1','lanza')),vs('T4_2H_QUARTERSTAFF_AVALON','Buscador de grial','32 %','lose',at('vs1','buscador')),vs('T4_2H_DOUBLEBLADEDSTAFF_CRYSTAL','Hoja doble fantasma','37 %','lose',at('vs1','hoja')),vs('T4_2H_HAMMER_UNDEAD','Martillo de la tumba','38 %','lose',at('vs1','martillo'))].join('')+`</div>`),
+vs2:C(R(chip('Rápidas','ko',at('vs2','rapidas')),chip('Te persiguen','ko',at('vs2','persiguen')),chip('Te controlan al transformarte','ko',at('vs2','controlan')))),
+vs3:C(big('Le <span class="v">gana</span> a...',at('vs3','gana'),'stamp','big2'),R(vs('T4_2H_BOW_AVALON','Perforador de niebla','59 %','win',at('vs3','perforador')),vs('T4_MAIN_NATURESTAFF','Bastón natural','59 %','win',at('vs3','baston'))),chip('Casi 6 de cada 10 duelos','ok',at('vs3','seis'),'up')),
+vs4:C(chip('No abras tú','ko',at('vs4','abras'),'stamp',24),chip('Espera a que gasten su control o su salto','gd',at('vs4','espera'),'up'),bigsp('Werewolf Transformation','Y ENTONCES, LOBO',at('vs4','transformate'))),
+fin1:C(big('La más barata: <span class="g">FAMA</span>',at('fin1','barata')),R(item('T4_ARMOR_LEATHER_SET1','','',at('fin1','piezas'),80),item('T4_SHOES_PLATE_SET1','','',at('fin1','piezas')+0.15,80),item('T4_POTION_HEAL','','',at('fin1','piezas')+0.3,80)),chip('Haces plata para las otras dos','ok',at('fin1','plata'),'up')),
+fin2:C(big('¿Qué arma <span class="g">analizo</span> después?',at('fin2','arma'),'stamp','big2'),chip('Déjalo en los comentarios','gd',at('fin2','comentarios'),'up',22),chip('Suscríbete','ko',at('fin2','suscribete'),'stamp',24)),
+};
+// secciones, fondo y panel
+const SECT=[['hook','INTRO','pvp_combate.jpg'],['base','CÓMO FUNCIONA','corr_07.jpeg'],['pvp','VARIANTE 1 · <b>PvP</b>','pvp_combate.jpg'],['pve','VARIANTE 2 · <b>FAMA / PvE</b>','mazmorra_oscura.jpg'],['esc','VARIANTE 3 · <b>ESCAPE</b>','mapa_mundo.jpg'],['err','ERRORES Y COUNTERS','pvp_grupo.jpg'],['vs','CONTRA QUÉ ARMAS','pvp_grupo.jpg'],['fin','RESUMEN','mapa_mundo.jpg']];
+const CHN=['INTRO','BASE','PVP','FAMA','ESCAPE','ERRORES','ARMAS','FIN'];
+const PG=(t,ids,note)=>`<h3>BUILD</h3><h4>${t}</h4><div class="pg">${ids.map(([id,lab,s])=>`<div><img class="${s?'s':''}" src="${s?SP(id):I(id)}"><small>${lab}</small></div>`).join('')}</div><div class="pnote">${note}</div>`;
+const PANEL={
+pvp:PG('PvP 1v1 · MUNDO ABIERTO',[[WEP,'ARMA'],['Pulse Shock','Q',1],['Distortion','W',1],['Innate Power','PASIVA',1],['T4_HEAD_LEATHER_MORGANA','CABEZA'],['T4_ARMOR_LEATHER_SET1','PECHO'],['T4_SHOES_PLATE_SET1','BOTAS'],['T4_CAPEITEM_FW_CAERLEON','CAPA'],['T8_MEAL_STEW','COMIDA'],['T4_POTION_HEAL','POCIÓN']],'Amarilla y roja con nivel 4-5<br>Negra y nieblas: 6+'),
+pve:PG('FAMA · PvE RÁPIDO',[[WEP,'ARMA'],['Reality Fissure','Q',1],['Positional Drift','W',1],['Altered Beast','PASIVA',1],['T4_HEAD_LEATHER_MORGANA','CABEZA'],['T4_ARMOR_LEATHER_HELL','PECHO'],['T4_SHOES_PLATE_SET1','BOTAS'],['T4_CAPEITEM_FW_THETFORD','CAPA'],['T7_MEAL_ROAST_FISH','COMIDA'],['T4_POTION_HEAL','POCIÓN']],'Azul y amarilla con nivel 4-5'),
+esc:PG('ESCAPE · ZONA NEGRA',[[WEP,'ARMA'],['Unstable Projectile','Q',1],['Distortion','W',1],['Innate Power','PASIVA',1],['T4_HEAD_LEATHER_SET1','CABEZA'],['T4_ARMOR_LEATHER_SET1','PECHO'],['T4_SHOES_CLOTH_AVALON','BOTAS'],['T4_CAPEITEM_KEEPER','CAPA'],['T7_MEAL_ROAST','COMIDA'],['T8_POTION_CLEANSE','POCIÓN']],'Negra y nieblas: 6+ para pelear<br>Nivel 4: solo recolectar'),
+base:PG('LOS DOS MODOS',[[WEP,'ARMA'],['Werewolf Transformation','E',1],['Tear Open','LOBO Q',1],['Rip Through','LOBO W',1],['Frenzied Slashes','PASIVA',1]],'Hasta 5 cargas · 15 s<br>Lobo hasta 20 s'),
+};
+// tiempos de escenas
+const KEYS=L.map(l=>l.k);
+const SE=KEYS.map((k,i)=>[i===0?0:L[i].s-0.2, i===KEYS.length-1?TOTAL+1:L[i+1].s-0.2]);
+document.getElementById('scenes').innerHTML=KEYS.map((k,i)=>`<div class="sc" id="sc${i}">${S[k]||''}</div>`).join('');
+KEYS.forEach((k,i)=>{const es=[...document.querySelectorAll('#sc'+i+' .e')];if(!es.length)return;const a=SE[i][0]+0.25;const m=Math.min(...es.map(e=>+e.dataset.t));if(m>a)es.filter(e=>+e.dataset.t===m).forEach(e=>e.dataset.t=a);});
+const secOf=k=>SECT.findIndex(s=>k.startsWith(s[0]));
+const SECS=SECT.map((s,j)=>{const idx=KEYS.map((k,i)=>[k,i]).filter(([k])=>secOf(k)===j).map(x=>x[1]);return {a:idx.length?SE[idx[0]][0]:0,b:idx.length?SE[idx[idx.length-1]][1]:0};});
+SECT.forEach((s,j)=>{const d=document.createElement('div');d.className='bgimg';d.id='bgs'+j;d.style.backgroundImage=`url("ref/${s[2]}")`;document.getElementById('bg').after(d);});
+document.getElementById('chap').innerHTML=CHN.map((n,j)=>`<div id="ch${j}"><i></i><span>${n}</span></div>`).join('');
+// subtítulos
+const CH=[];let cur=[];W.forEach((w,i)=>{cur.push(i);const nx=W[i+1];if(/[.,:;?!]$/.test(w.w)&&cur.length>=3||cur.length>=7||(nx&&nx.line!==w.line)){CH.push(cur);cur=[];}});if(cur.length)CH.push(cur);
+const cl=x=>Math.min(Math.max(x,0),1),ease=x=>1-Math.pow(1-cl(x),3),back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*Math.pow(x-1,3)+c*Math.pow(x-1,2);};
+const EV=[...document.querySelectorAll('.e')].map(e=>+e.dataset.t);
+const pipT={pa:[at('base1','golpe'),0.5],pb:[at('base2','acumular'),0.25],pc:[at('base7','tres'),0.3],pd:[-1],pe:[-1]};
+let lastPanel='';
+window.render=function(t){
+ KEYS.forEach((k,i)=>{const el=document.getElementById('sc'+i);const [a,b]=SE[i];
+  if(t<a-0.1||t>b+0.1){el.style.visibility='hidden';return;}el.style.visibility='visible';
+  el.style.opacity=Math.min(cl((t-a)/0.22),i===KEYS.length-1?1:cl((b-t)/0.2));
+  el.querySelectorAll('.e').forEach(e=>{const p=(t-+e.dataset.t)/0.4;const an=e.dataset.a;let tr='';
+   if(an==='pop')tr=`scale(${0.3+0.7*back(p)})`;else if(an==='stamp')tr=`scale(${p<1?2-1*back(p):1})`;
+   else if(an==='left')tr=`translateX(${(1-ease(p))*-120}px)`;else if(an==='zoom')tr=`scale(${0.8+0.2*ease(p)+0.04*cl((t-+e.dataset.t)/6)})`;
+   else tr=`translateY(${(1-ease(p))*30}px)`;
+   e.style.opacity=cl(p*1.6);e.style.transform=tr;});
+  el.querySelectorAll('.key').forEach(kk=>kk.classList.toggle('on',+kk.dataset.k>0&&t>=+kk.dataset.k));
+ });
+ // pips de cargas
+ for(const id in pipT){const [s,st]=pipT[id];for(let j=0;j<5;j++){const p=document.getElementById(id+j);if(!p)continue;let on;
+  if(id==='pd'||id==='pe'){const k=id==='pd'?'esc10':'err2';const lose=id==='pd'?at('esc10','pierdes'):at('err2','perderlas');on=t<lose;}else on=t>=s+st*j;
+  p.classList.toggle('on',on);}}
+ // sección
+ const si=SECS.findIndex(s=>t>=s.a&&t<s.b);const sj=si<0?SECT.length-1:si;
+ document.getElementById('sect').innerHTML=SECT[sj][1];
+ SECT.forEach((s,j)=>{const bg=document.getElementById('bgs'+j);const {a,b}=SECS[j];bg.style.opacity=Math.min(cl((t-a)/0.6),j===SECT.length-1?1:cl((b-t)/0.6));bg.style.transform=`scale(${1.04+0.06*cl((t-a)/Math.max(b-a,1))})`;});
+ SECT.forEach((s,j)=>{const c=document.getElementById('ch'+j);const {a,b}=SECS[j];c.querySelector('i').style.width=(100*cl((t-a)/(b-a)))+'%';c.classList.toggle('cur',j===sj);});
+ // panel
+ const pk=SECT[sj][0];const pn=document.getElementById('panel');
+ if(PANEL[pk]){if(lastPanel!==pk){pn.innerHTML=PANEL[pk];lastPanel=pk;}const {a,b}=SECS[sj];pn.style.opacity=Math.min(cl((t-a-0.5)/0.4),cl((b-t)/0.3));pn.style.transform=`translateX(${(1-ease((t-a-0.5)/0.5))*60}px)`;}
+ else pn.style.opacity=0;
+ // cámara
+ let punch=0;for(const e of EV){const x=t-e;if(x>=0&&x<0.3)punch=Math.max(punch,(1-x/0.3)*0.025);}
+ document.getElementById('cam').style.transform=`scale(${1+punch+0.015*Math.sin(t/3)})`;
+ let fl=0;SECS.forEach(({a})=>{const x=t-a;if(a>0&&x>=0&&x<0.2)fl=Math.max(fl,(1-x/0.2)*0.3);});document.getElementById('flash').style.opacity=fl;
+ document.getElementById('bg').style.transform=`scale(${1+0.03*Math.sin(t/6)})`;
+ document.getElementById('moon').style.transform=`translateY(${Math.sin(t/5)*8}px)`;
+ // subtítulo
+ let ci=-1;for(let i=0;i<CH.length;i++){if(t>=W[CH[i][0]].s-0.05)ci=i;}
+ const sb=document.getElementById('sub');
+ if(ci>=0&&t<=W[CH[ci][CH[ci].length-1]].e+0.6){sb.innerHTML=CH[ci].map(j=>`<span class="${t>=W[j].s&&t<W[j].e+0.05?'on':''}">${W[j].w}</span>`).join('');}else sb.innerHTML='';
+};
+</script></body></html>
