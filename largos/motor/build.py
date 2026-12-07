@@ -28,8 +28,16 @@ def check():
     open(f'{H}/iconos.txt','w').write('\n'.join(out)+'\n')
     import ao
     json.dump(ao.spell_map(sorted(sp_)),open(f'{H}/spell_sprites.json','w'),ensure_ascii=False)
-    miss=[x for x in out if not os.path.exists(f"{H}/ico/{x.replace('SPELL:','SPELL_').replace(' ','_')}.png")]
-    print('iconos',len(out),'faltan',len(miss))
+    import glob
+    os.makedirs(f'{H}/ico',exist_ok=True)
+    fn=lambda x:x.replace('SPELL:','SPELL_').replace(' ','_')+'.png'
+    for x in out:
+        if not os.path.exists(f'{H}/ico/{fn(x)}'):
+            for c in glob.glob(f'{MOT}/../*/ico/{fn(x)}')+glob.glob(f'{MOT}/../../largo1/ico/{fn(x)}')+glob.glob(f'{MOT}/../../short1/ico/{fn(x)}'):
+                shutil.copy(c,f'{H}/ico/{fn(x)}');break
+    miss=[x for x in out if not os.path.exists(f'{H}/ico/{fn(x)}')]
+    open(f'{H}/iconos_faltan.txt','w').write('\n'.join(miss)+('\n' if miss else ''))
+    print('iconos',len(out),'faltan',len(miss),miss)
 REP={'Q':['cu'],'W':['doble','u'],'E':['e'],'PvP':['pe','uve','pe'],'PvE':['pe','uve','e'],'ZvZ':['zeta','uve','zeta'],'T8':['te','ocho'],'T4':['te','cuatro'],'T5':['te','cinco'],'T6':['te','seis'],'T7':['te','siete'],'IP':['i','pe'],'1v1':['uno','contra','uno'],'AoE':['a','o','e'],'CC':['ce','ce'],'DPS':['de','pe','ese']}
 def conv(text):
     out=[];m=[]

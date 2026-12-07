@@ -2,7 +2,7 @@
 const fs=require('fs'),path=require('path');
 (async()=>{const H=path.resolve(process.argv[2]);fs.mkdirSync(H+'/ico',{recursive:true});
 const sp=JSON.parse(fs.readFileSync(H+'/spell_sprites.json','utf8'));
-const lines=fs.readFileSync(H+'/iconos.txt','utf8').split(/\r?\n/).filter(Boolean);let ok=0,bad=[];
+const lines=fs.readFileSync(H+(fs.existsSync(H+'/iconos_faltan.txt')?'/iconos_faltan.txt':'/iconos.txt'),'utf8').split(/\r?\n/).filter(Boolean);let ok=0,bad=[];
 for(const l of lines){let urls=[],out;
  if(l.startsWith('SPELL:')){const n=l.slice(6);out=`SPELL_${n.replace(/ /g,'_')}.png`;const c=sp[n]||[];urls=[...new Set(c.map(x=>x[1]))].map(s=>`https://render.albiononline.com/v1/spell/${s}.png`);}
  else{out=l+'.png';urls=[`https://render.albiononline.com/v1/item/${l}.png`];}
