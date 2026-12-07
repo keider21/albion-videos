@@ -4,7 +4,7 @@ T8_ARMOR_LEATHER_ROYAL
 T8_SHOES_CLOTH_SET2
 T8_CAPEITEM_FW_LYMHURST
 SPELL:Generous Heal
-SPELL:Healing Beam
+SPELL:Holy Beam
 SPELL:Sacrifice
 SPELL:Royal Banner
 SPELL:Balanced Mind
