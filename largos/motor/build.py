@@ -26,6 +26,8 @@ def check():
     for x in getattr(S,'EXTRA_ICONS',[]):ids.add(x)
     out=sorted(ids)+['SPELL:'+x for x in sorted(sp_)]
     open(f'{H}/iconos.txt','w').write('\n'.join(out)+'\n')
+    import ao
+    json.dump(ao.spell_map(sorted(sp_)),open(f'{H}/spell_sprites.json','w'),ensure_ascii=False)
     miss=[x for x in out if not os.path.exists(f"{H}/ico/{x.replace('SPELL:','SPELL_').replace(' ','_')}.png")]
     print('iconos',len(out),'faltan',len(miss))
 REP={'Q':['cu'],'W':['doble','u'],'E':['e'],'PvP':['pe','uve','pe'],'PvE':['pe','uve','e'],'ZvZ':['zeta','uve','zeta'],'T8':['te','ocho'],'T4':['te','cuatro'],'T5':['te','cinco'],'T6':['te','seis'],'T7':['te','siete'],'IP':['i','pe'],'1v1':['uno','contra','uno'],'AoE':['a','o','e'],'CC':['ce','ce'],'DPS':['de','pe','ese']}

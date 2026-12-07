@@ -36,7 +36,7 @@ def spells():
         d=json.load(open(f'{D}/spells.json'))
         def walk(n):
             if isinstance(n,dict):
-                if '@uniquename' in n and ('@slots' not in n or True) and ('@namelocatag' in n or '@descriptionlocatag' in n or 'passivespell' in str(n)[:0]):_sp[n['@uniquename']]=n
+                if '@uniquename' in n and '@uisprite' in n:_sp.setdefault(n['@uniquename'],n)
                 for v in n.values():walk(v)
             elif isinstance(n,list):[walk(x) for x in n]
         walk(d);
@@ -71,3 +71,11 @@ def find(txt):
 if __name__=='__main__':
     for a in sys.argv[1:]:
         (show if re.match(r'^T\d_',a) else find)(a)
+
+def spell_map(names):
+    """nombres EN -> (uniquename, uisprite) para bajar iconos de render.albiononline.com/v1/spell/<uisprite>.png"""
+    by={}
+    for u,sp in spells().items():
+        nm=name(sp.get('@namelocatag') or '@SPELLS_'+u,'EN-US')
+        if nm:by.setdefault(nm,[]).append((u,sp['@uisprite']))
+    return {n:by.get(n) for n in names}
