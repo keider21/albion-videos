@@ -1,17 +1,18 @@
 Clips de hachas (2,5 s, sin audio, H.264 30 fps). Cada clip tiene version _16x9 (1280x720) y _9x16 (1080x1920).
-archivo | titulo del video | canal | enlace | licencia | segundo de inicio
-hacha_batalla_hellofromtanzania_0616 | Solo roum in albion | Battle axe in open world | Albion - HelloFromTanzania | https://youtu.be/XuuXsHbUdOg | CC BY 3.0 (Creative Commons Atribución) | 376.6
-hacha_granhacha_zeestonklord_0033 | Albion Online ZvZ Americas Server | Greataxe Brawl PvP | Wiping Macro Blank | ZeeStonklord | ZeeStonklord | https://youtu.be/uL1nHiwoOsA | CC BY 3.0 (Creative Commons Atribución) | 33.0
-hacha_granhacha_zeestonklord_0054 | Albion Online ZvZ Americas Server | Greataxe Brawl PvP | Wiping Macro Blank | ZeeStonklord | ZeeStonklord | https://youtu.be/uL1nHiwoOsA | CC BY 3.0 (Creative Commons Atribución) | 54.0
-hacha_rompereinos_muffin_0133 | INSANE Smallscale PvP - BZ 20v20 (Albion online) | muffin | https://youtu.be/FxdbQDTTOYk | CC BY 3.0 (Creative Commons Atribución) | 93.0
-hacha_rompereinos_ogipiww_0339 | TFD VS TRIUMP (POV REALMBREAKER) | OgiPiww | https://youtu.be/QZcc7-tuarc | CC BY 3.0 (Creative Commons Atribución) | 219.4
-hacha_rompereinos_ogipiww_0839 | TFD VS TRIUMP (POV REALMBREAKER) | OgiPiww | https://youtu.be/QZcc7-tuarc | CC BY 3.0 (Creative Commons Atribución) | 519.5
-hacha_batalla_draud3_0344 | Albion online| Diving PVP| Easy Delete Battle Axes with Fire or Dagger pair | DrauD3 | https://youtu.be/Vs-1SQXYDTY | CC BY 3.0 (Creative Commons Atribución) | 224.0
-hacha_batalla_draud3_0448 | Albion online| Diving PVP| Easy Delete Battle Axes with Fire or Dagger pair | DrauD3 | https://youtu.be/Vs-1SQXYDTY | CC BY 3.0 (Creative Commons Atribución) | 288.0
-hacha_nueva_wolfeu_0119 | La nouvelle hache complètement cheatée sur Albion ?? | WolFeu | https://youtu.be/qMpjxYTMp84 | CC BY 3.0 (Creative Commons Atribución) | 79.0
-hacha_nueva_wolfeu_0209 | La nouvelle hache complètement cheatée sur Albion ?? | WolFeu | https://youtu.be/qMpjxYTMp84 | CC BY 3.0 (Creative Commons Atribución) | 129.9
+Interfaz de los bordes recortada y nombres de jugadores/gremios/alianzas difuminados con OCR fotograma a fotograma.
+Carpetas: batalla (hacha de guerra), gran_hacha, rompe_reinos, otras (hacha nueva de WolFeu).
 
-Notas: muffin y OgiPiww vienen con franjas negras (21:9); se recortaron al contenido. La version 9x16 es un recorte al centro de la accion ampliado desde 720p, asi que es algo mas blanda que la 16x9.
+archivo | titulo del video | canal | enlace | licencia | segundo de inicio
+batalla/hacha_batalla_hellofromtanzania_0616 | Solo roum in albion | Battle axe in open world | Albion - HelloFromTanzania | https://youtu.be/XuuXsHbUdOg | CC BY 3.0 (Creative Commons Atribución) | 376.6
+rompe_reinos/hacha_rompe_reinos_muffin_0134 | INSANE Smallscale PvP - BZ 20v20 (Albion online) | muffin | https://youtu.be/FxdbQDTTOYk | CC BY 3.0 (Creative Commons Atribución) | 93.0
+rompe_reinos/hacha_rompe_reinos_ogipiww_0339 | TFD VS TRIUMP (POV REALMBREAKER) | OgiPiww | https://youtu.be/QZcc7-tuarc | CC BY 3.0 (Creative Commons Atribución) | 219.4
+rompe_reinos/hacha_rompe_reinos_ogipiww_0839 | TFD VS TRIUMP (POV REALMBREAKER) | OgiPiww | https://youtu.be/QZcc7-tuarc | CC BY 3.0 (Creative Commons Atribución) | 519.5
+batalla/hacha_batalla_draud3_0344 | Albion online| Diving PVP| Easy Delete Battle Axes with Fire or Dagger pair | DrauD3 | https://youtu.be/Vs-1SQXYDTY | CC BY 3.0 (Creative Commons Atribución) | 224.0
+batalla/hacha_batalla_draud3_0448 | Albion online| Diving PVP| Easy Delete Battle Axes with Fire or Dagger pair | DrauD3 | https://youtu.be/Vs-1SQXYDTY | CC BY 3.0 (Creative Commons Atribución) | 288.0
+otras/hacha_otras_wolfeu_0119 | La nouvelle hache complètement cheatée sur Albion ?? | WolFeu | https://youtu.be/qMpjxYTMp84 | CC BY 3.0 (Creative Commons Atribución) | 79.0
+otras/hacha_otras_wolfeu_0209 | La nouvelle hache complètement cheatée sur Albion ?? | WolFeu | https://youtu.be/qMpjxYTMp84 | CC BY 3.0 (Creative Commons Atribución) | 129.9
+gran_hacha/hacha_gran_hacha_zeestonklord_0033 | Albion Online ZvZ Americas Server | Greataxe Brawl PvP | Wiping Macro Blank | ZeeStonklord | ZeeStonklord | https://youtu.be/uL1nHiwoOsA | CC BY 3.0 (Creative Commons Atribución) | 33.0
+gran_hacha/hacha_gran_hacha_zeestonklord_0054 | Albion Online ZvZ Americas Server | Greataxe Brawl PvP | Wiping Macro Blank | ZeeStonklord | ZeeStonklord | https://youtu.be/uL1nHiwoOsA | CC BY 3.0 (Creative Commons Atribución) | 54.0
 
 Credito para la descripcion:
-Clips con licencia CC BY 3.0: "Solo roum in albion | Battle axe in open world" de Albion - HelloFromTanzania (https://youtu.be/XuuXsHbUdOg); "Albion Online ZvZ Americas Server | Greataxe Brawl PvP | Wiping Macro Blank" de ZeeStonklord (https://youtu.be/uL1nHiwoOsA); "INSANE Smallscale PvP - BZ 20v20 (Albion online)" de muffin (https://youtu.be/FxdbQDTTOYk); "TFD VS TRIUMP (POV REALMBREAKER)" de OgiPiww (https://youtu.be/QZcc7-tuarc); "Albion online| Diving PVP| Easy Delete Battle Axes with Fire or Dagger pair" de DrauD3 (https://youtu.be/Vs-1SQXYDTY); "La nouvelle hache complètement cheatée sur Albion ??" de WolFeu (https://youtu.be/qMpjxYTMp84). Licencia: https://creativecommons.org/licenses/by/3.0/
+Clips con licencia CC BY 3.0: "Solo roum in albion | Battle axe in open world" de Albion - HelloFromTanzania (https://youtu.be/XuuXsHbUdOg); "INSANE Smallscale PvP - BZ 20v20 (Albion online)" de muffin (https://youtu.be/FxdbQDTTOYk); "TFD VS TRIUMP (POV REALMBREAKER)" de OgiPiww (https://youtu.be/QZcc7-tuarc); "Albion online| Diving PVP| Easy Delete Battle Axes with Fire or Dagger pair" de DrauD3 (https://youtu.be/Vs-1SQXYDTY); "La nouvelle hache complètement cheatée sur Albion ??" de WolFeu (https://youtu.be/qMpjxYTMp84); "Albion Online ZvZ Americas Server | Greataxe Brawl PvP | Wiping Macro Blank | ZeeStonklord" de ZeeStonklord (https://youtu.be/uL1nHiwoOsA). Licencia: https://creativecommons.org/licenses/by/3.0/
