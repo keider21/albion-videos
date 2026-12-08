@@ -1,0 +1,19 @@
+[
+{"n":"albion_build_baston_sagrado_healer","h":["CURA Y","SOBREVIVE"],"w":["BASTÓN SAGRADO","HEALER"],"icon":"T8_MAIN_HOLYSTAFF"},
+{"n":"albion_build_baston_arcano","h":["MAGIA ARCANA","EN PVP"],"w":["BASTÓN","ARCANO"],"icon":"T8_MAIN_ARCANESTAFF"},
+{"n":"albion_build_patas_de_oso","h":["BUSCA Y","SANGRA SOLO"],"w":["PATAS DE","OSO"],"icon":"T8_2H_DUALAXE_KEEPER"},
+{"n":"albion_build_arco_susurrante","h":["DISPARA","DESDE LEJOS"],"w":["ARCO","SUSURRANTE"],"icon":"T8_2H_LONGBOW_UNDEAD"},
+{"n":"albion_build_ballesta_ligera","h":["PVP","EN SOLITARIO"],"w":["BALLESTA","LIGERA"],"icon":"T8_MAIN_1HCROSSBOW"},
+{"n":"albion_build_guantes_peleador","h":["PVP","EN","SOLITARIO"],"w":["GUANTES DE","PELEADOR"],"icon":"T8_2H_KNUCKLES_SET1"},
+{"n":"albion_build_brazales_batalla","h":["PVP","EN","SOLITARIO"],"w":["BRAZALES DE","BATALLA"],"icon":"T8_2H_KNUCKLES_SET2"},
+{"n":"albion_build_punos_avalon","h":["COMBO DE","PATADAS"],"w":["PUÑOS DE","AVALON"],"icon":"T8_2H_KNUCKLES_AVALON"},
+{"n":"albion_build_lanzasaetas","h":["DUERME","Y REMATA"],"w":["LANZASAETAS"],"icon":"T8_2H_DUALCROSSBOW_HELL"},
+{"n":"albion_build_concedemuertes","h":["COMBO QUE","SE REINICIA"],"w":["CONCEDEMUERTES"],"icon":"T8_2H_DUALSICKLE_UNDEAD"},
+{"n":"albion_build_maldicion_de_vida","h":["LES QUITA","LOS BUFFS"],"w":["BASTÓN DE","MALDICIÓN DE VIDA"],"icon":"T8_MAIN_CURSEDSTAFF_UNDEAD"},
+{"n":"albion_build_lanza_de_garza","h":["RALENTIZA","Y ATURDE"],"w":["LANZA","DE GARZA"],"icon":"T8_MAIN_SPEAR_KEEPER"},
+{"n":"albion_build_falce_de_cristal","h":["HABILIDADES","MÁS RÁPIDO"],"w":["FALCE","DE CRISTAL"],"icon":"T8_2H_SCYTHE_CRYSTAL"},
+{"n":"albion_build_baston_infortunio_sanador","h":["CURA A TODO","EL GRUPO"],"w":["BASTÓN DE","INFORTUNIO"],"icon":"T8_2H_NATURESTAFF_HELL"},
+{"n":"albion_build_hoja_doble_fantasma","h":["TERCER GOLPE:","AL AIRE"],"w":["HOJA DOBLE","FANTASMA"],"icon":"T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL"},
+{"n":"albion_build_baston_oculto_apoyo","h":["ACELERA A","TODO EL GRUPO"],"w":["BASTÓN OCULTO","APOYO"],"icon":"T8_2H_ARCANESTAFF_HELL"},
+{"n":"albion_build_hoja_clarent_zvz","h":["3 CARGAS =","CASI DOBLE DAÑO"],"w":["HOJA","CLARENT"],"chip":"BUILD ZVZ","icon":"T8_MAIN_SCIMITAR_MORGANA"}
+]
