@@ -1,4 +1,5 @@
 <!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:'Hum';src:url(hum.ttf),local('Humnst777 Blk BT Black Italic'),local('Humnst777 BlkIt BT');font-style:italic;font-weight:900}
 *{margin:0;padding:0;box-sizing:border-box}
 body{width:540px;height:960px;overflow:hidden;background:#0b0820;font-family:'Anton','Impact','Arial Black',sans-serif;color:#fff;position:relative}
 .bg{position:absolute;inset:-30px;background:url(ref/pvp_combate.jpg) center/cover,#1b1440;filter:blur(4px) brightness(.62) saturate(1.35)}
@@ -10,13 +11,13 @@ body{width:540px;height:960px;overflow:hidden;background:#0b0820;font-family:'An
 .crown{position:absolute;top:-22px;left:50%;transform:translateX(-50%);font-size:30px;filter:drop-shadow(0 0 8px #ffb700)}
 .dot{color:#ffd23f;margin:0 8px}
 .col{position:absolute;left:0;right:0;top:100px;display:flex;flex-direction:column;align-items:center}
-.h span{display:inline-block;white-space:nowrap}.h{font-family:'Anton','Impact','Arial Black',sans-serif;font-style:italic;font-weight:900;text-align:center;text-transform:uppercase;line-height:.95;width:100%;padding:0 14px;letter-spacing:-1px;-webkit-text-stroke:5px #1a0f00;paint-order:stroke fill;text-shadow:0 7px 0 #3a2500,0 12px 24px #000}
+.h span{display:inline-block;white-space:nowrap}.h{font-family:'Hum','Anton','Impact','Arial Black',sans-serif;font-style:italic;font-weight:900;text-align:center;text-transform:uppercase;line-height:1.02;width:100%;padding:0 14px;letter-spacing:-.5px;-webkit-text-stroke:5px #1a0f00;paint-order:stroke fill;text-shadow:0 7px 0 #3a2500,0 12px 24px #000}
 .h.y{color:#ffd21f;background:linear-gradient(#fff07a,#ffc400 55%,#e08a00);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;-webkit-text-stroke:0;text-shadow:none;filter:drop-shadow(0 6px 0 #4a2c00) drop-shadow(0 0 3px #1a0f00) drop-shadow(0 0 3px #1a0f00)}
 .line{width:300px;height:3px;margin:16px 0 14px;background:linear-gradient(90deg,transparent,#ffb52e,transparent);box-shadow:0 0 14px #ffb52e}
 .w{color:#fff;font-size:56px;-webkit-text-stroke:5px #111;text-shadow:0 6px 0 #000,0 10px 20px #000}
 .chip{margin-top:12px;padding:9px 48px;font:italic 900 29px/1 'Segoe UI',Arial,sans-serif;color:#efe4ff;background:linear-gradient(#6a2fd0,#3d1590);clip-path:polygon(7% 0,93% 0,100% 50%,93% 100%,7% 100%,0 50%);border:0;text-shadow:0 2px 0 #1a0845;letter-spacing:.5px;position:relative;filter:drop-shadow(0 0 10px #9b5cff)}
-.box{position:absolute;left:50%;transform:translateX(-50%);bottom:84px;width:228px;height:228px;border-radius:26px;background:radial-gradient(#3a2a7a,#140c34);border:3px solid #b57cff;box-shadow:0 0 0 7px #1a0b3a,0 0 46px 10px #a56bff,inset 0 0 20px #7a3dff88;display:flex;align-items:center;justify-content:center}
-.box img{width:206px;filter:drop-shadow(0 6px 8px #000)}
+.box{position:absolute;left:50%;transform:translateX(-50%);bottom:84px;width:250px;height:250px;border-radius:26px;background:radial-gradient(#3a2a7a,#140c34);border:3px solid #b57cff;box-shadow:0 0 0 7px #1a0b3a,0 0 46px 10px #a56bff,inset 0 0 20px #7a3dff88;display:flex;align-items:center;justify-content:center}
+.box img{width:228px;filter:drop-shadow(0 6px 8px #000)}
 </style></head><body>
 <div class="bg"></div><div class="vig"></div>
 <div class="top"><div class="ban"><span class="crown">👑</span>BUILD DEL DÍA<span class="dot">•</span>ALBION ONLINE</div></div>
@@ -27,5 +28,5 @@ const D=window.D||{h:['PVP','EN','SOLITARIO'],w:['GUANTES DE','PELEADOR'],chip:'
 document.getElementById('col').innerHTML=D.h.map(t=>`<div class="h y"><span>${t}</span></div>`).join('')+'<div class="line"></div>'+D.w.map(t=>`<div class="h w"><span>${t}</span></div>`).join('')+`<div class="chip">${D.chip||'BUILD COMPLETA'}</div>`;
 document.getElementById('ico').src='ico/'+D.icon+'.png';
 function fit(el,max,min,wid){let f=max;el.style.fontSize=f+'px';const sp=el.firstChild;while(sp.offsetWidth>wid&&f>min){f-=2;el.style.fontSize=f+'px';}}
-document.fonts.ready.then(()=>{document.querySelectorAll('.h.y').forEach(e=>fit(e,D.h.length>2?118:132,50,500));document.querySelectorAll('.h.w').forEach(e=>fit(e,62,30,500));});
+document.fonts.ready.then(()=>{document.querySelectorAll('.h.y').forEach(e=>fit(e,D.h.length>2?104:96,40,460));document.querySelectorAll('.h.w').forEach(e=>fit(e,60,28,460));const col=document.getElementById('col'),box=document.querySelector('.box');let k=0;while(col.getBoundingClientRect().bottom>box.getBoundingClientRect().top-22&&k<30){k++;document.querySelectorAll('.h').forEach(e=>{e.style.fontSize=(parseFloat(e.style.fontSize)*0.95)+'px'});}const gap=box.getBoundingClientRect().top-22-col.getBoundingClientRect().bottom;if(gap>0)col.style.top=(100+gap*0.5)+'px';document.body.dataset.ok=(col.getBoundingClientRect().bottom<=box.getBoundingClientRect().top-22)?'1':'0';});
 </script></body></html>
