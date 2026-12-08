@@ -1,0 +1,38 @@
+Material propio del directo "NACE UNA LEYENDA: Unete a VOID LEGIONS | Reclutamiento abierto" (2026-02-11).
+Origen: Directo propio de RediekYT - https://youtu.be/-7cppZOYRzU
+Imagenes PNG 16x9 (1920x1080) y 9x16 (1080x1920); clips 2,5 s sin audio 16x9 (1280x720) y 9x16 (1080x1920).
+Interfaz, chat y overlays del directo recortados; nombres de otros jugadores difuminados con OCR. Fuente a 720p.
+
+n | archivo | segundo del directo
+1 | clips/combate_pvp/propio_combate_pvp_rediek_1h2703_16x9.mp4 | 5223.0
+2 | clips/combate_pvp/propio_combate_pvp_rediek_2h2502_16x9.mp4 | 8702.0
+3 | clips/combate_pvp/propio_combate_pvp_rediek_2h2700_16x9.mp4 | 8820.5
+4 | clips/combate_pvp/propio_combate_pvp_rediek_2h3637_16x9.mp4 | 9397.8
+5 | clips/efectos/propio_efectos_rediek_1h1527_16x9.mp4 | 4527.2
+6 | clips/efectos/propio_efectos_rediek_1h3250_16x9.mp4 | 5570.9
+7 | clips/grupo_y_masas/propio_grupo_y_masas_rediek_1h0351_16x9.mp4 | 3831.4
+8 | clips/grupo_y_masas/propio_grupo_y_masas_rediek_3057_16x9.mp4 | 1857.5
+9 | imagenes/combate_pvp/propio_combate_pvp_rediek_1h1649_16x9.png | 4609.0
+10 | imagenes/combate_pvp/propio_combate_pvp_rediek_1h2010_16x9.png | 4810.0
+11 | imagenes/combate_pvp/propio_combate_pvp_rediek_1h2115_16x9.png | 4875.6
+12 | imagenes/combate_pvp/propio_combate_pvp_rediek_1h2703_16x9.png | 5223.5
+13 | imagenes/combate_pvp/propio_combate_pvp_rediek_1h2925_16x9.png | 5365.0
+14 | imagenes/combate_pvp/propio_combate_pvp_rediek_2h2502_16x9.png | 8702.5
+15 | imagenes/combate_pvp/propio_combate_pvp_rediek_2h3050_16x9.png | 9050.4
+16 | imagenes/combate_pvp/propio_combate_pvp_rediek_2h3638_16x9.png | 9398.3
+17 | imagenes/efectos/propio_efectos_rediek_1h1527_16x9.png | 4527.7
+18 | imagenes/efectos/propio_efectos_rediek_1h3251_16x9.png | 5571.4
+19 | imagenes/efectos/propio_efectos_rediek_1h3255_16x9.png | 5575.0
+20 | imagenes/efectos/propio_efectos_rediek_2h2701_16x9.png | 8821.0
+21 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_0552_16x9.png | 352.9
+22 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_1140_16x9.png | 700.8
+23 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_1h0351_16x9.png | 3831.9
+24 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_1h0901_16x9.png | 4141.0
+25 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_3058_16x9.png | 1858.0
+26 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_5216_16x9.png | 3136.1
+27 | imagenes/mundo/propio_mundo_rediek_1910_16x9.png | 1150.0
+28 | imagenes/mundo/propio_mundo_rediek_2246_16x9.png | 1366.0
+29 | imagenes/mundo/propio_mundo_rediek_2316_16x9.png | 1396.6
+30 | imagenes/mundo/propio_mundo_rediek_2h0858_16x9.png | 7738.0
+31 | imagenes/mundo/propio_mundo_rediek_2h2355_16x9.png | 8635.0
+32 | imagenes/mundo/propio_mundo_rediek_2h2958_16x9.png | 8998.0
