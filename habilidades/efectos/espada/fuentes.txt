@@ -4,8 +4,6 @@ Nombre oficial en español cuando el icono coincide con el del juego; si no hay 
 Interfaz recortada y nombres difuminados con OCR.
 
 archivo | habilidad (ES) | titulo del video | canal | enlace | licencia | segundo
-espada/claymore/sin_identificar/claymore_sin_identificar_wolfeu_0606_16x9.mp4 | sin identificar | Découvrez le BUILD PVP/PVE en solo avec une claymore ! | WolFeu | https://youtu.be/I2M48qSQxi0 | CC BY 3.0 (Creative Commons Atribución) | 367.6
-espada/claymore/sin_identificar/claymore_sin_identificar_wolfeu_0608_16x9.png | sin identificar | Découvrez le BUILD PVP/PVE en solo avec une claymore ! | WolFeu | https://youtu.be/I2M48qSQxi0 | CC BY 3.0 (Creative Commons Atribución) | 368.3
 espada/claymore/sin_identificar/claymore_sin_identificar_wolfeu_0724_16x9.mp4 | sin identificar | Découvrez le BUILD PVP/PVE en solo avec une claymore ! | WolFeu | https://youtu.be/I2M48qSQxi0 | CC BY 3.0 (Creative Commons Atribución) | 444.8
 espada/claymore/sin_identificar/claymore_sin_identificar_wolfeu_0725_16x9.png | sin identificar | Découvrez le BUILD PVP/PVE en solo avec une claymore ! | WolFeu | https://youtu.be/I2M48qSQxi0 | CC BY 3.0 (Creative Commons Atribución) | 445.5
 
