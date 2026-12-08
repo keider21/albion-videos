@@ -73,7 +73,7 @@ SCENES={
 'esc0':C(big('VARIANTE 3',kw='variante'),chip('Farmeo en mazmorras','ok',kw='mazmorras',fs=22),big2('Limpia <span class="g">rápido</span>',kw='limpiar',a='up')),
 'esc1':R(bigsp('Rending Rage','Q · FURIA',kw='furia'),bigsp('Raging Blades','W · CUCHILLAS',kw='cuchillas'),bigsp('Blood Bandit','E',kw='e'),bigsp('Increased Defense','PASIVA',kw='defensa')),
 'esc2':R(item(MHOOD,'Capucha de mercenario','CABEZA',kw='capucha',size=90),item(MJ,'Chaqueta de mercenario','PECHO',kw='chaqueta',size=90),item(SOL,'Botas de soldado','BOTAS',kw='botas',size=90),item(TORCH,'Antorcha','OTRA MANO',kw='antorcha',size=90)),
-'esc3':R(item('T8_MEAL_OMELETTE','Tortilla de cerdo','COMIDA',kw='comida'),item('T6_POTION_HEAL','Poción de curación mayor','POCIÓN',kw='pocion')),
+'esc3':R(item('T7_MEAL_OMELETTE','Tortilla de cerdo','COMIDA',kw='comida'),item('T6_POTION_HEAL','Poción de curación mayor','POCIÓN',kw='pocion')),
 'esc4':C(big2('CÓMO SE JUEGA',kw='juega'),keys([('1','Rending Rage','FURIA','furia'),('2','Raging Blades','CUCHILLAS','cuchillas'),('3','Blood Bandit','SALTA','bandido')],kw='')),
 'esc5':C(R(zone('verde',OK,'Nivel 4-5',kw='verdes'),zone('azul',OK,'Nivel 4-5',kw='azules')),chip('Mazmorras solo y en grupo','ok',kw='mazmorras',a='up')),
 'err1':C(big('ERRORES <span class="r">COMUNES</span>',kw='errores'),chip('1 · Carrera sin enemigos cerca','ko',kw='primero',a='up'),chip('Solo cura si aterrizas junto a uno','gd',kw='cura',a='up')),
@@ -91,7 +91,7 @@ def PG(title,items,note):return {'title':title,'items':items,'note':note}
 PANEL={
 'pvp':PG('PvP EN SOLITARIO',[[WEP,'ARMA'],['Rending Strike','Q',1],['Battle Rush','W',1],['Blood Bandit','E',1],[TORCH,'OTRA'],[GUARD,'CABEZA'],[MJ,'PECHO'],[SOL,'BOTAS'],[CAPE,'CAPA'],['T8_MEAL_STEW','COMIDA'],['T6_POTION_HEAL','POCIÓN']],'Amarilla y roja con nivel 4-5'),
 'pve':PG('GRUPO PEQUEÑO',[[WEP,'ARMA'],['Rending Spin','Q',1],['Deadly Chop','W',1],['Blood Bandit','E',1],[TORCH,'OTRA'],[HHOOD,'CABEZA'],[MJ,'PECHO'],[SOL,'BOTAS'],['T8_MEAL_STEW','COMIDA'],['T7_POTION_REVIVE','POCIÓN']],'Amarilla y roja con nivel 4-5'),
-'esc':PG('FARMEO EN MAZMORRAS',[[WEP,'ARMA'],['Rending Rage','Q',1],['Raging Blades','W',1],['Blood Bandit','E',1],[TORCH,'OTRA'],[MHOOD,'CABEZA'],[MJ,'PECHO'],[SOL,'BOTAS'],['T8_MEAL_OMELETTE','COMIDA'],['T6_POTION_HEAL','POCIÓN']],'Verdes y azules con nivel 4-5'),
+'esc':PG('FARMEO EN MAZMORRAS',[[WEP,'ARMA'],['Rending Rage','Q',1],['Raging Blades','W',1],['Blood Bandit','E',1],[TORCH,'OTRA'],[MHOOD,'CABEZA'],[MJ,'PECHO'],[SOL,'BOTAS'],['T7_MEAL_OMELETTE','COMIDA'],['T6_POTION_HEAL','POCIÓN']],'Verdes y azules con nivel 4-5'),
 'base':PG('HACHA DE GUERRA',[[WEP,'ARMA'],['Rending Strike','Q',1],['Deadly Chop','W',1],['Blood Bandit','E',1]],'Cargas de sangrado<br>Carrera de batalla cura'),
 }
 MINI=dict(c1='#6a3a10',c2='#2a1204',g='rgba(255,150,40,.55)',top='3 BUILDS · SOLO · GRUPO · FARMEO',weapon=WEP,
