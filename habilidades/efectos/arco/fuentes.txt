@@ -1,0 +1,11 @@
+Efectos de habilidades - rama arco. Clips 2 s sin audio (_16x9 1280x720 y _9x16 1080x1920) e imagenes PNG (1920x1080 y 1080x1920).
+Momento del lanzamiento detectado por el icono de la barra (la ranura se oscurece al entrar en enfriamiento).
+Nombre oficial en español cuando el icono coincide con el del juego; si no hay certeza va a sin_identificar.
+Interfaz recortada y nombres difuminados con OCR.
+
+archivo | habilidad (ES) | titulo del video | canal | enlace | licencia | segundo
+arco/varios_arcos/sin_identificar/varios_arcos_sin_identificar_graphic_1812_16x9.mp4 | sin identificar | Albion Online - ALL BOWS OVERVIEW - Bow, Longbow, Warbow, Wailing Bow, Whispering Bow, Bow of Badon | Graphic | https://youtu.be/FDhnOt_-U8I | CC BY 3.0 (Creative Commons Atribución) | 1092.9
+arco/varios_arcos/sin_identificar/varios_arcos_sin_identificar_graphic_1813_16x9.png | sin identificar | Albion Online - ALL BOWS OVERVIEW - Bow, Longbow, Warbow, Wailing Bow, Whispering Bow, Bow of Badon | Graphic | https://youtu.be/FDhnOt_-U8I | CC BY 3.0 (Creative Commons Atribución) | 1093.6
+
+Credito para la descripcion:
+Clips con licencia CC BY 3.0: "Albion Online - ALL BOWS OVERVIEW - Bow, Longbow, Warbow, Wailing Bow, Whispering Bow, Bow of Badon" de Graphic (https://youtu.be/FDhnOt_-U8I). Licencia: https://creativecommons.org/licenses/by/3.0/

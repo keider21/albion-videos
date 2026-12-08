@@ -1,0 +1,19 @@
+Efectos de habilidades - rama daga. Clips 2 s sin audio (_16x9 1280x720 y _9x16 1080x1920) e imagenes PNG (1920x1080 y 1080x1920).
+Momento del lanzamiento detectado por el icono de la barra (la ranura se oscurece al entrar en enfriamiento).
+Nombre oficial en español cuando el icono coincide con el del juego; si no hay certeza va a sin_identificar.
+Interfaz recortada y nombres difuminados con OCR.
+
+archivo | habilidad (ES) | titulo del video | canal | enlace | licencia | segundo
+daga/daga_doble/sin_identificar/daga_doble_sin_identificar_zefulblocks_0114_16x9.mp4 | sin identificar | Dagger Pair Solo Guide in Albion Online 2025 | ZefulBlocks | https://youtu.be/lT-G-mYhqdo | CC BY 3.0 (Creative Commons Atribución) | 74.7
+daga/daga_doble/sin_identificar/daga_doble_sin_identificar_zefulblocks_0115_16x9.png | sin identificar | Dagger Pair Solo Guide in Albion Online 2025 | ZefulBlocks | https://youtu.be/lT-G-mYhqdo | CC BY 3.0 (Creative Commons Atribución) | 75.4
+daga/daga_doble/sin_identificar/daga_doble_sin_identificar_zefulblocks_0659_16x9.mp4 | sin identificar | Dagger Pair Solo Guide in Albion Online 2025 | ZefulBlocks | https://youtu.be/lT-G-mYhqdo | CC BY 3.0 (Creative Commons Atribución) | 419.9
+daga/daga_doble/sin_identificar/daga_doble_sin_identificar_zefulblocks_0700_16x9.png | sin identificar | Dagger Pair Solo Guide in Albion Online 2025 | ZefulBlocks | https://youtu.be/lT-G-mYhqdo | CC BY 3.0 (Creative Commons Atribución) | 420.6
+daga/daga_doble/sin_identificar/daga_doble_sin_identificar_zefulblocks_1106_16x9.mp4 | sin identificar | Dagger Pair Solo Guide in Albion Online 2025 | ZefulBlocks | https://youtu.be/lT-G-mYhqdo | CC BY 3.0 (Creative Commons Atribución) | 666.4
+daga/daga_doble/sin_identificar/daga_doble_sin_identificar_zefulblocks_1107_16x9.png | sin identificar | Dagger Pair Solo Guide in Albion Online 2025 | ZefulBlocks | https://youtu.be/lT-G-mYhqdo | CC BY 3.0 (Creative Commons Atribución) | 667.1
+daga/garras/sin_identificar/garras_sin_identificar_zefulblocks_0421_16x9.mp4 | sin identificar | Albion Online: Claws META Build 2025 - Easy Beginner PvP Guide | ZefulBlocks | https://youtu.be/GVLpHZk5i6Q | CC BY 3.0 (Creative Commons Atribución) | 261.9
+daga/garras/sin_identificar/garras_sin_identificar_zefulblocks_0422_16x9.png | sin identificar | Albion Online: Claws META Build 2025 - Easy Beginner PvP Guide | ZefulBlocks | https://youtu.be/GVLpHZk5i6Q | CC BY 3.0 (Creative Commons Atribución) | 262.6
+daga/garras/sin_identificar/garras_sin_identificar_zefulblocks_0521_16x9.mp4 | sin identificar | Albion Online: Claws META Build 2025 - Easy Beginner PvP Guide | ZefulBlocks | https://youtu.be/GVLpHZk5i6Q | CC BY 3.0 (Creative Commons Atribución) | 321.5
+daga/garras/sin_identificar/garras_sin_identificar_zefulblocks_0522_16x9.png | sin identificar | Albion Online: Claws META Build 2025 - Easy Beginner PvP Guide | ZefulBlocks | https://youtu.be/GVLpHZk5i6Q | CC BY 3.0 (Creative Commons Atribución) | 322.2
+
+Credito para la descripcion:
+Clips con licencia CC BY 3.0: "Dagger Pair Solo Guide in Albion Online 2025" de ZefulBlocks (https://youtu.be/lT-G-mYhqdo); "Albion Online: Claws META Build 2025 - Easy Beginner PvP Guide" de ZefulBlocks (https://youtu.be/GVLpHZk5i6Q). Licencia: https://creativecommons.org/licenses/by/3.0/
