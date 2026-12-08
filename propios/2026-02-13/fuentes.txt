@@ -1,0 +1,40 @@
+Material propio del directo "NACE UNA LEYENDA: Unete a VOID LEGIONS | Reclutamiento abierto" (2026-02-13).
+Origen: Directo propio de RediekYT - https://youtu.be/L4OfrNV30yY
+Imagenes PNG 16x9 (1920x1080) y 9x16 (1080x1920); clips 2,5 s sin audio 16x9 (1280x720) y 9x16 (1080x1920).
+Interfaz, chat y overlays del directo recortados; nombres de otros jugadores difuminados con OCR. El directo es a 480p, asi que las imagenes son ampliadas.
+
+n | archivo | segundo del directo
+1 | clips/combate_pvp/propio_combate_pvp_rediek_2h4328_16x9.mp4 | 9808.8
+2 | clips/combate_pvp/propio_combate_pvp_rediek_3h5439_16x9.mp4 | 14079.5
+3 | clips/efectos/propio_efectos_rediek_3h0040_16x9.mp4 | 10840.8
+4 | clips/efectos/propio_efectos_rediek_3h1730_16x9.mp4 | 11850.5
+5 | clips/grupo_y_masas/propio_grupo_y_masas_rediek_2h3139_16x9.mp4 | 9099.5
+6 | clips/grupo_y_masas/propio_grupo_y_masas_rediek_4809_16x9.mp4 | 2889.5
+7 | clips/mazmorras/propio_mazmorras_rediek_1h2603_16x9.mp4 | 5164.7
+8 | imagenes/combate_pvp/propio_combate_pvp_rediek_1717_16x9.png | 1037.0
+9 | imagenes/combate_pvp/propio_combate_pvp_rediek_2h3453_16x9.png | 9293.3
+10 | imagenes/combate_pvp/propio_combate_pvp_rediek_2h4329_16x9.png | 9809.3
+11 | imagenes/combate_pvp/propio_combate_pvp_rediek_2h4334_16x9.png | 9814.0
+12 | imagenes/combate_pvp/propio_combate_pvp_rediek_3429_16x9.png | 2069.1
+13 | imagenes/combate_pvp/propio_combate_pvp_rediek_3h0917_16x9.png | 11357.3
+14 | imagenes/combate_pvp/propio_combate_pvp_rediek_3h1304_16x9.png | 11584.0
+15 | imagenes/combate_pvp/propio_combate_pvp_rediek_3h5217_16x9.png | 13937.4
+16 | imagenes/combate_pvp/propio_combate_pvp_rediek_4305_16x9.png | 2585.1
+17 | imagenes/combate_pvp/propio_combate_pvp_rediek_4h0053_16x9.png | 14453.4
+18 | imagenes/efectos/propio_efectos_rediek_3016_16x9.png | 1816.0
+19 | imagenes/efectos/propio_efectos_rediek_3h0041_16x9.png | 10841.3
+20 | imagenes/efectos/propio_efectos_rediek_3h1731_16x9.png | 11851.0
+21 | imagenes/efectos/propio_efectos_rediek_3h5440_16x9.png | 14080.0
+22 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_0007_16x9.png | 7.0
+23 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_2h1741_16x9.png | 8261.2
+24 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_2h3140_16x9.png | 9100.0
+25 | imagenes/grupo_y_masas/propio_grupo_y_masas_rediek_4810_16x9.png | 2890.0
+26 | imagenes/mazmorras/propio_mazmorras_rediek_1h0549_16x9.png | 3949.0
+27 | imagenes/mazmorras/propio_mazmorras_rediek_1h0853_16x9.png | 4133.1
+28 | imagenes/mazmorras/propio_mazmorras_rediek_1h2604_16x9.png | 5165.2
+29 | imagenes/mazmorras/propio_mazmorras_rediek_1h5153_16x9.png | 6713.2
+30 | imagenes/mazmorras/propio_mazmorras_rediek_5141_16x9.png | 3101.1
+31 | imagenes/mundo/propio_mundo_rediek_1h5604_16x9.png | 6964.0
+32 | imagenes/mundo/propio_mundo_rediek_2h0029_16x9.png | 7229.2
+33 | imagenes/mundo/propio_mundo_rediek_2h0137_16x9.png | 7297.0
+34 | imagenes/pantallas/propio_pantallas_rediek_3h5940_16x9.png | 14380.0
