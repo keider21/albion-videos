@@ -15,7 +15,7 @@ Los Concedemuertes te vuelven invisible al entrar con Golpe fantasmal y pegan co
 4:09 Contra qué armas ganas y pierdes
 4:52 Resumen
 
-Fuentes: datos del juego (ao-bin-dumps), datos del juego (ao-bin-dumps) y albionfreemarket.com (equipo más usado y duelos en solitario, últimos 28 días); las variantes de grupo y nieblas son adaptaciones de builds de daga de la comunidad y albionfreemarket.com (duelos en solitario, últimos 28 días, a igual poder de objeto).
+Fuentes: datos del juego (ao-bin-dumps) y albionfreemarket.com (equipo más usado y duelos en solitario, últimos 28 días, a igual poder de objeto); las variantes de grupo y nieblas son adaptaciones de builds de daga de la comunidad.
 Música: original, generada para el canal.
 Albion Online es marca de Sandbox Interactive. Contenido no oficial.
 
