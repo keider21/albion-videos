@@ -4,3 +4,4 @@ largos/*/*.wav
 __pycache__/
 largos/*/video_mudo.mp4
 largos/*/musica.wav
+largos/*/*.mp4
