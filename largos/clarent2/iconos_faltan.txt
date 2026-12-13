@@ -1,0 +1,5 @@
+T8_HEAD_PLATE_SET2
+SPELL:Displacement Immunity
+SPELL:Mortal Agony
+SPELL:Raging Blink
+SPELL:Stone Skin
