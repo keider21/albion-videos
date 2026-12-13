@@ -1,0 +1,8 @@
+T6_MEAL_STEW
+SPELL:Ballista Support Fire
+SPELL:Blind Spot
+SPELL:Intimidating Presence
+SPELL:Pounce
+SPELL:Requite
+SPELL:Rule Bender
+SPELL:Sinister Swipes
