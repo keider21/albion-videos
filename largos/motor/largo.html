@@ -143,7 +143,7 @@ window.render=function(t){
   bg.style.transform=`translate(${dir*(pr-0.5)*60}px,${(0.5-pr)*18}px) scale(${1.06+0.14*pr})`;
   tn.style.transform=`translate(${-dir*(pr-0.5)*80}px,0)`;});
  SECT.forEach((s,j)=>{const c=document.getElementById('ch'+j);const {a,b}=SECS[j];c.querySelector('i').style.width=(100*cl((t-a)/Math.max(b-a,1)))+'%';c.classList.toggle('cur',j===sj);});
- const pk=SECT[sj][0];const pn=document.getElementById('panel');
+ let pk=SECT[sj][0];if(!PANEL[pk])pk='base';const pn=document.getElementById('panel');
  if(PANEL[pk]){if(lastPanel!==pk){pn.innerHTML=PANEL[pk];lastPanel=pk;}const {a,b}=SECS[sj];pn.style.opacity=Math.min(cl((t-a-0.5)/0.4),cl((b-t)/0.3));pn.style.transform=`translateX(${(1-ease((t-a-0.5)/0.5))*60}px)`;}
  else pn.style.opacity=0;
  let punch=0;for(const e of EV){const x=t-e;if(x>=0&&x<0.3)punch=Math.max(punch,(1-x/0.3)*0.025);}

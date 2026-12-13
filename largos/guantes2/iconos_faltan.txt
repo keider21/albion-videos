@@ -1,0 +1,9 @@
+T8_ARMOR_CLOTH_SET1
+T8_POTION_COOLDOWN
+SPELL:Break Free
+SPELL:Dodge
+SPELL:Hard to Catch
+SPELL:Meditation
+SPELL:Mend Wounds
+SPELL:Rage
+SPELL:Swift Cut
