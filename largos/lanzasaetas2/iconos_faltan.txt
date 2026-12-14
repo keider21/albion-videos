@@ -1,0 +1,13 @@
+T4_MEAL_STEW
+T7_POTION_SLOWFIELD
+T8_HEAD_GATHERER_FIBER
+SPELL:Auto Fire
+SPELL:Caltrops
+SPELL:Deathward Climax
+SPELL:Explosive Bolt
+SPELL:Forceful Bolts
+SPELL:Knockback Shot
+SPELL:Magic Pollen
+SPELL:Noise Eraser
+SPELL:Sunder Shot
+SPELL:Well-Prepared
