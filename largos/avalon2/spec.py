@@ -124,7 +124,7 @@ PANEL={
 }
 MINI=dict(c1='#4a2a6a',c2='#10061c',g='rgba(190,120,255,.5)',top='3 BUILDS · SOLO · LA MÁS USADA · PARA EMPEZAR',weapon=WEP,
  left=[('SPELL_Dragon_Leap','ENTRA','#ffd23f'),('SPELL_Avalonian_Beam','INTERRUMPE','#6fc3ff')],
- right=[('SPELL_Purifying_Combination','LANZA','#c78bff'),('SPELL_Mist_Walker','INMUNE','#7dffb8')],
+ right=[('SPELL_Purifying_Combination','LANZA','#c78bff'),('SPELL_Mist_Cloud','INMUNE','#7dffb8')],
  text='ANULA SUS <span>BUFFS</span>',fs=124)
 PUB=dict(title='ANULA SUS BUFFS 👊 | Puños de Avalon: 3 Builds PvP en Solitario, la Más Usada y Para Empezar | Albion Online',
  desc='Los Puños de Avalon lanzan al aire con la Patada voladora y quitan todos los buffs con el Puño purificador, en una sola habilidad. Te enseño 3 builds con equipo distinto (PvP en solitario, la más usada en Europa y una para empezar desde el primer día), con las activas y pasivas de cada pieza, cómo se desbloquean las habilidades, la energía, el combo, los errores más comunes y contra qué armas ganas y sufres.',
