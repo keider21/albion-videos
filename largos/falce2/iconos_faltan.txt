@@ -1,0 +1,3 @@
+T8_ARMOR_CLOTH_KEEPER
+SPELL:Obsessive Burst
+SPELL:Relentless Assault
