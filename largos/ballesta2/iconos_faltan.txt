@@ -1,0 +1,6 @@
+T8_MAIN_1HCROSSBOW
+T8_OFF_ORB_MORGANA
+T8_SHOES_PLATE_HELL
+SPELL:Exploding Shot
+SPELL:Explosive Salvo
+SPELL:Vengeful Sprint
