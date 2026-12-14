@@ -1,0 +1,17 @@
+T8_ARMOR_CLOTH_SET3
+T8_MAIN_NATURESTAFF_CRYSTAL
+T8_OFF_LAMP_UNDEAD
+SPELL:Arcane Orb
+SPELL:Arcane Protection
+SPELL:Chain Missile
+SPELL:Empowering Beam
+SPELL:Enigma Blade
+SPELL:Frazzle
+SPELL:Hush
+SPELL:Lingering Power
+SPELL:Magic Shock
+SPELL:Mimic
+SPELL:Motivating Cleanse
+SPELL:Purging Shield
+SPELL:Refreshing Sprint
+SPELL:Untouchable
