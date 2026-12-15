@@ -1,6 +1,0 @@
-T8_CAPEITEM_FW_BRIDGEWATCH
-T8_SHOES_PLATE_SET2
-SPELL:Auto-Attack Speed
-SPELL:Fury
-SPELL:Shield Charge
-SPELL:Spectral Trident
