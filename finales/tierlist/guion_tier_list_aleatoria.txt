@@ -1,0 +1,135 @@
+[0:01] 120 armas de Albion Online, saliendo al azar. Cada una cae en su tier, con datos de duelos en solitario de los últimos 28 días.
+[0:10] No sabes cuál va a salir ni dónde va a caer. Las de la tier S aparecen en el último tramo, así que quédate, porque te enseño el equipo que llevan.
+[0:20] Cómo se lee: la KD justa compara cada arma solo en peleas con la misma diferencia de poder de objeto. Así el equipo caro no infla a nadie.
+[0:30] 1,00 es un arma normal. 1,50 significa un 50 % más de bajas por muerte que lo normal. Y menos de 1, que rinde peor que un arma normal.
+[0:41] Bastón sagrado: KD justa de 0,88. Gana el 63 % contra Grito gélido, pero solo el 26 % contra Claymore. A la tier C.
+[0:51] Sale Dos galatinas, con 0,51. Su peor cruce es Bastón maldito, con un 40 %. Va a la D.
+[1:00] Turno de Bastón ígneo: 0,85 de KD justa. Puede con Perforador de niebla, 60 %, y sufre contra Lanza de trinidad, 28 %. Tier C.
+[1:10] Gran bastón natural se queda en 1,09. Gana el 68 % contra Arco susurrante, pero solo el 34 % contra Lanza de trinidad. Cae en la B.
+[1:21] Ahora, Brazales de batalla: 1,15. Su mejor duelo: Bastón flamígero, 63 %. El peor: Lanza de trinidad, 38 %. A la tier B.
+[1:33] Alabarda: KD justa de 0,35. Cuidado con Arco de guerra: ahí se queda en el 35 %. Va a la E.
+[1:42] Sale Bastón flamígero, con 0,51. Sufre contra Claymore: gana solo el 35 %. Tier D.
+[1:49] Turno de Bastón de merodeador: 1,42 de KD justa. Sin ajustar parece mucho mejor, 2,69, porque se usa con equipo caro. Cae en la A.
+[2:00] Prisma de hielos perpetuos se queda en 0,28. Poca muestra: 679 peleas. A la tier E.
+[2:07] Ahora, Guadaña de almas: 0,66. Ojo, solo 699 peleas, tómalo con pinzas. Va a la D.
+[2:15] Espada ancha: KD justa de 1,08. Su mejor duelo: Arco susurrante, 63 %. El peor: Bastón infernal, 34 %. Tier B.
+[2:26] Sale Furia contenida, con 0,82. Poca muestra: 655 peleas. Cae en la C.
+[2:33] Turno de Hacha de guerra: 0,74 de KD justa. Gana el 68 % contra Arco de lamentaciones, pero solo el 32 % contra Pica. A la tier C.
+[2:44] Vara se queda en 1,13. Su mejor duelo: Falce de cristal, 66 %. El peor: Bastón de criatura infernal, 40 %. Va a la B.
+[2:56] Ahora, Guantes de peleador: 0,93. Puede con Arco largo, 63 %, y sufre contra Lanza de trinidad, 30 %. Tier C.
+[3:06] Bastón de doble filo: KD justa de 0,77. Sufre contra Bastón infernal: gana solo el 40 %. Cae en la C.
+[3:15] Sale Bastón de Forjacorteza, con 1,30. Su mejor cruce: Bastón ígneo, con un 66 % de victorias. A la tier A.
+[3:24] Turno de Llamacarroña: 0,67 de KD justa. Cuidado con Vara: ahí se queda en el 36 %. Va a la D.
+[3:33] Bastón de maldición de vida se queda en 1,51. Su mejor cruce: La mano de Khor, con un 65 % de victorias. Tier A.
+[3:43] Ahora, Bastón caído: 0,30. Con solo 331 peleas, el dato no es muy seguro. Cae en la E.
+[3:52] Bastón demoníaco: KD justa de 1,24. Puede con Bastón maldito, 65 %, y sufre contra Lanza de trinidad, 39 %. A la tier B.
+[4:02] Sale Gemelas asesinas, con 0,74. Sin ajustar parece mucho mejor, 1,33, porque se usa con equipo caro. Va a la C.
+[4:12] Turno de Gran bastón maldito: 0,58 de KD justa. Lleva 800 peleas registradas. Tier D.
+[4:19] Bastón metálico se queda en 1,46. Puede con Sangradora, 63 %, y sufre contra Arco de guerra, 37 %. Cae en la A.
+[4:29] Ahora, Sangradora: 1,08. Gana el 63 % contra Garras, pero solo el 36 % contra Sonido equilibrado. A la tier B.
+[4:39] Bastón divino: KD justa de 0,55. Su peor cruce es Arco de guerra, con un 36 %. Va a la D.
+[4:48] Sale Brazales de Fuerza Pulsante, con 1,01. Lleva 1.486 peleas registradas. Tier B.
+[4:55] Turno de Ballesta ligera: 0,81 de KD justa. Gana el 59 % contra La mano de Khor, pero solo el 36 % contra Bastón de fuego incontrolable. Cae en la C.
+[5:07] Bastón ártico se queda en 1,13. Sin ajustar parece mucho mejor, 2,08, porque se usa con equipo caro. A la tier B.
+[5:16] Ahora, Lanza de garza: 1,06. Puede con Espada tallada, 62 %, y sufre contra Bastón sagrado, 39 %. Va a la B.
+[5:26] Bastón druida: KD justa de 0,92. Gana el 63 % contra Bastón natural, pero solo el 38 % contra Claymore. Tier C.
+[5:36] Sale Bastón maldito, con 0,86. Su mejor duelo: Romperreinos, 61 %. El peor: Lanza de trinidad, 32 %. Cae en la C.
+[5:47] Turno de Bastón de equilibrio: 0,65 de KD justa. Poca muestra: 549 peleas. A la tier D.
+[5:55] Martillo Relámpago se queda en 1,06. Contra Dos espadas gana el 63 %. Va a la B.
+[6:02] Ahora, Crea-reyes: 0,77. Su mejor duelo: La mano de Khor, 58 %. El peor: Lanza de trinidad, 31 %. Tier C.
+[6:13] Bastón de hielo: KD justa de 0,83. Puede con Crea-reyes, 66 %, y sufre contra Calavera maldita, 32 %. Cae en la C.
+[6:23] Sale Guja, con 1,24. Lleva 752 peleas registradas. A la tier B.
+[6:30] Turno de Arco de guerra: 1,08 de KD justa. Su mejor duelo: La mano de Khor, 70 %. El peor: Lanza de trinidad, 38 %. Va a la B.
+[6:42] Sonido equilibrado se queda en 1,51. Su mejor cruce: La mano de Khor, con un 67 % de victorias. Tier A.
+[6:52] Ahora, Bastón de monje negro: 0,99. Sufre contra Martillo de la tumba: gana solo el 39 %. Cae en la C.
+[7:01] Claymore: KD justa de 1,42. Su mejor duelo: Bastón sagrado, 74 %. El peor: Invocador de luz, 38 %. A la tier A.
+[7:12] Sale Martillo, con 0,46. Cuidado con Dos espadas: ahí se queda en el 39 %. Va a la E.
+[7:21] Turno de Bastón arcano: 1,01 de KD justa. Gana el 61 % contra Arco susurrante, pero solo el 34 % contra Lanza de trinidad. Tier B.
+[7:31] Arco de lamentaciones se queda en 0,38. Su peor cruce es Dos espadas, con un 28 %. Cae en la E.
+[7:40] Ahora, Guardabosques: 1,00. Poca muestra: 638 peleas. A la tier B.
+[7:47] Bastón glacial: KD justa de 0,78. Ojo, solo 558 peleas, tómalo con pinzas. Va a la C.
+[7:55] Sale Guanteletes de púas, con 0,62. Su peor cruce es Dos espadas, con un 37 %. Tier D.
+[8:03] Turno de Patas de oso: 0,77 de KD justa. Sin ajustar parece mucho mejor, 1,79, porque se usa con equipo caro. Cae en la C.
+[8:14] Ballesta se queda en 0,88. Gana el 64 % contra Arco susurrante, pero solo el 36 % contra Vara. A la tier C.
+[8:23] Ahora, Bastón Putrefacto: 0,70. Con solo 450 peleas, el dato no es muy seguro. Va a la D.
+[8:32] Martillo largo: KD justa de 1,18. Su mejor cruce: Arco largo, con un 63 % de victorias. Tier B.
+[8:41] Sale Repetidora de desconsuelo, con 0,92. Lleva 823 peleas registradas. Cae en la C.
+[8:48] Turno de Bastón de escarcha: 0,95 de KD justa. Con solo 667 peleas, el dato no es muy seguro. A la tier C.
+[8:57] Bastón de azufre se queda en 0,38. Poca muestra: 422 peleas. Va a la E.
+[9:05] Ahora, Modelador de energía: 1,18. Gana el 65 % contra Bastón de infortunio, pero solo el 37 % contra Claymore. Tier A.
+[9:15] Guja fisurante: KD justa de 0,72. Con solo 382 peleas, el dato no es muy seguro. Cae en la D.
+[9:23] Sale Daga, con 0,99. Puede con Perforador de niebla, 63 %, y sufre contra Lanza de trinidad, 37 %. A la tier B.
+[9:33] Turno de Grito gélido: 1,19 de KD justa. Gana el 63 % contra Guantes de peleador, pero solo el 37 % contra Bastón sagrado. Va a la B.
+[9:45] Bastón de redención se queda en 0,19. Con solo 443 peleas, el dato no es muy seguro. Tier E.
+[9:53] Ahora, Hoja infinita: 0,71. Lleva 754 peleas registradas. Cae en la D.
+[10:00] Vamos por la mitad. Si te está sirviendo, suscríbete ahora, que las de la tier S todavía no han salido.
+[10:07] Buscador de grial: KD justa de 0,97. Su mejor cruce: Hacha de guerra, con un 57 % de victorias. A la tier C.
+[10:17] Sale Falce de cristal, con 0,60. Sin ajustar parece mucho mejor, 0,92, porque se usa con equipo caro. Va a la D.
+[10:26] Turno de Bastón salvaje: 1,30 de KD justa. Su mejor cruce: Bastón ígneo, con un 64 % de victorias. Tier A.
+[10:36] Bastón de brujería se queda en 0,96. Sufre contra Dos espadas: gana solo el 44 %. Cae en la C.
+[10:45] Ahora, Bastón de infortunio: 0,74. Su peor cruce es Lanza de trinidad, con un 33 %. A la tier D.
+[10:54] Perforador de niebla: KD justa de 0,45. Cuidado con Claymore: ahí se queda en el 36 %. Va a la D.
+[11:03] Sale Bastón de criatura infernal, con 1,20. Gana el 60 % contra Vara, pero solo el 39 % contra Bastón infernal. Tier B.
+[11:13] Turno de Concedemuertes: 1,01 de KD justa. Sin ajustar parece mucho mejor, 1,55, porque se usa con equipo caro. Cae en la B.
+[11:23] Dos espadas se queda en 1,24. Puede con Arco de lamentaciones, 72 %, y sufre contra Calavera maldita, 34 %. A la tier A.
+[11:33] Ahora, Arco: 0,99. Gana el 62 % contra La mano de Khor, pero solo el 34 % contra Lanza de trinidad. Va a la B.
+[11:44] Gran bastón sagrado: KD justa de 0,41. Su peor cruce es Claymore, con un 28 %. Tier E.
+[11:52] Sale Zarpas osunas, con 0,85. Cuidado con Vara: ahí se queda en el 39 %. Cae en la C.
+[12:01] Turno de Gran bastón arcano: 1,05 de KD justa. Ojo, solo 413 peleas, tómalo con pinzas. A la tier B.
+[12:10] Santificador se queda en 0,31. Su peor cruce es Hoja doble fantasma, con un 29 %. Va a la E.
+[12:18] Ahora, Bastón primitivo: 0,71. Poca muestra: 347 peleas. Tier D.
+[12:25] Garras: KD justa de 0,88. Gana el 61 % contra Lanzasaetas, pero solo el 37 % contra Sangradora. Cae en la C.
+[12:34] Sale Espada tallada, con 1,02. Sin ajustar parece mucho mejor, 1,63, porque se usa con equipo caro. A la tier B.
+[12:43] Turno de Arco susurrante: 0,61 de KD justa. Cuidado con Gran bastón natural: ahí se queda en el 32 %. Va a la D.
+[12:54] Daga doble se queda en 0,77. Gana el 64 % contra Bastón sagrado, pero solo el 33 % contra Martillo de la tumba. Tier C.
+[13:04] Ahora, Puños de Avalon: 1,16. Su mejor duelo: Bastón natural, 62 %. El peor: Arco Cruzacielos, 37 %. Cae en la B.
+[13:15] Juradores: KD justa de 0,88. Puede con Patas de oso, 61 %, y sufre contra Arco de guerra, 43 %. A la tier C.
+[13:25] Sale Bastón astral, con 0,92. Lleva 769 peleas registradas. Va a la C.
+[13:32] Turno de La mano de Khor: 0,52 de KD justa. Su mejor duelo: Bastón divino, 58 %. El peor: Calavera maldita, 26 %. Tier D.
+[13:43] Colmillo demoníaco se queda en 0,52. Cuidado con Vara: ahí se queda en el 39 %. Cae en la D.
+[13:52] Ahora, Ira de Vendetta: 1,00. Gana el 64 % contra Guadaña infernal, pero solo el 32 % contra Pica. A la tier B.
+[14:02] Arco de Badon: KD justa de 0,87. Su mejor duelo: Falce de cristal, 67 %. El peor: Lanza de trinidad, 30 %. Va a la C.
+[14:14] Sale Hoja doble fantasma, con 1,25. Puede con Santificador, 71 %, y sufre contra Arco Cruzacielos, 38 %. Tier A.
+[14:23] Turno de Romperreinos: 0,37 de KD justa. Sufre contra Arco de Badon: gana solo el 35 %. Cae en la E.
+[14:33] Portador del alba se queda en 1,37. Su mejor duelo: La mano de Khor, 66 %. El peor: Bastón de Caminallamas, 43 %. A la tier A.
+[14:45] Ahora, Bastón de toque de vida: 0,48. Cuidado con Claymore: ahí se queda en el 30 %. Va a la D.
+[14:54] Maza: KD justa de 0,88. Gana el 62 % contra Arco susurrante, pero solo el 36 % contra Ballesta pesada. Tier C.
+[15:04] Sale Guadaña infernal, con 0,81. Su mejor duelo: Garras, 61 %. El peor: Ballesta pesada, 35 %. Cae en la C.
+[15:14] Turno de Maza íncubo: 0,33 de KD justa. Poca muestra: 386 peleas. A la tier E.
+[15:22] Arco largo se queda en 0,64. Gana el 61 % contra Bastón flamígero, pero solo el 31 % contra Lanza de trinidad. Va a la D.
+[15:32] Ahora, Manos infernales: 1,14. Su mejor duelo: Arco de Badon, 62 %. El peor: Bastón infernal, 38 %. Tier B.
+[15:43] Canción del despertar: KD justa de 0,69. Lleva 714 peleas registradas. Cae en la D.
+[15:51] Sale Bastón natural, con 0,42. Sufre contra Claymore: gana solo el 33 %. A la tier E.
+[15:59] Lanza de trinidad: 1,79 de KD justa en 8.914 peleas. Gana el 72 % de los duelos contra Bastón ígneo. Su cruce más difícil es Portador del alba: 39 %. Directa a la tier S.
+[16:13] En PvP en general, lo que más se lleva con ella: en la cabeza Capucha de cazador, en el pecho Túnica de clérigo, en los pies Botas reales, y la Capa de Thetford.
+[16:24] Turno de Mano de justicia: 0,73 de KD justa. Con solo 516 peleas, el dato no es muy seguro. Va a la C.
+[16:34] Desintegradoras de Luz se queda en 1,43. Sin ajustar parece mucho mejor, 2,26, porque se usa con equipo caro. Tier A.
+[16:43] Calavera maldita: 1,57 de KD justa en 3.974 peleas. Gana el 74 % de los duelos contra La mano de Khor. Su cruce más difícil es Lanza de trinidad: 40 %. Directa a la tier S.
+[16:57] En PvP en general, lo que más se lleva con ella: en la cabeza Capucha de cazador, en el pecho Chaqueta de mercenario, en los pies Botas de demonio, y la Capa de Martlock.
+[17:09] Martillo de la tumba: 1,67 de KD justa en 10.502 peleas. Gana el 67 % de los duelos contra Daga doble. Su cruce más difícil es Calavera maldita: 40 %. Directa a la tier S.
+[17:23] En PvP en general, lo que más se lleva con ella: en la cabeza Hábito de mago, en el pecho Armadura de soldado, en los pies Zapatos de cazador, y la Capa de Contrabandista.
+[17:35] Ahora, Bastón de fuego incontrolable: 1,45. Gana el 71 % contra La mano de Khor, pero solo el 38 % contra Arco Cruzacielos. Cae en la A.
+[17:46] Martillos de forja: KD justa de 1,01. Su mejor duelo: La mano de Khor, 61 %. El peor: Lanza, 39 %. A la tier B.
+[17:58] Bastón de Caminallamas: 1,54 de KD justa en 7.289 peleas. Gana el 68 % de los duelos contra Bastón de hielo. Todavía no hay ningún arma contra la que pierda con claridad. Directa a la tier S.
+[18:12] En PvP en general, lo que más se lleva con ella: en la otra mano Partecaras, en la cabeza Hábito de diablo, en el pecho Túnica de sectario, en los pies Zapatos de tenacidad, y la Capa de Contrabandista.
+[18:26] Arco Cruzacielos: 1,69 de KD justa en 7.685 peleas. Gana el 66 % de los duelos contra Guantes de peleador. Todavía no hay ningún arma contra la que pierda con claridad. Directa a la tier S.
+[18:40] En PvP en general, lo que más se lleva con ella: en la cabeza Hábito de pureza, en el pecho Chaqueta de asesino, en los pies Zapatos de tenacidad, y la Capa de Contrabandista.
+[18:52] Sale Cazaespíritus, con 0,66. Poca muestra: 662 peleas. Va a la D.
+[18:58] Turno de Bastón infernal: 1,25 de KD justa. Gana el 66 % contra Espada tallada, pero solo el 33 % contra Lanza de trinidad. Tier A.
+[19:09] Pica se queda en 1,40. Su mejor duelo: Ira de Vendetta, 68 %. El peor: Portador del alba, 41 %. Cae en la A.
+[19:20] Ahora, Hoja Clarent: 0,79. Puede con La mano de Khor, 59 %, y sufre contra Sonido equilibrado, 36 %. A la tier C.
+[19:31] Gran bastón de hielo: KD justa de 1,23. Gana el 66 % contra La mano de Khor, pero solo el 39 % contra Lanza de trinidad. Va a la B.
+[19:42] Sale Lanzasaetas, con 1,04. Su mejor duelo: La mano de Khor, 63 %. El peor: Martillo de la tumba, 34 %. Tier B.
+[19:53] Turno de Invocador de luz: 1,36 de KD justa. Puede con Bastón ígneo, 64 %, y sufre contra Arco Cruzacielos, 38 %. Cae en la A.
+[20:04] Invocador oscuro se queda en 1,11. Gana el 63 % contra Gran martillo, pero solo el 40 % contra Bastón infernal. A la tier B.
+[20:14] Ahora, Lanza: 1,26. Su mejor duelo: La mano de Khor, 63 %. El peor: Bastón de maldición de vida, 40 %. Va a la A.
+[20:26] Queda una sola arma de la tier S. Antes de verla, suscríbete, que voy a seguir sacando guías de estas armas.
+[20:34] Maza de lecho de roca: 1,79 de KD justa en 391 peleas. Pero ojo: con tan poca gente usándola, no la tomes como segura. Sin ajustar, su KD es de 0,62. Directa a la tier S.
+[20:48] En PvP en general, lo que más se lleva con ella: en la otra mano Aegis Astral, en la cabeza Capucha de asesino, en el pecho Armadura de demonio, en los pies Zapatos de acechador, y la Capa de Contrabandista.
+[21:02] Bastón de luna sangrienta: KD justa de 0,70. Cuidado con Lanzasaetas: ahí se queda en el 38 %. Tier D.
+[21:11] Sale Bastón oculto, con 1,04. Ojo, solo 306 peleas, tómalo con pinzas. Cae en la B.
+[21:19] Turno de Gran martillo: 1,35 de KD justa. Su mejor duelo: Daga doble, 65 %. El peor: Invocador oscuro, 37 %. A la tier A.
+[21:30] Ballesta pesada se queda en 1,32. Puede con La mano de Khor, 69 %, y sufre contra Lanza de trinidad, 36 %. Va a la A.
+[21:41] Resumen: en la tier S quedan Lanza de trinidad, Calavera maldita, Martillo de la tumba, Bastón de Caminallamas, Arco Cruzacielos y Maza de lecho de roca.
+[21:51] Recuerda que la tier list sale de duelos en solitario. En grupo cambia por completo, y una buena mano vale más que una letra.
+[22:00] ¿En qué tier está tu arma? Déjamelo en los comentarios, dime cuál quieres en una guía completa y suscríbete.
