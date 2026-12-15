@@ -4,6 +4,8 @@ H=os.path.dirname(os.path.abspath(__file__));ED=os.path.abspath(f'{H}/../..')
 LIB=f'{ED}/videos de albion/recursos';ICO=f'{H}/ico';REF=f'{H}/ref'
 D=json.load(open(f'{H}/data.json',encoding='utf8'));B=json.load(open(f'{H}/builds.json',encoding='utf8'))
 ES={r['en']:r['es'] for r in D}
+MIN=int(os.environ.get('MIN_PELEAS','0'));D=[r for r in D if r['fights']>=MIN]  # quita armas con pocas peleas
+NOIC=os.environ.get('NOICONS')
 os.makedirs(ICO,exist_ok=True);os.makedirs(REF,exist_ok=True)
 
 def rama(i):
@@ -49,10 +51,12 @@ def build_of(wid):
         out.append((i,sl,NAMES[i]))
     return out
 
-for r in D: icono(r['id'])
+for r in D:
+    if not NOIC: icono(r['id'])
 BUILDS={r['id']:build_of(r['id']) for r in D if r['tier']=='S'}
 for b in BUILDS.values():
-    for i,_,_ in b: icono(i)
+    for i,_,_ in b:
+        if not NOIC: icono(i)
 
 # ---------- guion ----------
 num=lambda x:f'{x:.2f}'.replace('.',',')
@@ -91,7 +95,7 @@ def carta(r):
 SEED=20261214;rng=random.Random(SEED)
 otros=[r for r in D if r['tier']!='S'];eses=[r for r in D if r['tier']=='S']
 rng.shuffle(otros);rng.shuffle(eses)
-N=len(D);FIN=24;CORTE=N-FIN
+N=len(D);FIN=24;CORTE=N-FIN;SZ=-(-N//5)
 fin=otros[CORTE:]+eses;rng.shuffle(fin);orden=otros[:CORTE]+fin
 def malos(o):
     return sum(rama(o[i]['id'])==rama(o[i-1]['id']) for i in range(1,len(o)))+sum(o[i]['tier']==o[i-1]['tier']==o[i-2]['tier'] for i in range(2,len(o)))
@@ -109,7 +113,7 @@ say('hook2','El KD justo son las kills por cada muerte, comparadas con otras arm
 say('hook3','En cada arma verás contra cuáles gana y contra cuáles pierde, con el porcentaje de victoria a igual IP. El KD sale de todas sus peleas, no solo de esos duelos.',{'cards':[],'big':'<span class="g">GANA</span> y <span class="r">PIERDE</span>','chips':['Hasta 5 y 5 duelos','A igual IP']})
 vistas_s=0;n=0
 for idx,r in enumerate(orden):
-    sec=min(idx//24,4)+1;k=f't{sec}_{idx:03d}'
+    sec=min(idx//SZ,4)+1;k=f't{sec}_{idx:03d}'
     if idx==N//2: say(f't{sec}_{idx:03d}0','Vamos por la mitad. Si te está sirviendo, suscríbete ahora, que las de la tier S todavía no han salido.',{'cards':[],'big':'<span class="r">SUSCRÍBETE</span>','chips':['La tier S está por salir']})
     if r['tier']=='S':
         vistas_s+=1
@@ -149,15 +153,15 @@ for i,(k,txt,_) in enumerate(LINES):
 total=round(t+2.5,2)
 C_=['#ff9a6b','#b34512','rgba(230,100,30,.35)']
 SEC=[['hook','INTRO','pvp_combate.jpg',20,C_],
- ['t1','ARMAS <b>1 A 24</b>','mazmorra_oscura.jpg',0,['#c78bff','#5a1fa8','rgba(140,70,230,.35)']],
- ['t2','ARMAS <b>25 A 48</b>','corr_07.jpeg',-30,['#6fc3ff','#1d5fa8','rgba(60,140,230,.35)']],
- ['t3','ARMAS <b>49 A 72</b>','pvp_grupo.jpg',100,['#7ff0b0','#1d8a55','rgba(50,200,120,.3)']],
- ['t4','ARMAS <b>73 A 96</b>','corr_02.jpeg',30,['#ffd36b','#b8860b','rgba(230,170,40,.35)']],
+ ['t1',f'ARMAS <b>{0*SZ+1} A {1*SZ}</b>','mazmorra_oscura.jpg',0,['#c78bff','#5a1fa8','rgba(140,70,230,.35)']],
+ ['t2',f'ARMAS <b>{1*SZ+1} A {2*SZ}</b>','corr_07.jpeg',-30,['#6fc3ff','#1d5fa8','rgba(60,140,230,.35)']],
+ ['t3',f'ARMAS <b>{2*SZ+1} A {3*SZ}</b>','pvp_grupo.jpg',100,['#7ff0b0','#1d8a55','rgba(50,200,120,.3)']],
+ ['t4',f'ARMAS <b>{3*SZ+1} A {4*SZ}</b>','corr_02.jpeg',30,['#ffd36b','#b8860b','rgba(230,170,40,.35)']],
  ['t5','ÚLTIMO <b>TRAMO</b>','dragon.jpg',0,['#ff6b6b','#b3122e','rgba(220,30,60,.35)']],
  ['fin','RESUMEN','mapa_mundo.jpg',300,['#ffe08a','#a87a1d','rgba(230,190,60,.35)']]]
 for s in SEC:
     c=glob.glob(f'{LIB}/**/{s[2]}',recursive=True)
-    shutil.copy(c[0],f'{REF}/{s[2]}')
+    if c: shutil.copy(c[0],f'{REF}/{s[2]}')
 board=[]
 for i,(k,txt,sc) in enumerate(LINES):
     c=sc.get('w')
@@ -181,15 +185,15 @@ ts=lambda s:f'{int(s//60)}:{int(s%60):02d}'
 ini={}
 for l,(k,_,_) in zip(lines,LINES):
     ini.setdefault(k.split('_')[0] if '_' in k else k[:3] if k.startswith('fin') else 'hook',l['s'])
-cap=[('0:00','Qué es el KD justo')]+[(ts(ini[f't{j}']),n_) for j,n_ in enumerate(['Armas 1 a 24','Armas 25 a 48','Mitad de la lista','Del arma 73 a la 96','Último tramo: aquí salen las de la tier S'],1)]+[(ts(ini['fin']),'Resumen de la tier list')]
+cap=[('0:00','Qué es el KD justo')]+[(ts(ini[f't{j}']),n_) for j,n_ in enumerate([f'Armas 1 a {SZ}',f'Armas {SZ+1} a {2*SZ}','Mitad de la lista',f'Del arma {3*SZ+1} a la {4*SZ}','Último tramo: aquí salen las de la tier S'],1)]+[(ts(ini['fin']),'Resumen de la tier list')]
 json.dump(cap,open(f'{H}/capitulos.json','w',encoding='utf8'),ensure_ascii=False)
 pub=f"""# Tier list de armas v2 (vídeo largo, sin audio por ahora)
 
 ## Título
-TIER LIST de las 120 armas de Albion Online según su KD justo (PvP en solitario)
+TIER LIST de las {N} armas de Albion Online según su KD justo (PvP en solitario)
 
 ## Descripción
-Las 120 armas de Albion Online según su KD justo en duelos en solitario de los últimos 28 días, con los duelos que cada una gana y pierde (servidor de Américas, albionfreemarket.com). Las de la tier S salen en el último tramo, con el equipo más usado con ellas en PvP en general.
+Las {N} armas de Albion Online según su KD justo en duelos en solitario de los últimos 28 días, con los duelos que cada una gana y pierde (servidor de Américas, albionfreemarket.com). Las de la tier S salen en el último tramo, con el equipo más usado con ellas en PvP en general.
 
 ¿En qué tier está tu arma? Déjalo en los comentarios y suscríbete para más guías.
 
