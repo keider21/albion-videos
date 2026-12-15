@@ -62,7 +62,7 @@ SHEL=T+'HEAD_PLATE_SET1';MJ=T+'ARMOR_LEATHER_SET1';MART=T+'CAPEITEM_FW_MARTLOCK'
 KHEL=T+'HEAD_PLATE_SET2';SARM=T+'ARMOR_PLATE_SET1';KBOOT=T+'SHOES_PLATE_SET2';BRID=T+'CAPEITEM_FW_BRIDGEWATCH'
 PV=T+'POTION_COOLDOWN'
 SCENES={
-'hook1':R(C(item(WEP,'Lanza de trinidad','SALTA · INMOVILIZA · BUFFA',kw='lanza',size=170)),C(R(bigsp('Spirit Spear','Q · LANZA ESPIRITUAL',kw='salta'),bigsp('Spectral Trident','E · TRIDENTE',kw='tridente'),nw=True))),
+'hook1':R(C(item(WEP,'Lanza de trinidad','SALTA · INMOVILIZA · BUFFA',kw='lanza',size=170)),C(R(bigsp('Spirit Spear','Q · LANZA',kw='salta'),bigsp('Spectral Trident','E · TRIDENTE',kw='tridente'),nw=True))),
 'hook2':C(big('<span class="g">3 BUILDS</span> distintas',kw='tres'),R(chip('1 · PvP solo (la más usada)','ko',kw='solitario',fs=16),chip('2 · PvE','gd',kw='pve'),chip('3 · Grupo','ok',kw='grupo')),R(item(HUNT,'','',kw='',size=64),item(MJ,'','',kw='',size=64),item(KHEL,'','',kw='',size=64),item(PV,'','',kw='',size=64))),
 'base1':R(bigsp('Lunging Strike','Q · GOLPE ACUCHILLADOR',kw='acuchillador'),bigsp('Spirit Spear','Q · LANZA ESPIRITUAL',kw='espiritual')),
 'base2':R(bigsp('Forest of Spears','BOSQUE DE LANZAS',kw='bosque'),bigsp('Inner Focus','ENFOQUE INTERNO',kw='enfoque'),bigsp('Cripple','LISIAR',kw='lisiar'),bigsp('Deflecting Spin','ROTACIÓN',kw='rotacion'),bigsp('Impaler','EMPALADOR',kw='empalador'),bigsp('Harpoon','ARPÓN',kw='arpon'),nw=True),
