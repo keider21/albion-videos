@@ -1,0 +1,5053 @@
+[
+ {
+  "tier": "S",
+  "name": "Trinity Spear",
+  "id": "T8_2H_TRIDENT_UNDEAD",
+  "en": "Trinity Spear",
+  "rank": 1,
+  "kd_fair": 1.8,
+  "kd": 1.77,
+  "pick": "1.1%",
+  "fights": 9096,
+  "used": "4.2",
+  "strong": [
+   [
+    "Fire Staff",
+    72,
+    413
+   ],
+   [
+    "Brawler Gloves",
+    70,
+    176
+   ],
+   [
+    "Bow of Badon",
+    70,
+    178
+   ],
+   [
+    "Longbow",
+    69,
+    119
+   ],
+   [
+    "Kingmaker",
+    69,
+    35
+   ]
+  ],
+  "weak": [
+   [
+    "Daybreaker",
+    39,
+    182
+   ]
+  ],
+  "es": "Lanza de trinidad"
+ },
+ {
+  "tier": "S",
+  "name": "Bedrock Mace",
+  "id": "T8_MAIN_ROCKMACE_KEEPER",
+  "en": "Bedrock Mace",
+  "rank": 2,
+  "kd_fair": 1.78,
+  "kd": 0.61,
+  "pick": "0.1%",
+  "fights": 401,
+  "used": "4.0",
+  "strong": [],
+  "weak": [],
+  "es": "Maza de lecho de roca"
+ },
+ {
+  "tier": "S",
+  "name": "Skystrider Bow",
+  "id": "T8_2H_BOW_CRYSTAL",
+  "en": "Skystrider Bow",
+  "rank": 3,
+  "kd_fair": 1.69,
+  "kd": 2.42,
+  "pick": "1.0%",
+  "fights": 7791,
+  "used": "4.3",
+  "strong": [
+   [
+    "Brawler Gloves",
+    66,
+    101
+   ],
+   [
+    "Bow of Badon",
+    64,
+    351
+   ],
+   [
+    "Greataxe",
+    63,
+    167
+   ],
+   [
+    "Fists of Avalon",
+    63,
+    162
+   ],
+   [
+    "Wildfire Staff",
+    62,
+    44
+   ]
+  ],
+  "weak": [],
+  "es": "Arco Cruzacielos"
+ },
+ {
+  "tier": "S",
+  "name": "Tombhammer",
+  "id": "T8_2H_HAMMER_UNDEAD",
+  "en": "Tombhammer",
+  "rank": 4,
+  "kd_fair": 1.66,
+  "kd": 2,
+  "pick": "1.3%",
+  "fights": 10627,
+  "used": "6.1",
+  "strong": [
+   [
+    "Dagger Pair",
+    67,
+    151
+   ],
+   [
+    "Boltcasters",
+    66,
+    167
+   ],
+   [
+    "Whispering Bow",
+    64,
+    66
+   ],
+   [
+    "Bear Paws",
+    64,
+    148
+   ],
+   [
+    "Nature Staff",
+    64,
+    37
+   ]
+  ],
+  "weak": [
+   [
+    "Cursed Skull",
+    39,
+    75
+   ]
+  ],
+  "es": "Martillo de la tumba"
+ },
+ {
+  "tier": "S",
+  "name": "Cursed Skull",
+  "id": "T8_2H_SKULLORB_HELL",
+  "en": "Cursed Skull",
+  "rank": 5,
+  "kd_fair": 1.56,
+  "kd": 1.29,
+  "pick": "0.5%",
+  "fights": 4029,
+  "used": "4.2",
+  "strong": [
+   [
+    "Greataxe",
+    74,
+    66
+   ],
+   [
+    "Frost Staff",
+    68,
+    46
+   ],
+   [
+    "Dual Swords",
+    66,
+    195
+   ],
+   [
+    "Brawler Gloves",
+    64,
+    72
+   ],
+   [
+    "Bloodletter",
+    63,
+    59
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    40,
+    60
+   ]
+  ],
+  "es": "Calavera maldita"
+ },
+ {
+  "tier": "S",
+  "name": "Flamewalker Staff",
+  "id": "T8_MAIN_FIRESTAFF_CRYSTAL",
+  "en": "Flamewalker Staff",
+  "rank": 6,
+  "kd_fair": 1.54,
+  "kd": 3.47,
+  "pick": "0.9%",
+  "fights": 7377,
+  "used": "4.3",
+  "strong": [
+   [
+    "Frost Staff",
+    68,
+    102
+   ],
+   [
+    "Chillhowl",
+    61,
+    68
+   ],
+   [
+    "Dagger Pair",
+    60,
+    118
+   ],
+   [
+    "Bear Paws",
+    60,
+    133
+   ],
+   [
+    "Great Frost Staff",
+    60,
+    50
+   ]
+  ],
+  "weak": [],
+  "es": "Bastón de Caminallamas"
+ },
+ {
+  "tier": "A",
+  "name": "Evensong",
+  "id": "T8_2H_ARCANE_RINGPAIR_AVALON",
+  "en": "Evensong",
+  "rank": 8,
+  "kd_fair": 1.5,
+  "kd": 1.56,
+  "pick": "0.7%",
+  "fights": 5347,
+  "used": "4.2",
+  "strong": [
+   [
+    "Greataxe",
+    67,
+    91
+   ],
+   [
+    "Frost Staff",
+    66,
+    46
+   ],
+   [
+    "Clarent Blade",
+    66,
+    35
+   ],
+   [
+    "Blight Staff",
+    65,
+    47
+   ],
+   [
+    "Longbow",
+    64,
+    94
+   ]
+  ],
+  "weak": [],
+  "es": "Sonido equilibrado"
+ },
+ {
+  "tier": "A",
+  "name": "Lifecurse Staff",
+  "id": "T8_MAIN_CURSEDSTAFF_UNDEAD",
+  "en": "Lifecurse Staff",
+  "rank": 7,
+  "kd_fair": 1.51,
+  "kd": 1.8,
+  "pick": "0.8%",
+  "fights": 6504,
+  "used": "6.1",
+  "strong": [
+   [
+    "Greataxe",
+    65,
+    154
+   ],
+   [
+    "Blight Staff",
+    63,
+    49
+   ],
+   [
+    "Bow of Badon",
+    63,
+    193
+   ],
+   [
+    "Infernal Scythe",
+    62,
+    56
+   ],
+   [
+    "Longbow",
+    62,
+    210
+   ]
+  ],
+  "weak": [],
+  "es": "Bastón de maldición de vida"
+ },
+ {
+  "tier": "A",
+  "name": "Iron-clad Staff",
+  "id": "T8_2H_IRONCLADEDSTAFF",
+  "en": "Iron-clad Staff",
+  "rank": 9,
+  "kd_fair": 1.45,
+  "kd": 0.68,
+  "pick": "0.2%",
+  "fights": 1690,
+  "used": "4.0",
+  "strong": [
+   [
+    "Bloodletter",
+    63,
+    86
+   ],
+   [
+    "Dagger Pair",
+    60,
+    33
+   ],
+   [
+    "Greataxe",
+    59,
+    35
+   ],
+   [
+    "Cursed Staff",
+    58,
+    61
+   ]
+  ],
+  "weak": [
+   [
+    "Warbow",
+    36,
+    44
+   ]
+  ],
+  "es": "Bastón metálico"
+ },
+ {
+  "tier": "A",
+  "name": "Wildfire Staff",
+  "id": "T8_MAIN_FIRESTAFF_KEEPER",
+  "en": "Wildfire Staff",
+  "rank": 10,
+  "kd_fair": 1.45,
+  "kd": 1,
+  "pick": "0.7%",
+  "fights": 5850,
+  "used": "5.1",
+  "strong": [
+   [
+    "Greataxe",
+    71,
+    106
+   ],
+   [
+    "Nature Staff",
+    67,
+    33
+   ],
+   [
+    "Battleaxe",
+    66,
+    357
+   ],
+   [
+    "Light Crossbow",
+    64,
+    48
+   ],
+   [
+    "Whispering Bow",
+    63,
+    37
+   ]
+  ],
+  "weak": [
+   [
+    "Skystrider Bow",
+    38,
+    44
+   ],
+   [
+    "Trinity Spear",
+    40,
+    70
+   ]
+  ],
+  "es": "Bastón de fuego incontrolable"
+ },
+ {
+  "tier": "A",
+  "name": "Arclight Blasters",
+  "id": "T8_2H_DUALCROSSBOW_CRYSTAL",
+  "en": "Arclight Blasters",
+  "rank": 11,
+  "kd_fair": 1.43,
+  "kd": 2.26,
+  "pick": "0.3%",
+  "fights": 2641,
+  "used": "4.3",
+  "strong": [
+   [
+    "Fists of Avalon",
+    61,
+    59
+   ],
+   [
+    "Fire Staff",
+    61,
+    79
+   ],
+   [
+    "Longbow",
+    60,
+    57
+   ],
+   [
+    "Bow of Badon",
+    59,
+    86
+   ],
+   [
+    "Battleaxe",
+    58,
+    153
+   ]
+  ],
+  "weak": [],
+  "es": "Desintegradoras de Luz"
+ },
+ {
+  "tier": "A",
+  "name": "Claymore",
+  "id": "T8_2H_CLAYMORE",
+  "en": "Claymore",
+  "rank": 12,
+  "kd_fair": 1.42,
+  "kd": 1.32,
+  "pick": "3.1%",
+  "fights": 25740,
+  "used": "5.1",
+  "strong": [
+   [
+    "Holy Staff",
+    74,
+    408
+   ],
+   [
+    "Great Holy Staff",
+    71,
+    31
+   ],
+   [
+    "Lifetouch Staff",
+    70,
+    42
+   ],
+   [
+    "Greataxe",
+    69,
+    442
+   ],
+   [
+    "Bow of Badon",
+    68,
+    602
+   ]
+  ],
+  "weak": [
+   [
+    "Lightcaller",
+    39,
+    66
+   ],
+   [
+    "Polehammer",
+    41,
+    108
+   ],
+   [
+    "Trinity Spear",
+    42,
+    365
+   ],
+   [
+    "Tombhammer",
+    43,
+    372
+   ],
+   [
+    "Great Hammer",
+    44,
+    157
+   ]
+  ],
+  "es": "Claymore"
+ },
+ {
+  "tier": "A",
+  "name": "Prowling Staff",
+  "id": "T8_2H_SHAPESHIFTER_SET1",
+  "en": "Prowling Staff",
+  "rank": 13,
+  "kd_fair": 1.41,
+  "kd": 2.68,
+  "pick": "1.0%",
+  "fights": 8384,
+  "used": "5.2",
+  "strong": [
+   [
+    "Bow of Badon",
+    63,
+    198
+   ],
+   [
+    "Bear Paws",
+    61,
+    188
+   ],
+   [
+    "Frost Staff",
+    59,
+    113
+   ],
+   [
+    "Longbow",
+    59,
+    228
+   ],
+   [
+    "Spear",
+    58,
+    216
+   ]
+  ],
+  "weak": [],
+  "es": "Bastón de merodeador"
+ },
+ {
+  "tier": "A",
+  "name": "Pike",
+  "id": "T8_2H_SPEAR",
+  "en": "Pike",
+  "rank": 14,
+  "kd_fair": 1.39,
+  "kd": 1.14,
+  "pick": "0.6%",
+  "fights": 4561,
+  "used": "5.1",
+  "strong": [
+   [
+    "Great Fire Staff",
+    68,
+    31
+   ],
+   [
+    "Battleaxe",
+    68,
+    200
+   ],
+   [
+    "Dagger Pair",
+    66,
+    79
+   ],
+   [
+    "Bear Paws",
+    65,
+    72
+   ],
+   [
+    "Holy Staff",
+    65,
+    52
+   ]
+  ],
+  "weak": [
+   [
+    "Daybreaker",
+    40,
+    86
+   ],
+   [
+    "Fists of Avalon",
+    42,
+    104
+   ]
+  ],
+  "es": "Pica"
+ },
+ {
+  "tier": "A",
+  "name": "Daybreaker",
+  "id": "T8_MAIN_SPEAR_LANCE_AVALON",
+  "en": "Daybreaker",
+  "rank": 15,
+  "kd_fair": 1.37,
+  "kd": 1.71,
+  "pick": "1.2%",
+  "fights": 9409,
+  "used": "4.2",
+  "strong": [
+   [
+    "Greataxe",
+    65,
+    160
+   ],
+   [
+    "Crossbow",
+    64,
+    43
+   ],
+   [
+    "Dagger Pair",
+    63,
+    138
+   ],
+   [
+    "Brawler Gloves",
+    61,
+    164
+   ],
+   [
+    "Trinity Spear",
+    61,
+    182
+   ]
+  ],
+  "weak": [
+   [
+    "Flamewalker Staff",
+    43,
+    93
+   ]
+  ],
+  "es": "Portador del alba"
+ },
+ {
+  "tier": "A",
+  "name": "Lightcaller",
+  "id": "T8_2H_SHAPESHIFTER_AVALON",
+  "en": "Lightcaller",
+  "rank": 17,
+  "kd_fair": 1.35,
+  "kd": 1.82,
+  "pick": "0.2%",
+  "fights": 1946,
+  "used": "4.2",
+  "strong": [
+   [
+    "Fire Staff",
+    64,
+    49
+   ],
+   [
+    "Claymore",
+    62,
+    66
+   ],
+   [
+    "Deathgivers",
+    60,
+    71
+   ],
+   [
+    "Warbow",
+    59,
+    105
+   ]
+  ],
+  "weak": [
+   [
+    "Skystrider Bow",
+    38,
+    33
+   ]
+  ],
+  "es": "Invocador de luz"
+ },
+ {
+  "tier": "A",
+  "name": "Great Hammer",
+  "id": "T8_2H_HAMMER",
+  "en": "Great Hammer",
+  "rank": 16,
+  "kd_fair": 1.35,
+  "kd": 1.36,
+  "pick": "0.6%",
+  "fights": 4675,
+  "used": "5.1",
+  "strong": [
+   [
+    "Dagger Pair",
+    65,
+    100
+   ],
+   [
+    "Deathgivers",
+    62,
+    165
+   ],
+   [
+    "Dagger",
+    61,
+    97
+   ],
+   [
+    "Bow of Badon",
+    61,
+    110
+   ],
+   [
+    "Greataxe",
+    61,
+    90
+   ]
+  ],
+  "weak": [
+   [
+    "Shadowcaller",
+    37,
+    52
+   ]
+  ],
+  "es": "Gran martillo"
+ },
+ {
+  "tier": "A",
+  "name": "Heavy Crossbow",
+  "id": "T8_2H_CROSSBOWLARGE",
+  "en": "Heavy Crossbow",
+  "rank": 18,
+  "kd_fair": 1.32,
+  "kd": 1.12,
+  "pick": "1.1%",
+  "fights": 9273,
+  "used": "5.1",
+  "strong": [
+   [
+    "Greataxe",
+    69,
+    128
+   ],
+   [
+    "Cursed Staff",
+    67,
+    214
+   ],
+   [
+    "Bow of Badon",
+    67,
+    225
+   ],
+   [
+    "Infernal Staff",
+    65,
+    171
+   ],
+   [
+    "Infernal Scythe",
+    65,
+    42
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    35,
+    200
+   ],
+   [
+    "Tombhammer",
+    38,
+    146
+   ],
+   [
+    "Quarterstaff",
+    45,
+    386
+   ]
+  ],
+  "es": "Ballesta pesada"
+ },
+ {
+  "tier": "A",
+  "name": "Forgebark Staff",
+  "id": "T8_MAIN_NATURESTAFF_CRYSTAL",
+  "en": "Forgebark Staff",
+  "rank": 19,
+  "kd_fair": 1.31,
+  "kd": 1.63,
+  "pick": "0.2%",
+  "fights": 1747,
+  "used": "4.3",
+  "strong": [
+   [
+    "Fire Staff",
+    66,
+    62
+   ],
+   [
+    "Greataxe",
+    64,
+    36
+   ],
+   [
+    "Battleaxe",
+    59,
+    96
+   ]
+  ],
+  "weak": [
+   [
+    "Holy Staff",
+    37,
+    30
+   ]
+  ],
+  "es": "Bastón de Forjacorteza"
+ },
+ {
+  "tier": "A",
+  "name": "Wild Staff",
+  "id": "T8_2H_WILDSTAFF",
+  "en": "Wild Staff",
+  "rank": 20,
+  "kd_fair": 1.31,
+  "kd": 0.81,
+  "pick": "0.3%",
+  "fights": 2545,
+  "used": "5.1",
+  "strong": [
+   [
+    "Fire Staff",
+    65,
+    78
+   ],
+   [
+    "Quarterstaff",
+    61,
+    100
+   ],
+   [
+    "Greataxe",
+    59,
+    77
+   ],
+   [
+    "Battleaxe",
+    57,
+    194
+   ]
+  ],
+  "weak": [],
+  "es": "Bastón salvaje"
+ },
+ {
+  "tier": "A",
+  "name": "Spear",
+  "id": "T8_MAIN_SPEAR",
+  "en": "Spear",
+  "rank": 21,
+  "kd_fair": 1.26,
+  "kd": 1.47,
+  "pick": "2.2%",
+  "fights": 17984,
+  "used": "6.1",
+  "strong": [
+   [
+    "Greataxe",
+    63,
+    362
+   ],
+   [
+    "Whispering Bow",
+    62,
+    112
+   ],
+   [
+    "Halberd",
+    61,
+    30
+   ],
+   [
+    "Forge Hammers",
+    61,
+    57
+   ],
+   [
+    "Longbow",
+    61,
+    511
+   ]
+  ],
+  "weak": [
+   [
+    "Lifecurse Staff",
+    40,
+    130
+   ],
+   [
+    "Prowling Staff",
+    42,
+    216
+   ],
+   [
+    "Claymore",
+    44,
+    568
+   ],
+   [
+    "Flamewalker Staff",
+    44,
+    196
+   ],
+   [
+    "Daybreaker",
+    45,
+    258
+   ]
+  ],
+  "es": "Lanza"
+ },
+ {
+  "tier": "A",
+  "name": "Infernal Staff",
+  "id": "T8_2H_INFERNOSTAFF",
+  "en": "Infernal Staff",
+  "rank": 23,
+  "kd_fair": 1.25,
+  "kd": 1.05,
+  "pick": "1.2%",
+  "fights": 9635,
+  "used": "5.1",
+  "strong": [
+   [
+    "Broadsword",
+    66,
+    121
+   ],
+   [
+    "Carving Sword",
+    65,
+    92
+   ],
+   [
+    "Greataxe",
+    65,
+    162
+   ],
+   [
+    "Battleaxe",
+    65,
+    542
+   ],
+   [
+    "Longbow",
+    64,
+    172
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    33,
+    178
+   ],
+   [
+    "Heavy Crossbow",
+    35,
+    171
+   ],
+   [
+    "Tombhammer",
+    43,
+    159
+   ]
+  ],
+  "es": "Bastón infernal"
+ },
+ {
+  "tier": "A",
+  "name": "Phantom Twinblade",
+  "id": "T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL",
+  "en": "Phantom Twinblade",
+  "rank": 22,
+  "kd_fair": 1.26,
+  "kd": 1.86,
+  "pick": "1.3%",
+  "fights": 10354,
+  "used": "4.4",
+  "strong": [
+   [
+    "Hallowfall",
+    71,
+    31
+   ],
+   [
+    "Bear Paws",
+    64,
+    285
+   ],
+   [
+    "Crystal Reaper",
+    64,
+    52
+   ],
+   [
+    "Greataxe",
+    63,
+    375
+   ],
+   [
+    "Nature Staff",
+    62,
+    54
+   ]
+  ],
+  "weak": [
+   [
+    "Skystrider Bow",
+    39,
+    200
+   ],
+   [
+    "Evensong",
+    41,
+    83
+   ],
+   [
+    "Lifecurse Staff",
+    41,
+    77
+   ]
+  ],
+  "es": "Hoja doble fantasma"
+ },
+ {
+  "tier": "A",
+  "name": "Dual Swords",
+  "id": "T8_2H_DUALSWORD",
+  "en": "Dual Swords",
+  "rank": 25,
+  "kd_fair": 1.25,
+  "kd": 1.17,
+  "pick": "5.6%",
+  "fights": 45616,
+  "used": "5.1",
+  "strong": [
+   [
+    "Wailing Bow",
+    72,
+    69
+   ],
+   [
+    "Hallowfall",
+    66,
+    39
+   ],
+   [
+    "Permafrost Prism",
+    65,
+    31
+   ],
+   [
+    "Spiked Gauntlets",
+    64,
+    98
+   ],
+   [
+    "Nature Staff",
+    64,
+    225
+   ]
+  ],
+  "weak": [
+   [
+    "Cursed Skull",
+    34,
+    195
+   ],
+   [
+    "Truebolt Hammer",
+    37,
+    48
+   ],
+   [
+    "Infernal Staff",
+    40,
+    549
+   ],
+   [
+    "Wildfire Staff",
+    41,
+    335
+   ],
+   [
+    "Tombhammer",
+    42,
+    600
+   ]
+  ],
+  "es": "Dos espadas"
+ },
+ {
+  "tier": "A",
+  "name": "Energy Shaper",
+  "id": "T8_2H_CROSSBOW_CANNON_AVALON",
+  "en": "Energy Shaper",
+  "rank": 31,
+  "kd_fair": 1.17,
+  "kd": 1.71,
+  "pick": "0.2%",
+  "fights": 1650,
+  "used": "4.2",
+  "strong": [
+   [
+    "Blight Staff",
+    65,
+    56
+   ],
+   [
+    "Longbow",
+    58,
+    93
+   ]
+  ],
+  "weak": [
+   [
+    "Claymore",
+    37,
+    39
+   ]
+  ],
+  "es": "Modelador de energía"
+ },
+ {
+  "tier": "B",
+  "name": "Demonic Staff",
+  "id": "T8_2H_DEMONICSTAFF",
+  "en": "Demonic Staff",
+  "rank": 27,
+  "kd_fair": 1.24,
+  "kd": 0.96,
+  "pick": "0.4%",
+  "fights": 2954,
+  "used": "6.1",
+  "strong": [
+   [
+    "Cursed Staff",
+    65,
+    84
+   ],
+   [
+    "Longbow",
+    62,
+    68
+   ],
+   [
+    "Dagger",
+    62,
+    56
+   ],
+   [
+    "Battleaxe",
+    61,
+    165
+   ],
+   [
+    "Bow of Badon",
+    61,
+    86
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    39,
+    35
+   ]
+  ],
+  "es": "Bastón demoníaco"
+ },
+ {
+  "tier": "B",
+  "name": "Glaive",
+  "id": "T8_2H_GLAIVE",
+  "en": "Glaive",
+  "rank": 24,
+  "kd_fair": 1.25,
+  "kd": 0.83,
+  "pick": "0.1%",
+  "fights": 779,
+  "used": "5.1",
+  "strong": [],
+  "weak": [],
+  "es": "Guja"
+ },
+ {
+  "tier": "B",
+  "name": "Great Frost Staff",
+  "id": "T8_2H_FROSTSTAFF",
+  "en": "Great Frost Staff",
+  "rank": 26,
+  "kd_fair": 1.25,
+  "kd": 1.02,
+  "pick": "0.7%",
+  "fights": 6091,
+  "used": "6.1",
+  "strong": [
+   [
+    "Greataxe",
+    65,
+    120
+   ],
+   [
+    "Deathgivers",
+    63,
+    215
+   ],
+   [
+    "Battleaxe",
+    63,
+    407
+   ],
+   [
+    "Dagger Pair",
+    62,
+    104
+   ],
+   [
+    "Frost Staff",
+    62,
+    63
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    39,
+    81
+   ],
+   [
+    "Flamewalker Staff",
+    41,
+    50
+   ],
+   [
+    "Claymore",
+    43,
+    206
+   ]
+  ],
+  "es": "Gran bastón de hielo"
+ },
+ {
+  "tier": "B",
+  "name": "Hellspawn Staff",
+  "id": "T8_2H_SHAPESHIFTER_HELL",
+  "en": "Hellspawn Staff",
+  "rank": 28,
+  "kd_fair": 1.19,
+  "kd": 1.47,
+  "pick": "0.4%",
+  "fights": 3625,
+  "used": "4.2",
+  "strong": [
+   [
+    "Druidic Staff",
+    60,
+    58
+   ],
+   [
+    "Quarterstaff",
+    59,
+    110
+   ],
+   [
+    "Battleaxe",
+    57,
+    243
+   ]
+  ],
+  "weak": [
+   [
+    "Claymore",
+    40,
+    111
+   ],
+   [
+    "Infernal Staff",
+    40,
+    42
+   ]
+  ],
+  "es": "Bastón de criatura infernal"
+ },
+ {
+  "tier": "B",
+  "name": "Chillhowl",
+  "id": "T8_MAIN_FROSTSTAFF_AVALON",
+  "en": "Chillhowl",
+  "rank": 29,
+  "kd_fair": 1.19,
+  "kd": 1.64,
+  "pick": "0.6%",
+  "fights": 4757,
+  "used": "4.2",
+  "strong": [
+   [
+    "Brawler Gloves",
+    63,
+    79
+   ],
+   [
+    "Fire Staff",
+    60,
+    164
+   ],
+   [
+    "Dagger Pair",
+    59,
+    74
+   ],
+   [
+    "Greataxe",
+    59,
+    71
+   ],
+   [
+    "Dagger",
+    59,
+    91
+   ]
+  ],
+  "weak": [
+   [
+    "Holy Staff",
+    37,
+    33
+   ],
+   [
+    "Flamewalker Staff",
+    39,
+    68
+   ]
+  ],
+  "es": "Grito gélido"
+ },
+ {
+  "tier": "B",
+  "name": "Polehammer",
+  "id": "T8_2H_POLEHAMMER",
+  "en": "Polehammer",
+  "rank": 30,
+  "kd_fair": 1.18,
+  "kd": 1.16,
+  "pick": "0.4%",
+  "fights": 3219,
+  "used": "5.1",
+  "strong": [
+   [
+    "Longbow",
+    63,
+    78
+   ],
+   [
+    "Druidic Staff",
+    61,
+    41
+   ],
+   [
+    "Claymore",
+    59,
+    108
+   ],
+   [
+    "Bear Paws",
+    58,
+    61
+   ],
+   [
+    "Battleaxe",
+    58,
+    186
+   ]
+  ],
+  "weak": [],
+  "es": "Martillo largo"
+ },
+ {
+  "tier": "B",
+  "name": "Fists of Avalon",
+  "id": "T8_2H_KNUCKLES_AVALON",
+  "en": "Fists of Avalon",
+  "rank": 33,
+  "kd_fair": 1.15,
+  "kd": 1.42,
+  "pick": "1.6%",
+  "fights": 12817,
+  "used": "4.2",
+  "strong": [
+   [
+    "Nature Staff",
+    62,
+    50
+   ],
+   [
+    "Kingmaker",
+    61,
+    55
+   ],
+   [
+    "Light Crossbow",
+    61,
+    107
+   ],
+   [
+    "Dagger Pair",
+    60,
+    200
+   ],
+   [
+    "Bear Paws",
+    60,
+    181
+   ]
+  ],
+  "weak": [
+   [
+    "Skystrider Bow",
+    37,
+    162
+   ],
+   [
+    "Arclight Blasters",
+    39,
+    59
+   ],
+   [
+    "Daybreaker",
+    40,
+    226
+   ],
+   [
+    "Flamewalker Staff",
+    42,
+    138
+   ],
+   [
+    "Evensong",
+    42,
+    118
+   ]
+  ],
+  "es": "Puños de Avalon"
+ },
+ {
+  "tier": "B",
+  "name": "Battle Bracers",
+  "id": "T8_2H_KNUCKLES_SET2",
+  "en": "Battle Bracers",
+  "rank": 32,
+  "kd_fair": 1.16,
+  "kd": 1.25,
+  "pick": "1.6%",
+  "fights": 13094,
+  "used": "5.1",
+  "strong": [
+   [
+    "Blazing Staff",
+    63,
+    59
+   ],
+   [
+    "Nature Staff",
+    62,
+    85
+   ],
+   [
+    "Longbow",
+    62,
+    455
+   ],
+   [
+    "Mistpiercer",
+    62,
+    31
+   ],
+   [
+    "Holy Staff",
+    60,
+    162
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    38,
+    109
+   ],
+   [
+    "Wildfire Staff",
+    41,
+    79
+   ],
+   [
+    "Claymore",
+    41,
+    401
+   ],
+   [
+    "Great Hammer",
+    42,
+    62
+   ],
+   [
+    "Dual Swords",
+    43,
+    722
+   ]
+  ],
+  "es": "Brazales de batalla"
+ },
+ {
+  "tier": "B",
+  "name": "Hellfire Hands",
+  "id": "T8_2H_KNUCKLES_HELL",
+  "en": "Hellfire Hands",
+  "rank": 34,
+  "kd_fair": 1.14,
+  "kd": 1.27,
+  "pick": "0.6%",
+  "fights": 4660,
+  "used": "4.2",
+  "strong": [
+   [
+    "Bow of Badon",
+    63,
+    156
+   ],
+   [
+    "Longbow",
+    62,
+    128
+   ],
+   [
+    "Fire Staff",
+    61,
+    98
+   ],
+   [
+    "Claws",
+    60,
+    30
+   ],
+   [
+    "Holy Staff",
+    60,
+    68
+   ]
+  ],
+  "weak": [
+   [
+    "Infernal Staff",
+    38,
+    47
+   ],
+   [
+    "Claymore",
+    42,
+    131
+   ]
+  ],
+  "es": "Manos infernales"
+ },
+ {
+  "tier": "B",
+  "name": "Quarterstaff",
+  "id": "T8_2H_QUARTERSTAFF",
+  "en": "Quarterstaff",
+  "rank": 35,
+  "kd_fair": 1.13,
+  "kd": 0.94,
+  "pick": "3.3%",
+  "fights": 27408,
+  "used": "5.1",
+  "strong": [
+   [
+    "Crystal Reaper",
+    66,
+    33
+   ],
+   [
+    "Crossbow",
+    64,
+    146
+   ],
+   [
+    "Carrioncaller",
+    64,
+    57
+   ],
+   [
+    "Realmbreaker",
+    63,
+    47
+   ],
+   [
+    "Blazing Staff",
+    63,
+    42
+   ]
+  ],
+  "weak": [
+   [
+    "Wild Staff",
+    40,
+    100
+   ],
+   [
+    "Wildfire Staff",
+    40,
+    213
+   ],
+   [
+    "Hellspawn Staff",
+    41,
+    110
+   ],
+   [
+    "Tombhammer",
+    42,
+    374
+   ],
+   [
+    "Great Nature Staff",
+    42,
+    291
+   ]
+  ],
+  "es": "Vara"
+ },
+ {
+  "tier": "B",
+  "name": "Arctic Staff",
+  "id": "T8_2H_FROSTSTAFF_CRYSTAL",
+  "en": "Arctic Staff",
+  "rank": 36,
+  "kd_fair": 1.12,
+  "kd": 2.06,
+  "pick": "0.4%",
+  "fights": 3647,
+  "used": "4.3",
+  "strong": [
+   [
+    "Dagger Pair",
+    64,
+    46
+   ],
+   [
+    "Greataxe",
+    62,
+    106
+   ],
+   [
+    "Bloodletter",
+    61,
+    41
+   ],
+   [
+    "Dagger",
+    57,
+    80
+   ],
+   [
+    "Battleaxe",
+    55,
+    211
+   ]
+  ],
+  "weak": [
+   [
+    "Heavy Crossbow",
+    40,
+    32
+   ],
+   [
+    "Bow",
+    42,
+    49
+   ],
+   [
+    "Spear",
+    43,
+    80
+   ]
+  ],
+  "es": "Bastón ártico"
+ },
+ {
+  "tier": "B",
+  "name": "Shadowcaller",
+  "id": "T8_MAIN_CURSEDSTAFF_AVALON",
+  "en": "Shadowcaller",
+  "rank": 37,
+  "kd_fair": 1.11,
+  "kd": 1.51,
+  "pick": "0.9%",
+  "fights": 7383,
+  "used": "6.1",
+  "strong": [
+   [
+    "Great Hammer",
+    63,
+    52
+   ],
+   [
+    "Bear Paws",
+    58,
+    140
+   ],
+   [
+    "Bloodletter",
+    58,
+    126
+   ],
+   [
+    "Fists of Avalon",
+    58,
+    126
+   ],
+   [
+    "Battleaxe",
+    56,
+    430
+   ]
+  ],
+  "weak": [
+   [
+    "Infernal Staff",
+    41,
+    94
+   ],
+   [
+    "Flamewalker Staff",
+    43,
+    121
+   ]
+  ],
+  "es": "Invocador oscuro"
+ },
+ {
+  "tier": "B",
+  "name": "Great Nature Staff",
+  "id": "T8_2H_NATURESTAFF",
+  "en": "Great Nature Staff",
+  "rank": 38,
+  "kd_fair": 1.09,
+  "kd": 0.76,
+  "pick": "1.0%",
+  "fights": 8526,
+  "used": "5.1",
+  "strong": [
+   [
+    "Whispering Bow",
+    68,
+    77
+   ],
+   [
+    "Nature Staff",
+    63,
+    45
+   ],
+   [
+    "Greataxe",
+    60,
+    201
+   ],
+   [
+    "Boltcasters",
+    60,
+    146
+   ],
+   [
+    "Brawler Gloves",
+    59,
+    110
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    34,
+    125
+   ],
+   [
+    "Tombhammer",
+    37,
+    125
+   ]
+  ],
+  "es": "Gran bastón natural"
+ },
+ {
+  "tier": "B",
+  "name": "Warbow",
+  "id": "T8_2H_WARBOW",
+  "en": "Warbow",
+  "rank": 39,
+  "kd_fair": 1.08,
+  "kd": 0.87,
+  "pick": "5.3%",
+  "fights": 43028,
+  "used": "5.1",
+  "strong": [
+   [
+    "Greataxe",
+    70,
+    724
+   ],
+   [
+    "Nature Staff",
+    65,
+    157
+   ],
+   [
+    "Halberd",
+    65,
+    59
+   ],
+   [
+    "Realmbreaker",
+    64,
+    56
+   ],
+   [
+    "Whispering Bow",
+    64,
+    270
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    38,
+    713
+   ],
+   [
+    "Lightcaller",
+    41,
+    105
+   ],
+   [
+    "Skystrider Bow",
+    41,
+    447
+   ],
+   [
+    "Daybreaker",
+    41,
+    591
+   ],
+   [
+    "Pike",
+    42,
+    337
+   ]
+  ],
+  "es": "Arco de guerra"
+ },
+ {
+  "tier": "B",
+  "name": "Broadsword",
+  "id": "T8_MAIN_SWORD",
+  "en": "Broadsword",
+  "rank": 40,
+  "kd_fair": 1.08,
+  "kd": 1,
+  "pick": "1.1%",
+  "fights": 8963,
+  "used": "5.1",
+  "strong": [
+   [
+    "Whispering Bow",
+    63,
+    58
+   ],
+   [
+    "Blight Staff",
+    63,
+    57
+   ],
+   [
+    "Holy Staff",
+    61,
+    103
+   ],
+   [
+    "Heron Spear",
+    60,
+    51
+   ],
+   [
+    "Longbow",
+    59,
+    219
+   ]
+  ],
+  "weak": [
+   [
+    "Infernal Staff",
+    34,
+    121
+   ],
+   [
+    "Lifecurse Staff",
+    39,
+    73
+   ],
+   [
+    "Wildfire Staff",
+    40,
+    69
+   ],
+   [
+    "Skystrider Bow",
+    40,
+    55
+   ],
+   [
+    "Trinity Spear",
+    42,
+    124
+   ]
+  ],
+  "es": "Espada ancha"
+ },
+ {
+  "tier": "B",
+  "name": "Bloodletter",
+  "id": "T8_MAIN_RAPIER_MORGANA",
+  "en": "Bloodletter",
+  "rank": 41,
+  "kd_fair": 1.08,
+  "kd": 1.06,
+  "pick": "1.4%",
+  "fights": 11435,
+  "used": "4.2",
+  "strong": [
+   [
+    "Mistpiercer",
+    69,
+    30
+   ],
+   [
+    "Claws",
+    63,
+    85
+   ],
+   [
+    "Greataxe",
+    61,
+    212
+   ],
+   [
+    "Bow of Badon",
+    61,
+    271
+   ],
+   [
+    "Nature Staff",
+    60,
+    56
+   ]
+  ],
+  "weak": [
+   [
+    "Evensong",
+    36,
+    54
+   ],
+   [
+    "Cursed Skull",
+    37,
+    59
+   ],
+   [
+    "Iron-clad Staff",
+    37,
+    86
+   ],
+   [
+    "Arctic Staff",
+    39,
+    41
+   ],
+   [
+    "Tombhammer",
+    40,
+    164
+   ]
+  ],
+  "es": "Sangradora"
+ },
+ {
+  "tier": "B",
+  "name": "Truebolt Hammer",
+  "id": "T8_2H_HAMMER_CRYSTAL",
+  "en": "Truebolt Hammer",
+  "rank": 43,
+  "kd_fair": 1.05,
+  "kd": 1.15,
+  "pick": "0.1%",
+  "fights": 951,
+  "used": "4.2",
+  "strong": [
+   [
+    "Dual Swords",
+    63,
+    48
+   ]
+  ],
+  "weak": [],
+  "es": "Martillo Relámpago"
+ },
+ {
+  "tier": "B",
+  "name": "Heron Spear",
+  "id": "T8_MAIN_SPEAR_KEEPER",
+  "en": "Heron Spear",
+  "rank": 42,
+  "kd_fair": 1.06,
+  "kd": 1.01,
+  "pick": "0.5%",
+  "fights": 4183,
+  "used": "5.1",
+  "strong": [
+   [
+    "Carving Sword",
+    61,
+    44
+   ],
+   [
+    "Fire Staff",
+    60,
+    137
+   ],
+   [
+    "Arcane Staff",
+    60,
+    40
+   ],
+   [
+    "Dagger Pair",
+    60,
+    77
+   ]
+  ],
+  "weak": [
+   [
+    "Holy Staff",
+    39,
+    39
+   ],
+   [
+    "Broadsword",
+    40,
+    51
+   ],
+   [
+    "Spear",
+    41,
+    85
+   ],
+   [
+    "Dual Swords",
+    45,
+    220
+   ]
+  ],
+  "es": "Lanza de garza"
+ },
+ {
+  "tier": "B",
+  "name": "Great Arcane Staff",
+  "id": "T8_2H_ARCANESTAFF",
+  "en": "Great Arcane Staff",
+  "rank": 45,
+  "kd_fair": 1.04,
+  "kd": 0.49,
+  "pick": "0.1%",
+  "fights": 416,
+  "used": "6.1",
+  "strong": [],
+  "weak": [],
+  "es": "Gran bastón arcano"
+ },
+ {
+  "tier": "B",
+  "name": "Occult Staff",
+  "id": "T8_2H_ARCANESTAFF_HELL",
+  "en": "Occult Staff",
+  "rank": 44,
+  "kd_fair": 1.05,
+  "kd": 0.35,
+  "pick": "0.0%",
+  "fights": 310,
+  "used": "4.0",
+  "strong": [],
+  "weak": [],
+  "es": "Bastón oculto"
+ },
+ {
+  "tier": "B",
+  "name": "Boltcasters",
+  "id": "T8_2H_DUALCROSSBOW_HELL",
+  "en": "Boltcasters",
+  "rank": 46,
+  "kd_fair": 1.03,
+  "kd": 0.98,
+  "pick": "1.7%",
+  "fights": 13761,
+  "used": "4.2",
+  "strong": [
+   [
+    "Greataxe",
+    63,
+    283
+   ],
+   [
+    "Bloodmoon Staff",
+    63,
+    60
+   ],
+   [
+    "Cursed Staff",
+    61,
+    371
+   ],
+   [
+    "Longbow",
+    61,
+    328
+   ],
+   [
+    "Frost Staff",
+    61,
+    122
+   ]
+  ],
+  "weak": [
+   [
+    "Tombhammer",
+    34,
+    167
+   ],
+   [
+    "Trinity Spear",
+    38,
+    160
+   ],
+   [
+    "Claws",
+    39,
+    58
+   ],
+   [
+    "Great Nature Staff",
+    40,
+    146
+   ],
+   [
+    "Skystrider Bow",
+    41,
+    164
+   ]
+  ],
+  "es": "Lanzasaetas"
+ },
+ {
+  "tier": "B",
+  "name": "Carving Sword",
+  "id": "T8_2H_CLEAVER_HELL",
+  "en": "Carving Sword",
+  "rank": 47,
+  "kd_fair": 1.02,
+  "kd": 1.63,
+  "pick": "1.2%",
+  "fights": 9414,
+  "used": "4.2",
+  "strong": [
+   [
+    "Holy Staff",
+    60,
+    152
+   ],
+   [
+    "Longbow",
+    59,
+    332
+   ],
+   [
+    "Greataxe",
+    59,
+    265
+   ],
+   [
+    "Light Crossbow",
+    58,
+    76
+   ],
+   [
+    "Mistpiercer",
+    58,
+    32
+   ]
+  ],
+  "weak": [
+   [
+    "Infernal Staff",
+    35,
+    92
+   ],
+   [
+    "Heron Spear",
+    39,
+    44
+   ],
+   [
+    "Trinity Spear",
+    40,
+    40
+   ],
+   [
+    "Lifecurse Staff",
+    40,
+    57
+   ],
+   [
+    "Claymore",
+    40,
+    269
+   ]
+  ],
+  "es": "Espada tallada"
+ },
+ {
+  "tier": "B",
+  "name": "Arcane Staff",
+  "id": "T8_MAIN_ARCANESTAFF",
+  "en": "Arcane Staff",
+  "rank": 48,
+  "kd_fair": 1.01,
+  "kd": 0.86,
+  "pick": "0.8%",
+  "fights": 6518,
+  "used": "5.1",
+  "strong": [
+   [
+    "Whispering Bow",
+    61,
+    44
+   ],
+   [
+    "Greataxe",
+    59,
+    82
+   ],
+   [
+    "Battleaxe",
+    58,
+    339
+   ],
+   [
+    "Dagger Pair",
+    57,
+    96
+   ],
+   [
+    "Bear Paws",
+    57,
+    99
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    34,
+    170
+   ],
+   [
+    "Heron Spear",
+    40,
+    40
+   ],
+   [
+    "Skystrider Bow",
+    41,
+    52
+   ],
+   [
+    "Claymore",
+    44,
+    265
+   ]
+  ],
+  "es": "Bastón arcano"
+ },
+ {
+  "tier": "B",
+  "name": "Forcepulse Bracers",
+  "id": "T8_2H_KNUCKLES_CRYSTAL",
+  "en": "Forcepulse Bracers",
+  "rank": 50,
+  "kd_fair": 1.01,
+  "kd": 1.42,
+  "pick": "0.2%",
+  "fights": 1506,
+  "used": "4.3",
+  "strong": [],
+  "weak": [],
+  "es": "Brazales de Fuerza Pulsante"
+ },
+ {
+  "tier": "B",
+  "name": "Forge Hammers",
+  "id": "T8_2H_DUALHAMMER_HELL",
+  "en": "Forge Hammers",
+  "rank": 49,
+  "kd_fair": 1.01,
+  "kd": 1,
+  "pick": "0.3%",
+  "fights": 2786,
+  "used": "4.2",
+  "strong": [
+   [
+    "Greataxe",
+    61,
+    61
+   ]
+  ],
+  "weak": [
+   [
+    "Spear",
+    39,
+    57
+   ]
+  ],
+  "es": "Martillos de forja"
+ },
+ {
+  "tier": "B",
+  "name": "Deathgivers",
+  "id": "T8_2H_DUALSICKLE_UNDEAD",
+  "en": "Deathgivers",
+  "rank": 51,
+  "kd_fair": 1.01,
+  "kd": 1.55,
+  "pick": "3.2%",
+  "fights": 26214,
+  "used": "4.2",
+  "strong": [
+   [
+    "Realmbreaker",
+    64,
+    44
+   ],
+   [
+    "Wailing Bow",
+    62,
+    41
+   ],
+   [
+    "Clarent Blade",
+    60,
+    175
+   ],
+   [
+    "Carving Sword",
+    59,
+    283
+   ],
+   [
+    "Bloodmoon Staff",
+    59,
+    89
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    37,
+    203
+   ],
+   [
+    "Great Frost Staff",
+    37,
+    215
+   ],
+   [
+    "Great Hammer",
+    38,
+    165
+   ],
+   [
+    "Tombhammer",
+    39,
+    366
+   ],
+   [
+    "Cursed Skull",
+    40,
+    154
+   ]
+  ],
+  "es": "Concedemuertes"
+ },
+ {
+  "tier": "B",
+  "name": "Great Fire Staff",
+  "id": "T8_2H_FIRESTAFF",
+  "en": "Great Fire Staff",
+  "rank": 52,
+  "kd_fair": 1,
+  "kd": 0.76,
+  "pick": "0.7%",
+  "fights": 5468,
+  "used": "6.1",
+  "strong": [
+   [
+    "Infernal Scythe",
+    64,
+    34
+   ],
+   [
+    "Battleaxe",
+    60,
+    376
+   ],
+   [
+    "Whispering Bow",
+    59,
+    32
+   ],
+   [
+    "Greataxe",
+    59,
+    141
+   ],
+   [
+    "Dagger Pair",
+    58,
+    93
+   ]
+  ],
+  "weak": [
+   [
+    "Pike",
+    32,
+    31
+   ],
+   [
+    "Heavy Crossbow",
+    36,
+    68
+   ],
+   [
+    "Claymore",
+    37,
+    162
+   ],
+   [
+    "Wildfire Staff",
+    38,
+    40
+   ],
+   [
+    "Trinity Spear",
+    39,
+    70
+   ]
+  ],
+  "es": "Ira de Vendetta"
+ },
+ {
+  "tier": "B",
+  "name": "Grovekeeper",
+  "id": "T8_2H_RAM_KEEPER",
+  "en": "Grovekeeper",
+  "rank": 53,
+  "kd_fair": 1,
+  "kd": 0.95,
+  "pick": "0.1%",
+  "fights": 642,
+  "used": "4.2",
+  "strong": [],
+  "weak": [],
+  "es": "Guardabosques"
+ },
+ {
+  "tier": "B",
+  "name": "Dagger",
+  "id": "T8_MAIN_DAGGER",
+  "en": "Dagger",
+  "rank": 55,
+  "kd_fair": 0.99,
+  "kd": 0.88,
+  "pick": "2.1%",
+  "fights": 16998,
+  "used": "5.1",
+  "strong": [
+   [
+    "Mistpiercer",
+    63,
+    33
+   ],
+   [
+    "Greataxe",
+    63,
+    385
+   ],
+   [
+    "Clarent Blade",
+    60,
+    98
+   ],
+   [
+    "Druidic Staff",
+    60,
+    183
+   ],
+   [
+    "Bloodmoon Staff",
+    59,
+    80
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    37,
+    80
+   ],
+   [
+    "Evensong",
+    37,
+    95
+   ],
+   [
+    "Demonic Staff",
+    38,
+    56
+   ],
+   [
+    "Great Hammer",
+    39,
+    97
+   ],
+   [
+    "Wildfire Staff",
+    39,
+    133
+   ]
+  ],
+  "es": "Daga"
+ },
+ {
+  "tier": "B",
+  "name": "Bow",
+  "id": "T8_2H_BOW",
+  "en": "Bow",
+  "rank": 56,
+  "kd_fair": 0.99,
+  "kd": 0.79,
+  "pick": "1.6%",
+  "fights": 12941,
+  "used": "5.1",
+  "strong": [
+   [
+    "Greataxe",
+    62,
+    236
+   ],
+   [
+    "Bloodmoon Staff",
+    61,
+    52
+   ],
+   [
+    "Bow of Badon",
+    59,
+    344
+   ],
+   [
+    "Arctic Staff",
+    58,
+    49
+   ],
+   [
+    "Longbow",
+    57,
+    367
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    35,
+    201
+   ],
+   [
+    "Claymore",
+    38,
+    423
+   ],
+   [
+    "Lifecurse Staff",
+    41,
+    102
+   ],
+   [
+    "Fists of Avalon",
+    42,
+    223
+   ],
+   [
+    "Daybreaker",
+    42,
+    186
+   ]
+  ],
+  "es": "Arco"
+ },
+ {
+  "tier": "C",
+  "name": "Black Monk Staff",
+  "id": "T8_2H_COMBATSTAFF_MORGANA",
+  "en": "Black Monk Staff",
+  "rank": 54,
+  "kd_fair": 0.99,
+  "kd": 0.73,
+  "pick": "0.3%",
+  "fights": 2084,
+  "used": "5.1",
+  "strong": [],
+  "weak": [
+   [
+    "Tombhammer",
+    39,
+    31
+   ],
+   [
+    "Warbow",
+    40,
+    95
+   ]
+  ],
+  "es": "Bastón de monje negro"
+ },
+ {
+  "tier": "C",
+  "name": "Grailseeker",
+  "id": "T8_2H_QUARTERSTAFF_AVALON",
+  "en": "Grailseeker",
+  "rank": 57,
+  "kd_fair": 0.97,
+  "kd": 1.06,
+  "pick": "0.3%",
+  "fights": 2741,
+  "used": "4.2",
+  "strong": [
+   [
+    "Battleaxe",
+    57,
+    172
+   ]
+  ],
+  "weak": [],
+  "es": "Buscador de grial"
+ },
+ {
+  "tier": "C",
+  "name": "Witchwork Staff",
+  "id": "T8_MAIN_ARCANESTAFF_UNDEAD",
+  "en": "Witchwork Staff",
+  "rank": 58,
+  "kd_fair": 0.97,
+  "kd": 0.88,
+  "pick": "0.3%",
+  "fights": 2101,
+  "used": "4.2",
+  "strong": [],
+  "weak": [],
+  "es": "Bastón de brujería"
+ },
+ {
+  "tier": "C",
+  "name": "Hoarfrost Staff",
+  "id": "T8_MAIN_FROSTSTAFF_KEEPER",
+  "en": "Hoarfrost Staff",
+  "rank": 59,
+  "kd_fair": 0.96,
+  "kd": 0.85,
+  "pick": "0.1%",
+  "fights": 678,
+  "used": "4.2",
+  "strong": [
+   [
+    "Battleaxe",
+    61,
+    43
+   ]
+  ],
+  "weak": [],
+  "es": "Bastón de escarcha"
+ },
+ {
+  "tier": "C",
+  "name": "Brawler Gloves",
+  "id": "T8_2H_KNUCKLES_SET1",
+  "en": "Brawler Gloves",
+  "rank": 60,
+  "kd_fair": 0.93,
+  "kd": 0.74,
+  "pick": "1.4%",
+  "fights": 11194,
+  "used": "5.1",
+  "strong": [
+   [
+    "Longbow",
+    63,
+    262
+   ],
+   [
+    "Crossbow",
+    60,
+    67
+   ],
+   [
+    "Bloodmoon Staff",
+    60,
+    30
+   ],
+   [
+    "Greataxe",
+    60,
+    193
+   ],
+   [
+    "Blight Staff",
+    58,
+    85
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    30,
+    176
+   ],
+   [
+    "Skystrider Bow",
+    34,
+    101
+   ],
+   [
+    "Cursed Skull",
+    36,
+    72
+   ],
+   [
+    "Chillhowl",
+    37,
+    79
+   ],
+   [
+    "Evensong",
+    39,
+    74
+   ]
+  ],
+  "es": "Guantes de peleador"
+ },
+ {
+  "tier": "C",
+  "name": "Astral Staff",
+  "id": "T8_2H_ARCANESTAFF_CRYSTAL",
+  "en": "Astral Staff",
+  "rank": 61,
+  "kd_fair": 0.92,
+  "kd": 1.01,
+  "pick": "0.1%",
+  "fights": 776,
+  "used": "4.4",
+  "strong": [],
+  "weak": [],
+  "es": "Bastón astral"
+ },
+ {
+  "tier": "C",
+  "name": "Druidic Staff",
+  "id": "T8_MAIN_NATURESTAFF_KEEPER",
+  "en": "Druidic Staff",
+  "rank": 62,
+  "kd_fair": 0.92,
+  "kd": 0.68,
+  "pick": "1.2%",
+  "fights": 9487,
+  "used": "5.1",
+  "strong": [
+   [
+    "Nature Staff",
+    64,
+    55
+   ],
+   [
+    "Kingmaker",
+    62,
+    44
+   ],
+   [
+    "Frost Staff",
+    57,
+    79
+   ],
+   [
+    "Fire Staff",
+    56,
+    306
+   ],
+   [
+    "Greataxe",
+    55,
+    221
+   ]
+  ],
+  "weak": [
+   [
+    "Claymore",
+    38,
+    304
+   ],
+   [
+    "Polehammer",
+    39,
+    41
+   ],
+   [
+    "Phantom Twinblade",
+    39,
+    85
+   ],
+   [
+    "Hellspawn Staff",
+    40,
+    58
+   ],
+   [
+    "Dagger",
+    40,
+    183
+   ]
+  ],
+  "es": "Bastón druida"
+ },
+ {
+  "tier": "C",
+  "name": "Weeping Repeater",
+  "id": "T8_2H_REPEATINGCROSSBOW_UNDEAD",
+  "en": "Weeping Repeater",
+  "rank": 63,
+  "kd_fair": 0.89,
+  "kd": 0.89,
+  "pick": "0.1%",
+  "fights": 840,
+  "used": "5.2",
+  "strong": [],
+  "weak": [],
+  "es": "Repetidora de desconsuelo"
+ },
+ {
+  "tier": "C",
+  "name": "Claws",
+  "id": "T8_2H_CLAWPAIR",
+  "en": "Claws",
+  "rank": 65,
+  "kd_fair": 0.89,
+  "kd": 1.02,
+  "pick": "0.5%",
+  "fights": 4035,
+  "used": "6.1",
+  "strong": [
+   [
+    "Boltcasters",
+    61,
+    58
+   ]
+  ],
+  "weak": [
+   [
+    "Bloodletter",
+    37,
+    85
+   ],
+   [
+    "Infernal Scythe",
+    39,
+    33
+   ],
+   [
+    "Claymore",
+    40,
+    79
+   ],
+   [
+    "Battle Bracers",
+    40,
+    83
+   ],
+   [
+    "Hellfire Hands",
+    40,
+    30
+   ]
+  ],
+  "es": "Garras"
+ },
+ {
+  "tier": "C",
+  "name": "Oathkeepers",
+  "id": "T8_2H_DUALMACE_AVALON",
+  "en": "Oathkeepers",
+  "rank": 64,
+  "kd_fair": 0.89,
+  "kd": 1.1,
+  "pick": "0.2%",
+  "fights": 1586,
+  "used": "4.2",
+  "strong": [
+   [
+    "Bear Paws",
+    61,
+    45
+   ],
+   [
+    "Battleaxe",
+    57,
+    93
+   ]
+  ],
+  "weak": [],
+  "es": "Juradores"
+ },
+ {
+  "tier": "C",
+  "name": "Mace",
+  "id": "T8_MAIN_MACE",
+  "en": "Mace",
+  "rank": 67,
+  "kd_fair": 0.88,
+  "kd": 0.95,
+  "pick": "0.4%",
+  "fights": 3192,
+  "used": "5.1",
+  "strong": [
+   [
+    "Whispering Bow",
+    62,
+    38
+   ]
+  ],
+  "weak": [
+   [
+    "Heavy Crossbow",
+    36,
+    30
+   ],
+   [
+    "Deathgivers",
+    41,
+    84
+   ],
+   [
+    "Dual Swords",
+    42,
+    183
+   ]
+  ],
+  "es": "Maza"
+ },
+ {
+  "tier": "C",
+  "name": "Crossbow",
+  "id": "T8_2H_CROSSBOW",
+  "en": "Crossbow",
+  "rank": 66,
+  "kd_fair": 0.88,
+  "kd": 0.69,
+  "pick": "0.6%",
+  "fights": 4632,
+  "used": "5.1",
+  "strong": [
+   [
+    "Whispering Bow",
+    64,
+    35
+   ],
+   [
+    "Holy Staff",
+    63,
+    67
+   ],
+   [
+    "Greataxe",
+    61,
+    110
+   ],
+   [
+    "Longbow",
+    60,
+    164
+   ],
+   [
+    "Blight Staff",
+    60,
+    43
+   ]
+  ],
+  "weak": [
+   [
+    "Quarterstaff",
+    36,
+    146
+   ],
+   [
+    "Daybreaker",
+    36,
+    43
+   ],
+   [
+    "Tombhammer",
+    39,
+    64
+   ],
+   [
+    "Brawler Gloves",
+    40,
+    67
+   ],
+   [
+    "Heavy Crossbow",
+    40,
+    57
+   ]
+  ],
+  "es": "Ballesta"
+ },
+ {
+  "tier": "C",
+  "name": "Holy Staff",
+  "id": "T8_MAIN_HOLYSTAFF",
+  "en": "Holy Staff",
+  "rank": 68,
+  "kd_fair": 0.88,
+  "kd": 0.66,
+  "pick": "1.2%",
+  "fights": 9465,
+  "used": "5.1",
+  "strong": [
+   [
+    "Chillhowl",
+    63,
+    33
+   ],
+   [
+    "Forgebark Staff",
+    63,
+    30
+   ],
+   [
+    "Heron Spear",
+    61,
+    39
+   ],
+   [
+    "Fire Staff",
+    58,
+    301
+   ],
+   [
+    "Quarterstaff",
+    57,
+    269
+   ]
+  ],
+  "weak": [
+   [
+    "Claymore",
+    26,
+    408
+   ],
+   [
+    "Trinity Spear",
+    31,
+    148
+   ],
+   [
+    "Pike",
+    35,
+    52
+   ],
+   [
+    "Heavy Crossbow",
+    36,
+    174
+   ],
+   [
+    "Dagger Pair",
+    36,
+    209
+   ]
+  ],
+  "es": "Bastón sagrado"
+ },
+ {
+  "tier": "C",
+  "name": "Bow of Badon",
+  "id": "T8_2H_BOW_KEEPER",
+  "en": "Bow of Badon",
+  "rank": 69,
+  "kd_fair": 0.87,
+  "kd": 1.22,
+  "pick": "3.0%",
+  "fights": 24189,
+  "used": "4.2",
+  "strong": [
+   [
+    "Crystal Reaper",
+    68,
+    84
+   ],
+   [
+    "Realmbreaker",
+    65,
+    60
+   ],
+   [
+    "Permafrost Prism",
+    65,
+    39
+   ],
+   [
+    "Mistpiercer",
+    62,
+    70
+   ],
+   [
+    "Blazing Staff",
+    61,
+    114
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    30,
+    178
+   ],
+   [
+    "Claymore",
+    32,
+    602
+   ],
+   [
+    "Heavy Crossbow",
+    33,
+    225
+   ],
+   [
+    "Skystrider Bow",
+    36,
+    351
+   ],
+   [
+    "Tombhammer",
+    37,
+    250
+   ]
+  ],
+  "es": "Arco de Badon"
+ },
+ {
+  "tier": "C",
+  "name": "Cursed Staff",
+  "id": "T8_MAIN_CURSEDSTAFF",
+  "en": "Cursed Staff",
+  "rank": 70,
+  "kd_fair": 0.85,
+  "kd": 0.81,
+  "pick": "2.7%",
+  "fights": 22362,
+  "used": "5.1",
+  "strong": [
+   [
+    "Realmbreaker",
+    61,
+    44
+   ],
+   [
+    "Kingmaker",
+    61,
+    75
+   ],
+   [
+    "Spiked Gauntlets",
+    61,
+    59
+   ],
+   [
+    "Greataxe",
+    61,
+    585
+   ],
+   [
+    "Galatine Pair",
+    60,
+    36
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    32,
+    158
+   ],
+   [
+    "Heavy Crossbow",
+    33,
+    214
+   ],
+   [
+    "Demonic Staff",
+    35,
+    84
+   ],
+   [
+    "Pike",
+    35,
+    116
+   ],
+   [
+    "Claymore",
+    36,
+    658
+   ]
+  ],
+  "es": "Bastón maldito"
+ },
+ {
+  "tier": "C",
+  "name": "Ursine Maulers",
+  "id": "T8_2H_KNUCKLES_KEEPER",
+  "en": "Ursine Maulers",
+  "rank": 71,
+  "kd_fair": 0.85,
+  "kd": 0.73,
+  "pick": "0.2%",
+  "fights": 1553,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Quarterstaff",
+    39,
+    53
+   ],
+   [
+    "Dual Swords",
+    41,
+    80
+   ]
+  ],
+  "es": "Zarpas osunas"
+ },
+ {
+  "tier": "C",
+  "name": "Fire Staff",
+  "id": "T8_MAIN_FIRESTAFF",
+  "en": "Fire Staff",
+  "rank": 72,
+  "kd_fair": 0.85,
+  "kd": 0.66,
+  "pick": "3.0%",
+  "fights": 24290,
+  "used": "5.1",
+  "strong": [
+   [
+    "Mistpiercer",
+    60,
+    37
+   ],
+   [
+    "Greataxe",
+    60,
+    464
+   ],
+   [
+    "Whispering Bow",
+    59,
+    178
+   ],
+   [
+    "Battleaxe",
+    56,
+    1
+   ],
+   [
+    "Longbow",
+    55,
+    561
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    28,
+    413
+   ],
+   [
+    "Forgebark Staff",
+    34,
+    62
+   ],
+   [
+    "Wild Staff",
+    35,
+    78
+   ],
+   [
+    "Heavy Crossbow",
+    36,
+    364
+   ],
+   [
+    "Lightcaller",
+    37,
+    49
+   ]
+  ],
+  "es": "Bastón ígneo"
+ },
+ {
+  "tier": "C",
+  "name": "Frost Staff",
+  "id": "T8_MAIN_FROSTSTAFF",
+  "en": "Frost Staff",
+  "rank": 73,
+  "kd_fair": 0.84,
+  "kd": 1.22,
+  "pick": "1.1%",
+  "fights": 8684,
+  "used": "6.1",
+  "strong": [
+   [
+    "Kingmaker",
+    66,
+    35
+   ],
+   [
+    "Nature Staff",
+    60,
+    52
+   ],
+   [
+    "Dagger",
+    58,
+    210
+   ],
+   [
+    "Greataxe",
+    58,
+    230
+   ],
+   [
+    "Dagger Pair",
+    55,
+    180
+   ]
+  ],
+  "weak": [
+   [
+    "Cursed Skull",
+    32,
+    46
+   ],
+   [
+    "Flamewalker Staff",
+    32,
+    102
+   ],
+   [
+    "Evensong",
+    34,
+    46
+   ],
+   [
+    "Great Frost Staff",
+    39,
+    63
+   ],
+   [
+    "Infernal Staff",
+    39,
+    77
+   ]
+  ],
+  "es": "Bastón de hielo"
+ },
+ {
+  "tier": "C",
+  "name": "Bridled Fury",
+  "id": "T8_2H_DAGGER_KATAR_AVALON",
+  "en": "Bridled Fury",
+  "rank": 74,
+  "kd_fair": 0.83,
+  "kd": 0.73,
+  "pick": "0.1%",
+  "fights": 662,
+  "used": "4.1",
+  "strong": [],
+  "weak": [
+   [
+    "Dual Swords",
+    41,
+    46
+   ]
+  ],
+  "es": "Furia contenida"
+ },
+ {
+  "tier": "C",
+  "name": "Infernal Scythe",
+  "id": "T8_2H_SCYTHE_HELL",
+  "en": "Infernal Scythe",
+  "rank": 75,
+  "kd_fair": 0.8,
+  "kd": 0.83,
+  "pick": "0.5%",
+  "fights": 4408,
+  "used": "5.1",
+  "strong": [
+   [
+    "Claws",
+    61,
+    33
+   ]
+  ],
+  "weak": [
+   [
+    "Heavy Crossbow",
+    35,
+    42
+   ],
+   [
+    "Great Fire Staff",
+    36,
+    34
+   ],
+   [
+    "Evensong",
+    37,
+    32
+   ],
+   [
+    "Lifecurse Staff",
+    38,
+    56
+   ],
+   [
+    "Wildfire Staff",
+    38,
+    33
+   ]
+  ],
+  "es": "Guadaña infernal"
+ },
+ {
+  "tier": "C",
+  "name": "Light Crossbow",
+  "id": "T8_MAIN_1HCROSSBOW",
+  "en": "Light Crossbow",
+  "rank": 76,
+  "kd_fair": 0.8,
+  "kd": 0.68,
+  "pick": "0.7%",
+  "fights": 5727,
+  "used": "5.1",
+  "strong": [
+   [
+    "Greataxe",
+    58,
+    132
+   ],
+   [
+    "Cursed Staff",
+    57,
+    122
+   ],
+   [
+    "Battleaxe",
+    55,
+    367
+   ]
+  ],
+  "weak": [
+   [
+    "Wildfire Staff",
+    36,
+    48
+   ],
+   [
+    "Quarterstaff",
+    37,
+    220
+   ],
+   [
+    "Pike",
+    38,
+    41
+   ],
+   [
+    "Claymore",
+    38,
+    183
+   ],
+   [
+    "Trinity Spear",
+    39,
+    67
+   ]
+  ],
+  "es": "Ballesta ligera"
+ },
+ {
+  "tier": "C",
+  "name": "Clarent Blade",
+  "id": "T8_MAIN_SCIMITAR_MORGANA",
+  "en": "Clarent Blade",
+  "rank": 77,
+  "kd_fair": 0.8,
+  "kd": 0.81,
+  "pick": "0.6%",
+  "fights": 4660,
+  "used": "5.1",
+  "strong": [
+   [
+    "Greataxe",
+    59,
+    121
+   ]
+  ],
+  "weak": [
+   [
+    "Evensong",
+    35,
+    35
+   ],
+   [
+    "Tombhammer",
+    38,
+    69
+   ],
+   [
+    "Heavy Crossbow",
+    39,
+    44
+   ],
+   [
+    "Daybreaker",
+    40,
+    50
+   ],
+   [
+    "Dagger",
+    40,
+    98
+   ]
+  ],
+  "es": "Hoja Clarent"
+ },
+ {
+  "tier": "C",
+  "name": "Glacial Staff",
+  "id": "T8_2H_GLACIALSTAFF",
+  "en": "Glacial Staff",
+  "rank": 78,
+  "kd_fair": 0.78,
+  "kd": 0.82,
+  "pick": "0.1%",
+  "fights": 574,
+  "used": "5.1",
+  "strong": [],
+  "weak": [],
+  "es": "Bastón glacial"
+ },
+ {
+  "tier": "C",
+  "name": "Dagger Pair",
+  "id": "T8_2H_DAGGERPAIR",
+  "en": "Dagger Pair",
+  "rank": 79,
+  "kd_fair": 0.77,
+  "kd": 0.77,
+  "pick": "1.8%",
+  "fights": 14391,
+  "used": "4.2",
+  "strong": [
+   [
+    "Holy Staff",
+    64,
+    209
+   ],
+   [
+    "Blazing Staff",
+    60,
+    39
+   ],
+   [
+    "Nature Staff",
+    58,
+    88
+   ],
+   [
+    "Longbow",
+    54,
+    483
+   ]
+  ],
+  "weak": [
+   [
+    "Tombhammer",
+    33,
+    151
+   ],
+   [
+    "Pike",
+    34,
+    79
+   ],
+   [
+    "Trinity Spear",
+    35,
+    137
+   ],
+   [
+    "Great Hammer",
+    35,
+    100
+   ],
+   [
+    "Arctic Staff",
+    36,
+    46
+   ]
+  ],
+  "es": "Daga doble"
+ },
+ {
+  "tier": "C",
+  "name": "Double Bladed Staff",
+  "id": "T8_2H_DOUBLEBLADEDSTAFF",
+  "en": "Double Bladed Staff",
+  "rank": 80,
+  "kd_fair": 0.77,
+  "kd": 0.62,
+  "pick": "0.5%",
+  "fights": 4104,
+  "used": "4.0",
+  "strong": [],
+  "weak": [
+   [
+    "Infernal Staff",
+    40,
+    34
+   ],
+   [
+    "Fists of Avalon",
+    41,
+    44
+   ],
+   [
+    "Claymore",
+    41,
+    128
+   ],
+   [
+    "Tombhammer",
+    42,
+    52
+   ],
+   [
+    "Cursed Staff",
+    43,
+    133
+   ]
+  ],
+  "es": "Bastón de doble filo"
+ },
+ {
+  "tier": "C",
+  "name": "Bear Paws",
+  "id": "T8_2H_DUALAXE_KEEPER",
+  "en": "Bear Paws",
+  "rank": 82,
+  "kd_fair": 0.77,
+  "kd": 1.79,
+  "pick": "2.5%",
+  "fights": 20227,
+  "used": "4.3",
+  "strong": [
+   [
+    "Realmbreaker",
+    64,
+    73
+   ],
+   [
+    "Redemption Staff",
+    64,
+    31
+   ],
+   [
+    "Mistpiercer",
+    60,
+    97
+   ],
+   [
+    "Hallowfall",
+    59,
+    44
+   ],
+   [
+    "Wailing Bow",
+    59,
+    49
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    35,
+    98
+   ],
+   [
+    "Pike",
+    35,
+    72
+   ],
+   [
+    "Tombhammer",
+    36,
+    148
+   ],
+   [
+    "Phantom Twinblade",
+    36,
+    285
+   ],
+   [
+    "Claymore",
+    37,
+    352
+   ]
+  ],
+  "es": "Patas de oso"
+ },
+ {
+  "tier": "C",
+  "name": "Kingmaker",
+  "id": "T8_2H_CLAYMORE_AVALON",
+  "en": "Kingmaker",
+  "rank": 81,
+  "kd_fair": 0.77,
+  "kd": 0.89,
+  "pick": "0.4%",
+  "fights": 3332,
+  "used": "4.2",
+  "strong": [
+   [
+    "Greataxe",
+    58,
+    96
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    31,
+    35
+   ],
+   [
+    "Frost Staff",
+    34,
+    35
+   ],
+   [
+    "Warbow",
+    36,
+    137
+   ],
+   [
+    "Druidic Staff",
+    38,
+    44
+   ],
+   [
+    "Fists of Avalon",
+    39,
+    55
+   ]
+  ],
+  "es": "Crea-reyes"
+ },
+ {
+  "tier": "C",
+  "name": "Twin Slayers",
+  "id": "T8_2H_DAGGERPAIR_CRYSTAL",
+  "en": "Twin Slayers",
+  "rank": 83,
+  "kd_fair": 0.75,
+  "kd": 1.34,
+  "pick": "0.2%",
+  "fights": 1683,
+  "used": "4.3",
+  "strong": [],
+  "weak": [
+   [
+    "Warbow",
+    38,
+    50
+   ],
+   [
+    "Dual Swords",
+    38,
+    89
+   ],
+   [
+    "Phantom Twinblade",
+    38,
+    51
+   ],
+   [
+    "Battleaxe",
+    43,
+    116
+   ]
+  ],
+  "es": "Gemelas asesinas"
+ },
+ {
+  "tier": "C",
+  "name": "Battleaxe",
+  "id": "T8_MAIN_AXE",
+  "en": "Battleaxe",
+  "rank": 84,
+  "kd_fair": 0.74,
+  "kd": 0.67,
+  "pick": "6.6%",
+  "fights": 54452,
+  "used": "5.1",
+  "strong": [
+   [
+    "Wailing Bow",
+    68,
+    78
+   ],
+   [
+    "Realmbreaker",
+    65,
+    119
+   ],
+   [
+    "Soulscythe",
+    62,
+    42
+   ],
+   [
+    "Halberd",
+    61,
+    105
+   ],
+   [
+    "Spiked Gauntlets",
+    59,
+    151
+   ]
+  ],
+  "weak": [
+   [
+    "Pike",
+    32,
+    200
+   ],
+   [
+    "Trinity Spear",
+    33,
+    413
+   ],
+   [
+    "Wildfire Staff",
+    34,
+    357
+   ],
+   [
+    "Infernal Staff",
+    36,
+    542
+   ],
+   [
+    "Evensong",
+    37,
+    292
+   ]
+  ],
+  "es": "Hacha de guerra"
+ },
+ {
+  "tier": "C",
+  "name": "Hand of Justice",
+  "id": "T8_2H_HAMMER_AVALON",
+  "en": "Hand of Justice",
+  "rank": 86,
+  "kd_fair": 0.73,
+  "kd": 0.71,
+  "pick": "0.1%",
+  "fights": 526,
+  "used": "6.1",
+  "strong": [],
+  "weak": [],
+  "es": "Mano de justicia"
+ },
+ {
+  "tier": "D",
+  "name": "Blight Staff",
+  "id": "T8_2H_NATURESTAFF_HELL",
+  "en": "Blight Staff",
+  "rank": 85,
+  "kd_fair": 0.73,
+  "kd": 0.69,
+  "pick": "0.8%",
+  "fights": 6565,
+  "used": "4.2",
+  "strong": [
+   [
+    "Nature Staff",
+    59,
+    36
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    33,
+    54
+   ],
+   [
+    "Claymore",
+    33,
+    190
+   ],
+   [
+    "Energy Shaper",
+    35,
+    56
+   ],
+   [
+    "Evensong",
+    35,
+    47
+   ],
+   [
+    "Lifecurse Staff",
+    37,
+    49
+   ]
+  ],
+  "es": "Bastón de infortunio"
+ },
+ {
+  "tier": "D",
+  "name": "Rift Glaive",
+  "id": "T8_2H_GLAIVE_CRYSTAL",
+  "en": "Rift Glaive",
+  "rank": 88,
+  "kd_fair": 0.7,
+  "kd": 0.99,
+  "pick": "0.1%",
+  "fights": 389,
+  "used": "4.3",
+  "strong": [],
+  "weak": [],
+  "es": "Guja fisurante"
+ },
+ {
+  "tier": "D",
+  "name": "Infinity Blade",
+  "id": "T8_MAIN_SWORD_CRYSTAL",
+  "en": "Infinity Blade",
+  "rank": 87,
+  "kd_fair": 0.71,
+  "kd": 1.05,
+  "pick": "0.1%",
+  "fights": 760,
+  "used": "4.3",
+  "strong": [],
+  "weak": [],
+  "es": "Hoja infinita"
+ },
+ {
+  "tier": "D",
+  "name": "Primal Staff",
+  "id": "T8_2H_SHAPESHIFTER_SET3",
+  "en": "Primal Staff",
+  "rank": 91,
+  "kd_fair": 0.69,
+  "kd": 0.53,
+  "pick": "0.0%",
+  "fights": 355,
+  "used": "4.2",
+  "strong": [],
+  "weak": [],
+  "es": "Bastón primitivo"
+ },
+ {
+  "tier": "D",
+  "name": "Bloodmoon Staff",
+  "id": "T8_2H_SHAPESHIFTER_MORGANA",
+  "en": "Bloodmoon Staff",
+  "rank": 90,
+  "kd_fair": 0.7,
+  "kd": 0.98,
+  "pick": "0.4%",
+  "fights": 3601,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Boltcasters",
+    37,
+    60
+   ],
+   [
+    "Warbow",
+    39,
+    104
+   ],
+   [
+    "Bow",
+    39,
+    52
+   ],
+   [
+    "Dual Swords",
+    40,
+    155
+   ],
+   [
+    "Battle Bracers",
+    40,
+    53
+   ]
+  ],
+  "es": "Bastón de luna sangrienta"
+ },
+ {
+  "tier": "D",
+  "name": "Rotcaller Staff",
+  "id": "T8_MAIN_CURSEDSTAFF_CRYSTAL",
+  "en": "Rotcaller Staff",
+  "rank": 89,
+  "kd_fair": 0.7,
+  "kd": 0.94,
+  "pick": "0.1%",
+  "fights": 453,
+  "used": "4.3",
+  "strong": [],
+  "weak": [
+   [
+    "Bow of Badon",
+    40,
+    36
+   ]
+  ],
+  "es": "Bastón Putrefacto"
+ },
+ {
+  "tier": "D",
+  "name": "Dawnsong",
+  "id": "T8_2H_FIRE_RINGPAIR_AVALON",
+  "en": "Dawnsong",
+  "rank": 92,
+  "kd_fair": 0.68,
+  "kd": 0.66,
+  "pick": "0.1%",
+  "fights": 721,
+  "used": "4.2",
+  "strong": [],
+  "weak": [],
+  "es": "Canción del despertar"
+ },
+ {
+  "tier": "D",
+  "name": "Carrioncaller",
+  "id": "T8_2H_HALBERD_MORGANA",
+  "en": "Carrioncaller",
+  "rank": 93,
+  "kd_fair": 0.66,
+  "kd": 0.51,
+  "pick": "0.2%",
+  "fights": 1444,
+  "used": "5.1",
+  "strong": [],
+  "weak": [
+   [
+    "Quarterstaff",
+    36,
+    57
+   ],
+   [
+    "Dual Swords",
+    38,
+    77
+   ],
+   [
+    "Claymore",
+    41,
+    35
+   ]
+  ],
+  "es": "Llamacarroña"
+ },
+ {
+  "tier": "D",
+  "name": "Spirithunter",
+  "id": "T8_2H_HARPOON_HELL",
+  "en": "Spirithunter",
+  "rank": 95,
+  "kd_fair": 0.66,
+  "kd": 0.52,
+  "pick": "0.1%",
+  "fights": 666,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Dual Swords",
+    40,
+    37
+   ]
+  ],
+  "es": "Cazaespíritus"
+ },
+ {
+  "tier": "D",
+  "name": "Soulscythe",
+  "id": "T8_2H_TWINSCYTHE_HELL",
+  "en": "Soulscythe",
+  "rank": 94,
+  "kd_fair": 0.66,
+  "kd": 0.63,
+  "pick": "0.1%",
+  "fights": 705,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Battleaxe",
+    38,
+    42
+   ]
+  ],
+  "es": "Guadaña de almas"
+ },
+ {
+  "tier": "D",
+  "name": "Staff of Balance",
+  "id": "T8_2H_ROCKSTAFF_KEEPER",
+  "en": "Staff of Balance",
+  "rank": 97,
+  "kd_fair": 0.64,
+  "kd": 0.61,
+  "pick": "0.1%",
+  "fights": 558,
+  "used": "4.2",
+  "strong": [],
+  "weak": [],
+  "es": "Bastón de equilibrio"
+ },
+ {
+  "tier": "D",
+  "name": "Longbow",
+  "id": "T8_2H_LONGBOW",
+  "en": "Longbow",
+  "rank": 96,
+  "kd_fair": 0.64,
+  "kd": 0.52,
+  "pick": "2.8%",
+  "fights": 22640,
+  "used": "6.1",
+  "strong": [
+   [
+    "Nature Staff",
+    61,
+    146
+   ],
+   [
+    "Blazing Staff",
+    60,
+    87
+   ],
+   [
+    "Hallowfall",
+    59,
+    30
+   ],
+   [
+    "Mistpiercer",
+    59,
+    62
+   ],
+   [
+    "Halberd",
+    59,
+    43
+   ]
+  ],
+  "weak": [
+   [
+    "Trinity Spear",
+    31,
+    119
+   ],
+   [
+    "Claymore",
+    32,
+    519
+   ],
+   [
+    "Heavy Crossbow",
+    35,
+    165
+   ],
+   [
+    "Pike",
+    35,
+    92
+   ],
+   [
+    "Evensong",
+    36,
+    94
+   ]
+  ],
+  "es": "Arco largo"
+ },
+ {
+  "tier": "D",
+  "name": "Spiked Gauntlets",
+  "id": "T8_2H_KNUCKLES_SET3",
+  "en": "Spiked Gauntlets",
+  "rank": 98,
+  "kd_fair": 0.62,
+  "kd": 0.44,
+  "pick": "0.3%",
+  "fights": 2116,
+  "used": "5.1",
+  "strong": [],
+  "weak": [
+   [
+    "Dual Swords",
+    36,
+    98
+   ],
+   [
+    "Cursed Staff",
+    39,
+    59
+   ],
+   [
+    "Claymore",
+    40,
+    60
+   ],
+   [
+    "Boltcasters",
+    41,
+    30
+   ],
+   [
+    "Battleaxe",
+    41,
+    151
+   ]
+  ],
+  "es": "Guanteletes de púas"
+ },
+ {
+  "tier": "D",
+  "name": "Whispering Bow",
+  "id": "T8_2H_LONGBOW_UNDEAD",
+  "en": "Whispering Bow",
+  "rank": 99,
+  "kd_fair": 0.61,
+  "kd": 0.54,
+  "pick": "0.7%",
+  "fights": 5767,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Great Nature Staff",
+    32,
+    77
+   ],
+   [
+    "Trinity Spear",
+    34,
+    69
+   ],
+   [
+    "Claymore",
+    35,
+    170
+   ],
+   [
+    "Crossbow",
+    36,
+    35
+   ],
+   [
+    "Tombhammer",
+    36,
+    66
+   ]
+  ],
+  "es": "Arco susurrante"
+ },
+ {
+  "tier": "D",
+  "name": "Crystal Reaper",
+  "id": "T8_2H_SCYTHE_CRYSTAL",
+  "en": "Crystal Reaper",
+  "rank": 100,
+  "kd_fair": 0.6,
+  "kd": 0.93,
+  "pick": "0.2%",
+  "fights": 1259,
+  "used": "4.4",
+  "strong": [
+   [
+    "Holy Staff",
+    61,
+    31
+   ]
+  ],
+  "weak": [
+   [
+    "Bow of Badon",
+    33,
+    84
+   ],
+   [
+    "Quarterstaff",
+    34,
+    33
+   ],
+   [
+    "Warbow",
+    36,
+    31
+   ],
+   [
+    "Phantom Twinblade",
+    36,
+    52
+   ],
+   [
+    "Dual Swords",
+    40,
+    43
+   ]
+  ],
+  "es": "Falce de cristal"
+ },
+ {
+  "tier": "D",
+  "name": "Great Cursed Staff",
+  "id": "T8_2H_CURSEDSTAFF",
+  "en": "Great Cursed Staff",
+  "rank": 101,
+  "kd_fair": 0.57,
+  "kd": 0.36,
+  "pick": "0.1%",
+  "fights": 808,
+  "used": "5.1",
+  "strong": [],
+  "weak": [],
+  "es": "Gran bastón maldito"
+ },
+ {
+  "tier": "D",
+  "name": "Divine Staff",
+  "id": "T8_2H_DIVINESTAFF",
+  "en": "Divine Staff",
+  "rank": 102,
+  "kd_fair": 0.56,
+  "kd": 0.25,
+  "pick": "0.1%",
+  "fights": 1133,
+  "used": "4.1",
+  "strong": [],
+  "weak": [
+   [
+    "Warbow",
+    36,
+    36
+   ],
+   [
+    "Claymore",
+    36,
+    30
+   ],
+   [
+    "Cursed Staff",
+    41,
+    44
+   ],
+   [
+    "Dual Swords",
+    41,
+    73
+   ]
+  ],
+  "es": "Bastón divino"
+ },
+ {
+  "tier": "D",
+  "name": "Greataxe",
+  "id": "T8_2H_AXE",
+  "en": "Greataxe",
+  "rank": 103,
+  "kd_fair": 0.52,
+  "kd": 0.52,
+  "pick": "2.3%",
+  "fights": 18879,
+  "used": "5.1",
+  "strong": [
+   [
+    "Blazing Staff",
+    59,
+    80
+   ],
+   [
+    "Nature Staff",
+    58,
+    118
+   ]
+  ],
+  "weak": [
+   [
+    "Cursed Skull",
+    26,
+    66
+   ],
+   [
+    "Wildfire Staff",
+    29,
+    106
+   ],
+   [
+    "Warbow",
+    30,
+    724
+   ],
+   [
+    "Claymore",
+    31,
+    442
+   ],
+   [
+    "Heavy Crossbow",
+    31,
+    128
+   ]
+  ],
+  "es": "La mano de Khor"
+ },
+ {
+  "tier": "D",
+  "name": "Demonfang",
+  "id": "T8_MAIN_DAGGER_HELL",
+  "en": "Demonfang",
+  "rank": 104,
+  "kd_fair": 0.52,
+  "kd": 0.61,
+  "pick": "0.1%",
+  "fights": 1145,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Quarterstaff",
+    39,
+    36
+   ],
+   [
+    "Battleaxe",
+    42,
+    83
+   ]
+  ],
+  "es": "Colmillo demoníaco"
+ },
+ {
+  "tier": "D",
+  "name": "Blazing Staff",
+  "id": "T8_2H_INFERNOSTAFF_MORGANA",
+  "en": "Blazing Staff",
+  "rank": 106,
+  "kd_fair": 0.5,
+  "kd": 0.48,
+  "pick": "0.3%",
+  "fights": 2310,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Claymore",
+    35,
+    51
+   ],
+   [
+    "Battle Bracers",
+    37,
+    59
+   ],
+   [
+    "Quarterstaff",
+    37,
+    42
+   ],
+   [
+    "Warbow",
+    39,
+    51
+   ],
+   [
+    "Bow of Badon",
+    39,
+    114
+   ]
+  ],
+  "es": "Bastón flamígero"
+ },
+ {
+  "tier": "D",
+  "name": "Galatine Pair",
+  "id": "T8_2H_DUALSCIMITAR_UNDEAD",
+  "en": "Galatine Pair",
+  "rank": 105,
+  "kd_fair": 0.5,
+  "kd": 0.53,
+  "pick": "0.1%",
+  "fights": 1028,
+  "used": "5.1",
+  "strong": [],
+  "weak": [
+   [
+    "Cursed Staff",
+    40,
+    36
+   ],
+   [
+    "Claymore",
+    41,
+    32
+   ],
+   [
+    "Dual Swords",
+    42,
+    63
+   ]
+  ],
+  "es": "Dos galatinas"
+ },
+ {
+  "tier": "D",
+  "name": "Lifetouch Staff",
+  "id": "T8_MAIN_HOLYSTAFF_MORGANA",
+  "en": "Lifetouch Staff",
+  "rank": 107,
+  "kd_fair": 0.48,
+  "kd": 0.33,
+  "pick": "0.1%",
+  "fights": 1062,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Claymore",
+    30,
+    42
+   ],
+   [
+    "Bow of Badon",
+    40,
+    39
+   ],
+   [
+    "Dual Swords",
+    40,
+    45
+   ],
+   [
+    "Cursed Staff",
+    41,
+    40
+   ]
+  ],
+  "es": "Bastón de toque de vida"
+ },
+ {
+  "tier": "D",
+  "name": "Mistpiercer",
+  "id": "T8_2H_BOW_AVALON",
+  "en": "Mistpiercer",
+  "rank": 109,
+  "kd_fair": 0.45,
+  "kd": 0.56,
+  "pick": "0.2%",
+  "fights": 1748,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Bloodletter",
+    31,
+    30
+   ],
+   [
+    "Claymore",
+    36,
+    52
+   ],
+   [
+    "Quarterstaff",
+    37,
+    42
+   ],
+   [
+    "Dagger",
+    37,
+    33
+   ],
+   [
+    "Dual Swords",
+    37,
+    78
+   ]
+  ],
+  "es": "Perforador de niebla"
+ },
+ {
+  "tier": "E",
+  "name": "Hammer",
+  "id": "T8_MAIN_HAMMER",
+  "en": "Hammer",
+  "rank": 108,
+  "kd_fair": 0.45,
+  "kd": 0.33,
+  "pick": "0.1%",
+  "fights": 776,
+  "used": "5.1",
+  "strong": [],
+  "weak": [
+   [
+    "Dual Swords",
+    39,
+    37
+   ]
+  ],
+  "es": "Martillo"
+ },
+ {
+  "tier": "E",
+  "name": "Nature Staff",
+  "id": "T8_MAIN_NATURESTAFF",
+  "en": "Nature Staff",
+  "rank": 110,
+  "kd_fair": 0.42,
+  "kd": 0.27,
+  "pick": "0.5%",
+  "fights": 4335,
+  "used": "5.1",
+  "strong": [],
+  "weak": [
+   [
+    "Claymore",
+    32,
+    146
+   ],
+   [
+    "Wildfire Staff",
+    33,
+    33
+   ],
+   [
+    "Warbow",
+    35,
+    157
+   ],
+   [
+    "Dual Swords",
+    36,
+    225
+   ],
+   [
+    "Tombhammer",
+    36,
+    37
+   ]
+  ],
+  "es": "Bastón natural"
+ },
+ {
+  "tier": "E",
+  "name": "Great Holy Staff",
+  "id": "T8_2H_HOLYSTAFF",
+  "en": "Great Holy Staff",
+  "rank": 111,
+  "kd_fair": 0.41,
+  "kd": 0.22,
+  "pick": "0.1%",
+  "fights": 1047,
+  "used": "5.1",
+  "strong": [],
+  "weak": [
+   [
+    "Claymore",
+    30,
+    31
+   ],
+   [
+    "Bow of Badon",
+    40,
+    55
+   ],
+   [
+    "Dual Swords",
+    41,
+    47
+   ]
+  ],
+  "es": "Gran bastón sagrado"
+ },
+ {
+  "tier": "E",
+  "name": "Brimstone Staff",
+  "id": "T8_2H_FIRESTAFF_HELL",
+  "en": "Brimstone Staff",
+  "rank": 112,
+  "kd_fair": 0.37,
+  "kd": 0.3,
+  "pick": "0.1%",
+  "fights": 431,
+  "used": "6.1",
+  "strong": [],
+  "weak": [],
+  "es": "Bastón de azufre"
+ },
+ {
+  "tier": "E",
+  "name": "Wailing Bow",
+  "id": "T8_2H_BOW_HELL",
+  "en": "Wailing Bow",
+  "rank": 113,
+  "kd_fair": 0.37,
+  "kd": 0.29,
+  "pick": "0.2%",
+  "fights": 1259,
+  "used": "6.1",
+  "strong": [],
+  "weak": [
+   [
+    "Dual Swords",
+    28,
+    69
+   ],
+   [
+    "Battleaxe",
+    32,
+    78
+   ],
+   [
+    "Deathgivers",
+    38,
+    41
+   ],
+   [
+    "Bear Paws",
+    41,
+    49
+   ],
+   [
+    "Longbow",
+    41,
+    34
+   ]
+  ],
+  "es": "Arco de lamentaciones"
+ },
+ {
+  "tier": "E",
+  "name": "Realmbreaker",
+  "id": "T8_2H_AXE_AVALON",
+  "en": "Realmbreaker",
+  "rank": 114,
+  "kd_fair": 0.37,
+  "kd": 0.42,
+  "pick": "0.2%",
+  "fights": 1497,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Bow of Badon",
+    35,
+    60
+   ],
+   [
+    "Battleaxe",
+    35,
+    119
+   ],
+   [
+    "Warbow",
+    36,
+    56
+   ],
+   [
+    "Deathgivers",
+    36,
+    44
+   ],
+   [
+    "Bear Paws",
+    36,
+    73
+   ]
+  ],
+  "es": "Romperreinos"
+ },
+ {
+  "tier": "E",
+  "name": "Halberd",
+  "id": "T8_2H_HALBERD",
+  "en": "Halberd",
+  "rank": 115,
+  "kd_fair": 0.35,
+  "kd": 0.23,
+  "pick": "0.2%",
+  "fights": 1295,
+  "used": "5.1",
+  "strong": [],
+  "weak": [
+   [
+    "Warbow",
+    35,
+    59
+   ],
+   [
+    "Dual Swords",
+    39,
+    86
+   ],
+   [
+    "Battleaxe",
+    39,
+    105
+   ],
+   [
+    "Spear",
+    39,
+    30
+   ],
+   [
+    "Quarterstaff",
+    40,
+    35
+   ]
+  ],
+  "es": "Alabarda"
+ },
+ {
+  "tier": "E",
+  "name": "Incubus Mace",
+  "id": "T8_MAIN_MACE_HELL",
+  "en": "Incubus Mace",
+  "rank": 116,
+  "kd_fair": 0.32,
+  "kd": 0.23,
+  "pick": "0.1%",
+  "fights": 390,
+  "used": "4.2",
+  "strong": [],
+  "weak": [],
+  "es": "Maza íncubo"
+ },
+ {
+  "tier": "E",
+  "name": "Hallowfall",
+  "id": "T8_MAIN_HOLYSTAFF_AVALON",
+  "en": "Hallowfall",
+  "rank": 117,
+  "kd_fair": 0.31,
+  "kd": 0.32,
+  "pick": "0.1%",
+  "fights": 937,
+  "used": "4.3",
+  "strong": [],
+  "weak": [
+   [
+    "Phantom Twinblade",
+    29,
+    31
+   ],
+   [
+    "Dual Swords",
+    34,
+    39
+   ],
+   [
+    "Longbow",
+    41,
+    30
+   ],
+   [
+    "Bear Paws",
+    41,
+    44
+   ],
+   [
+    "Bow of Badon",
+    41,
+    52
+   ]
+  ],
+  "es": "Santificador"
+ },
+ {
+  "tier": "E",
+  "name": "Fallen Staff",
+  "id": "T8_2H_HOLYSTAFF_HELL",
+  "en": "Fallen Staff",
+  "rank": 118,
+  "kd_fair": 0.29,
+  "kd": 0.11,
+  "pick": "0.0%",
+  "fights": 335,
+  "used": "4.2",
+  "strong": [],
+  "weak": [],
+  "es": "Bastón caído"
+ },
+ {
+  "tier": "E",
+  "name": "Permafrost Prism",
+  "id": "T8_2H_ICECRYSTAL_UNDEAD",
+  "en": "Permafrost Prism",
+  "rank": 119,
+  "kd_fair": 0.27,
+  "kd": 0.37,
+  "pick": "0.1%",
+  "fights": 690,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Bow of Badon",
+    35,
+    39
+   ],
+   [
+    "Dual Swords",
+    35,
+    31
+   ],
+   [
+    "Bear Paws",
+    42,
+    33
+   ]
+  ],
+  "es": "Prisma de hielos perpetuos"
+ },
+ {
+  "tier": "E",
+  "name": "Redemption Staff",
+  "id": "T8_2H_HOLYSTAFF_UNDEAD",
+  "en": "Redemption Staff",
+  "rank": 120,
+  "kd_fair": 0.19,
+  "kd": 0.11,
+  "pick": "0.1%",
+  "fights": 448,
+  "used": "4.2",
+  "strong": [],
+  "weak": [
+   [
+    "Bear Paws",
+    37,
+    31
+   ]
+  ],
+  "es": "Bastón de redención"
+ }
+]

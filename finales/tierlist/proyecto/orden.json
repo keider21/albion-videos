@@ -1,0 +1,726 @@
+{
+"semilla": 20261214,
+"sin_violaciones": true,
+"orden": [
+{
+"n": 1,
+"id": "T8_MAIN_HOLYSTAFF",
+"arma": "Bastón sagrado",
+"tier": "C"
+},
+{
+"n": 2,
+"id": "T8_2H_DUALSCIMITAR_UNDEAD",
+"arma": "Dos galatinas",
+"tier": "D"
+},
+{
+"n": 3,
+"id": "T8_MAIN_FIRESTAFF",
+"arma": "Bastón ígneo",
+"tier": "C"
+},
+{
+"n": 4,
+"id": "T8_2H_NATURESTAFF",
+"arma": "Gran bastón natural",
+"tier": "B"
+},
+{
+"n": 5,
+"id": "T8_2H_KNUCKLES_SET2",
+"arma": "Brazales de batalla",
+"tier": "B"
+},
+{
+"n": 6,
+"id": "T8_2H_HALBERD",
+"arma": "Alabarda",
+"tier": "E"
+},
+{
+"n": 7,
+"id": "T8_2H_INFERNOSTAFF_MORGANA",
+"arma": "Bastón flamígero",
+"tier": "D"
+},
+{
+"n": 8,
+"id": "T8_2H_SHAPESHIFTER_SET1",
+"arma": "Bastón de merodeador",
+"tier": "A"
+},
+{
+"n": 9,
+"id": "T8_2H_ICECRYSTAL_UNDEAD",
+"arma": "Prisma de hielos perpetuos",
+"tier": "E"
+},
+{
+"n": 10,
+"id": "T8_2H_TWINSCYTHE_HELL",
+"arma": "Guadaña de almas",
+"tier": "D"
+},
+{
+"n": 11,
+"id": "T8_MAIN_SWORD",
+"arma": "Espada ancha",
+"tier": "B"
+},
+{
+"n": 12,
+"id": "T8_2H_DAGGER_KATAR_AVALON",
+"arma": "Furia contenida",
+"tier": "C"
+},
+{
+"n": 13,
+"id": "T8_MAIN_AXE",
+"arma": "Hacha de guerra",
+"tier": "C"
+},
+{
+"n": 14,
+"id": "T8_2H_QUARTERSTAFF",
+"arma": "Vara",
+"tier": "B"
+},
+{
+"n": 15,
+"id": "T8_2H_KNUCKLES_SET1",
+"arma": "Guantes de peleador",
+"tier": "C"
+},
+{
+"n": 16,
+"id": "T8_2H_DOUBLEBLADEDSTAFF",
+"arma": "Bastón de doble filo",
+"tier": "C"
+},
+{
+"n": 17,
+"id": "T8_MAIN_NATURESTAFF_CRYSTAL",
+"arma": "Bastón de Forjacorteza",
+"tier": "A"
+},
+{
+"n": 18,
+"id": "T8_2H_HALBERD_MORGANA",
+"arma": "Llamacarroña",
+"tier": "D"
+},
+{
+"n": 19,
+"id": "T8_MAIN_CURSEDSTAFF_UNDEAD",
+"arma": "Bastón de maldición de vida",
+"tier": "A"
+},
+{
+"n": 20,
+"id": "T8_2H_HOLYSTAFF_HELL",
+"arma": "Bastón caído",
+"tier": "E"
+},
+{
+"n": 21,
+"id": "T8_2H_DEMONICSTAFF",
+"arma": "Bastón demoníaco",
+"tier": "B"
+},
+{
+"n": 22,
+"id": "T8_2H_DAGGERPAIR_CRYSTAL",
+"arma": "Gemelas asesinas",
+"tier": "C"
+},
+{
+"n": 23,
+"id": "T8_2H_CURSEDSTAFF",
+"arma": "Gran bastón maldito",
+"tier": "D"
+},
+{
+"n": 24,
+"id": "T8_2H_IRONCLADEDSTAFF",
+"arma": "Bastón metálico",
+"tier": "A"
+},
+{
+"n": 25,
+"id": "T8_MAIN_RAPIER_MORGANA",
+"arma": "Sangradora",
+"tier": "B"
+},
+{
+"n": 26,
+"id": "T8_2H_DIVINESTAFF",
+"arma": "Bastón divino",
+"tier": "D"
+},
+{
+"n": 27,
+"id": "T8_2H_KNUCKLES_CRYSTAL",
+"arma": "Brazales de Fuerza Pulsante",
+"tier": "B"
+},
+{
+"n": 28,
+"id": "T8_MAIN_1HCROSSBOW",
+"arma": "Ballesta ligera",
+"tier": "C"
+},
+{
+"n": 29,
+"id": "T8_2H_FROSTSTAFF_CRYSTAL",
+"arma": "Bastón ártico",
+"tier": "B"
+},
+{
+"n": 30,
+"id": "T8_MAIN_SPEAR_KEEPER",
+"arma": "Lanza de garza",
+"tier": "B"
+},
+{
+"n": 31,
+"id": "T8_MAIN_NATURESTAFF_KEEPER",
+"arma": "Bastón druida",
+"tier": "C"
+},
+{
+"n": 32,
+"id": "T8_MAIN_CURSEDSTAFF",
+"arma": "Bastón maldito",
+"tier": "C"
+},
+{
+"n": 33,
+"id": "T8_2H_ROCKSTAFF_KEEPER",
+"arma": "Bastón de equilibrio",
+"tier": "D"
+},
+{
+"n": 34,
+"id": "T8_2H_HAMMER_CRYSTAL",
+"arma": "Martillo Relámpago",
+"tier": "B"
+},
+{
+"n": 35,
+"id": "T8_2H_CLAYMORE_AVALON",
+"arma": "Crea-reyes",
+"tier": "C"
+},
+{
+"n": 36,
+"id": "T8_MAIN_FROSTSTAFF",
+"arma": "Bastón de hielo",
+"tier": "C"
+},
+{
+"n": 37,
+"id": "T8_2H_GLAIVE",
+"arma": "Guja",
+"tier": "B"
+},
+{
+"n": 38,
+"id": "T8_2H_WARBOW",
+"arma": "Arco de guerra",
+"tier": "B"
+},
+{
+"n": 39,
+"id": "T8_2H_ARCANE_RINGPAIR_AVALON",
+"arma": "Sonido equilibrado",
+"tier": "A"
+},
+{
+"n": 40,
+"id": "T8_2H_COMBATSTAFF_MORGANA",
+"arma": "Bastón de monje negro",
+"tier": "C"
+},
+{
+"n": 41,
+"id": "T8_2H_CLAYMORE",
+"arma": "Claymore",
+"tier": "A"
+},
+{
+"n": 42,
+"id": "T8_MAIN_HAMMER",
+"arma": "Martillo",
+"tier": "E"
+},
+{
+"n": 43,
+"id": "T8_MAIN_ARCANESTAFF",
+"arma": "Bastón arcano",
+"tier": "B"
+},
+{
+"n": 44,
+"id": "T8_2H_BOW_HELL",
+"arma": "Arco de lamentaciones",
+"tier": "E"
+},
+{
+"n": 45,
+"id": "T8_2H_RAM_KEEPER",
+"arma": "Guardabosques",
+"tier": "B"
+},
+{
+"n": 46,
+"id": "T8_2H_GLACIALSTAFF",
+"arma": "Bastón glacial",
+"tier": "C"
+},
+{
+"n": 47,
+"id": "T8_2H_KNUCKLES_SET3",
+"arma": "Guanteletes de púas",
+"tier": "D"
+},
+{
+"n": 48,
+"id": "T8_2H_DUALAXE_KEEPER",
+"arma": "Patas de oso",
+"tier": "C"
+},
+{
+"n": 49,
+"id": "T8_2H_CROSSBOW",
+"arma": "Ballesta",
+"tier": "C"
+},
+{
+"n": 50,
+"id": "T8_MAIN_CURSEDSTAFF_CRYSTAL",
+"arma": "Bastón Putrefacto",
+"tier": "D"
+},
+{
+"n": 51,
+"id": "T8_2H_POLEHAMMER",
+"arma": "Martillo largo",
+"tier": "B"
+},
+{
+"n": 52,
+"id": "T8_2H_REPEATINGCROSSBOW_UNDEAD",
+"arma": "Repetidora de desconsuelo",
+"tier": "C"
+},
+{
+"n": 53,
+"id": "T8_MAIN_FROSTSTAFF_KEEPER",
+"arma": "Bastón de escarcha",
+"tier": "C"
+},
+{
+"n": 54,
+"id": "T8_2H_FIRESTAFF_HELL",
+"arma": "Bastón de azufre",
+"tier": "E"
+},
+{
+"n": 55,
+"id": "T8_2H_CROSSBOW_CANNON_AVALON",
+"arma": "Modelador de energía",
+"tier": "A"
+},
+{
+"n": 56,
+"id": "T8_2H_GLAIVE_CRYSTAL",
+"arma": "Guja fisurante",
+"tier": "D"
+},
+{
+"n": 57,
+"id": "T8_MAIN_DAGGER",
+"arma": "Daga",
+"tier": "B"
+},
+{
+"n": 58,
+"id": "T8_MAIN_FROSTSTAFF_AVALON",
+"arma": "Grito gélido",
+"tier": "B"
+},
+{
+"n": 59,
+"id": "T8_2H_HOLYSTAFF_UNDEAD",
+"arma": "Bastón de redención",
+"tier": "E"
+},
+{
+"n": 60,
+"id": "T8_MAIN_SWORD_CRYSTAL",
+"arma": "Hoja infinita",
+"tier": "D"
+},
+{
+"n": 61,
+"id": "T8_2H_QUARTERSTAFF_AVALON",
+"arma": "Buscador de grial",
+"tier": "C"
+},
+{
+"n": 62,
+"id": "T8_2H_SCYTHE_CRYSTAL",
+"arma": "Falce de cristal",
+"tier": "D"
+},
+{
+"n": 63,
+"id": "T8_2H_WILDSTAFF",
+"arma": "Bastón salvaje",
+"tier": "A"
+},
+{
+"n": 64,
+"id": "T8_MAIN_ARCANESTAFF_UNDEAD",
+"arma": "Bastón de brujería",
+"tier": "C"
+},
+{
+"n": 65,
+"id": "T8_2H_NATURESTAFF_HELL",
+"arma": "Bastón de infortunio",
+"tier": "D"
+},
+{
+"n": 66,
+"id": "T8_2H_BOW_AVALON",
+"arma": "Perforador de niebla",
+"tier": "D"
+},
+{
+"n": 67,
+"id": "T8_2H_SHAPESHIFTER_HELL",
+"arma": "Bastón de criatura infernal",
+"tier": "B"
+},
+{
+"n": 68,
+"id": "T8_2H_DUALSICKLE_UNDEAD",
+"arma": "Concedemuertes",
+"tier": "B"
+},
+{
+"n": 69,
+"id": "T8_2H_DUALSWORD",
+"arma": "Dos espadas",
+"tier": "A"
+},
+{
+"n": 70,
+"id": "T8_2H_BOW",
+"arma": "Arco",
+"tier": "B"
+},
+{
+"n": 71,
+"id": "T8_2H_HOLYSTAFF",
+"arma": "Gran bastón sagrado",
+"tier": "E"
+},
+{
+"n": 72,
+"id": "T8_2H_KNUCKLES_KEEPER",
+"arma": "Zarpas osunas",
+"tier": "C"
+},
+{
+"n": 73,
+"id": "T8_2H_ARCANESTAFF",
+"arma": "Gran bastón arcano",
+"tier": "B"
+},
+{
+"n": 74,
+"id": "T8_MAIN_HOLYSTAFF_AVALON",
+"arma": "Santificador",
+"tier": "E"
+},
+{
+"n": 75,
+"id": "T8_2H_SHAPESHIFTER_SET3",
+"arma": "Bastón primitivo",
+"tier": "D"
+},
+{
+"n": 76,
+"id": "T8_2H_CLAWPAIR",
+"arma": "Garras",
+"tier": "C"
+},
+{
+"n": 77,
+"id": "T8_2H_CLEAVER_HELL",
+"arma": "Espada tallada",
+"tier": "B"
+},
+{
+"n": 78,
+"id": "T8_2H_LONGBOW_UNDEAD",
+"arma": "Arco susurrante",
+"tier": "D"
+},
+{
+"n": 79,
+"id": "T8_2H_DAGGERPAIR",
+"arma": "Daga doble",
+"tier": "C"
+},
+{
+"n": 80,
+"id": "T8_2H_KNUCKLES_AVALON",
+"arma": "Puños de Avalon",
+"tier": "B"
+},
+{
+"n": 81,
+"id": "T8_2H_DUALMACE_AVALON",
+"arma": "Juradores",
+"tier": "C"
+},
+{
+"n": 82,
+"id": "T8_2H_ARCANESTAFF_CRYSTAL",
+"arma": "Bastón astral",
+"tier": "C"
+},
+{
+"n": 83,
+"id": "T8_2H_AXE",
+"arma": "La mano de Khor",
+"tier": "D"
+},
+{
+"n": 84,
+"id": "T8_MAIN_DAGGER_HELL",
+"arma": "Colmillo demoníaco",
+"tier": "D"
+},
+{
+"n": 85,
+"id": "T8_2H_FIRESTAFF",
+"arma": "Ira de Vendetta",
+"tier": "B"
+},
+{
+"n": 86,
+"id": "T8_2H_BOW_KEEPER",
+"arma": "Arco de Badon",
+"tier": "C"
+},
+{
+"n": 87,
+"id": "T8_2H_DOUBLEBLADEDSTAFF_CRYSTAL",
+"arma": "Hoja doble fantasma",
+"tier": "A"
+},
+{
+"n": 88,
+"id": "T8_2H_AXE_AVALON",
+"arma": "Romperreinos",
+"tier": "E"
+},
+{
+"n": 89,
+"id": "T8_MAIN_SPEAR_LANCE_AVALON",
+"arma": "Portador del alba",
+"tier": "A"
+},
+{
+"n": 90,
+"id": "T8_MAIN_HOLYSTAFF_MORGANA",
+"arma": "Bastón de toque de vida",
+"tier": "D"
+},
+{
+"n": 91,
+"id": "T8_MAIN_MACE",
+"arma": "Maza",
+"tier": "C"
+},
+{
+"n": 92,
+"id": "T8_2H_SCYTHE_HELL",
+"arma": "Guadaña infernal",
+"tier": "C"
+},
+{
+"n": 93,
+"id": "T8_MAIN_MACE_HELL",
+"arma": "Maza íncubo",
+"tier": "E"
+},
+{
+"n": 94,
+"id": "T8_2H_LONGBOW",
+"arma": "Arco largo",
+"tier": "D"
+},
+{
+"n": 95,
+"id": "T8_2H_KNUCKLES_HELL",
+"arma": "Manos infernales",
+"tier": "B"
+},
+{
+"n": 96,
+"id": "T8_2H_FIRE_RINGPAIR_AVALON",
+"arma": "Canción del despertar",
+"tier": "D"
+},
+{
+"n": 97,
+"id": "T8_MAIN_NATURESTAFF",
+"arma": "Bastón natural",
+"tier": "E"
+},
+{
+"n": 98,
+"id": "T8_2H_TRIDENT_UNDEAD",
+"arma": "Lanza de trinidad",
+"tier": "S"
+},
+{
+"n": 99,
+"id": "T8_2H_HAMMER_AVALON",
+"arma": "Mano de justicia",
+"tier": "C"
+},
+{
+"n": 100,
+"id": "T8_2H_DUALCROSSBOW_CRYSTAL",
+"arma": "Desintegradoras de Luz",
+"tier": "A"
+},
+{
+"n": 101,
+"id": "T8_2H_SKULLORB_HELL",
+"arma": "Calavera maldita",
+"tier": "S"
+},
+{
+"n": 102,
+"id": "T8_2H_HAMMER_UNDEAD",
+"arma": "Martillo de la tumba",
+"tier": "S"
+},
+{
+"n": 103,
+"id": "T8_MAIN_FIRESTAFF_KEEPER",
+"arma": "Bastón de fuego incontrolable",
+"tier": "A"
+},
+{
+"n": 104,
+"id": "T8_2H_DUALHAMMER_HELL",
+"arma": "Martillos de forja",
+"tier": "B"
+},
+{
+"n": 105,
+"id": "T8_MAIN_FIRESTAFF_CRYSTAL",
+"arma": "Bastón de Caminallamas",
+"tier": "S"
+},
+{
+"n": 106,
+"id": "T8_2H_BOW_CRYSTAL",
+"arma": "Arco Cruzacielos",
+"tier": "S"
+},
+{
+"n": 107,
+"id": "T8_2H_HARPOON_HELL",
+"arma": "Cazaespíritus",
+"tier": "D"
+},
+{
+"n": 108,
+"id": "T8_2H_INFERNOSTAFF",
+"arma": "Bastón infernal",
+"tier": "A"
+},
+{
+"n": 109,
+"id": "T8_2H_SPEAR",
+"arma": "Pica",
+"tier": "A"
+},
+{
+"n": 110,
+"id": "T8_MAIN_SCIMITAR_MORGANA",
+"arma": "Hoja Clarent",
+"tier": "C"
+},
+{
+"n": 111,
+"id": "T8_2H_FROSTSTAFF",
+"arma": "Gran bastón de hielo",
+"tier": "B"
+},
+{
+"n": 112,
+"id": "T8_2H_DUALCROSSBOW_HELL",
+"arma": "Lanzasaetas",
+"tier": "B"
+},
+{
+"n": 113,
+"id": "T8_2H_SHAPESHIFTER_AVALON",
+"arma": "Invocador de luz",
+"tier": "A"
+},
+{
+"n": 114,
+"id": "T8_MAIN_CURSEDSTAFF_AVALON",
+"arma": "Invocador oscuro",
+"tier": "B"
+},
+{
+"n": 115,
+"id": "T8_MAIN_SPEAR",
+"arma": "Lanza",
+"tier": "A"
+},
+{
+"n": 116,
+"id": "T8_MAIN_ROCKMACE_KEEPER",
+"arma": "Maza de lecho de roca",
+"tier": "S"
+},
+{
+"n": 117,
+"id": "T8_2H_SHAPESHIFTER_MORGANA",
+"arma": "Bastón de luna sangrienta",
+"tier": "D"
+},
+{
+"n": 118,
+"id": "T8_2H_ARCANESTAFF_HELL",
+"arma": "Bastón oculto",
+"tier": "B"
+},
+{
+"n": 119,
+"id": "T8_2H_HAMMER",
+"arma": "Gran martillo",
+"tier": "A"
+},
+{
+"n": 120,
+"id": "T8_2H_CROSSBOWLARGE",
+"arma": "Ballesta pesada",
+"tier": "A"
+}
+]
+}

@@ -1,0 +1,1 @@
+const {chromium}=require('playwright-core');(async()=>{const b=await chromium.launch({channel:'msedge'});const p=await b.newPage({viewport:{width:1280,height:720}});await p.goto('file:///'+__dirname.replace(/\\/g,'/')+'/mini.html');await p.waitForTimeout(800);await p.screenshot({path:__dirname+'/miniatura.png'});await b.close();})();
