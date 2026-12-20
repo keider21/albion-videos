@@ -160,7 +160,7 @@
     "Negra · Todos contra todos · Lo pierdes todo"
    ],
    "imagen": "icono de zona negra con calavera + Outlands",
-   "voz": "Zona negra, las Outlands: todos contra todos, sin bandera. Si mueres lo pierdes todo, pero aquí están los mejores recursos y las guerras de gremios."
+   "voz": "Zona negra, las Tierras Lejanas: todos contra todos, sin bandera. Si mueres lo pierdes todo, pero aquí están los mejores recursos y las guerras de gremios."
   },
   {
    "id": "zona_naranja",
@@ -491,10 +491,10 @@
   {
    "id": "craft_T",
    "pantalla": [
-    "T · seguro: entre ciudades · arriesgado: Caerleon, Ávalon y Outlands"
+    "T · seguro: entre ciudades · arriesgado: Caerleon, Ávalon y Tierras Lejanas"
    ],
    "imagen": "buey de transporte + poción de gigantismo",
-   "voz": "Transporte: seguro entre ciudades; arriesgado hacia Caerleon y las Outlands, donde se paga más."
+   "voz": "Transporte: seguro entre ciudades; arriesgado hacia Caerleon y las Tierras Lejanas, donde se paga más."
   },
   {
    "id": "empezar",
