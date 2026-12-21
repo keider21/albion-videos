@@ -119,14 +119,13 @@
   {
    "id": "sorteo_pasos",
    "pantalla": [
-    "PASOS PARA PARTICIPAR",
-    "1 · Suscríbete",
-    "2 · Dale like",
-    "3 · Comenta qué camino haces: PvE, PvP o CRAFT"
+    "PARA PARTICIPAR",
+    "Comenta qué camino haces: PvE, PvP o CRAFT",
+    "Y si te gusta el contenido: suscríbete y dale like (no es requisito)"
    ],
-   "imagen": "icono de suscribirse (botón rojo + campana), icono de like (pulgar), icono de comentario; premium pequeño en una esquina",
-   "efectos": "cada paso entra con golpe y su icono al nombrarlo; el icono hace un pequeño rebote",
-   "voz": "Para participar, sigue estos tres pasos. Uno: suscríbete. Dos: dale like. Y tres: comenta cuál de estos tres caminos haces tú."
+   "imagen": "icono de comentario grande; iconos de suscribirse y like más pequeños abajo; premium pequeño en una esquina",
+   "efectos": "el comentario entra con golpe; luego los iconos de suscribirse y like con rebote suave",
+   "voz": "Para participar solo tienes que hacer una cosa: comentar cuál de estos tres caminos haces tú. Y si te gusta el contenido, suscríbete y dale like, que me ayuda mucho."
   },
   {
    "id": "regla_riesgo",
@@ -334,7 +333,7 @@
    "pantalla": [
     "¿Te está sirviendo? Suscríbete y dale like"
    ],
-   "voz": "Si te está sirviendo, suscríbete y dale like. Y recuerda comentar qué camino haces para el sorteo. Seguimos con el pe uve pe."
+   "voz": "Si te está sirviendo, suscríbete y dale like. Y recuerda: para el sorteo solo tienes que comentar qué camino haces. Seguimos con el pe uve pe."
   },
   {
    "id": "pvp_titulo",
@@ -568,7 +567,7 @@
   }
  ],
  "version": "v7",
- "nota": "Vídeo RESUMEN: cada actividad una frase corta; el detalle irá en una serie por camino. No decir el nombre del canal. v6: añadidas actividades que faltaban según las actualizaciones oficiales (rastreo, ataques de dragones, asaltos a territorios, transportes/campamentos de facción, pociones, crías y monturas) y quitado el nombre del canal de las pantallas. v7: subtítulos con PvE/PvP/ZvZ escritos (la voz sigue leyendo la forma fonética), 'modo solitario', sorteo por puestos + pasos con iconos, gancho más fuerte.",
+ "nota": "Vídeo RESUMEN: cada actividad una frase corta; el detalle irá en una serie por camino. No decir el nombre del canal. v6: añadidas actividades que faltaban según las actualizaciones oficiales (rastreo, ataques de dragones, asaltos a territorios, transportes/campamentos de facción, pociones, crías y monturas) y quitado el nombre del canal de las pantallas. v7: subtítulos con PvE/PvP/ZvZ escritos (la voz sigue leyendo la forma fonética), 'modo solitario', sorteo por puestos + pasos con iconos, gancho más fuerte. v7b: el sorteo se participa SOLO comentando (política de YouTube); suscribirse y like son invitación aparte.",
  "subtitulos_reemplazos": {
   "pe uve e": "PvE",
   "pe uve pe": "PvP",
@@ -585,5 +584,9 @@
   "pve_g7",
   "sorteo",
   "sorteo_pasos (nueva)"
+ ],
+ "cambios_v7b": [
+  "sorteo_pasos",
+  "suscripcion_mitad"
  ]
 }

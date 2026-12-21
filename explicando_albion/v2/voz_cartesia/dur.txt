@@ -57,8 +57,8 @@ pvp_titulo 4.080000
 regla_riesgo 7.440000
 serie 7.360000
 sorteo 8.560000
-sorteo_pasos 8.720000
-suscripcion_mitad 7.120000
+sorteo_pasos 8.640000
+suscripcion_mitad 7.920000
 zona_amarilla 6.720000
 zona_azul 4.560000
 zona_naranja 10.080000
