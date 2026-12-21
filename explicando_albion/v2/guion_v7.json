@@ -1,0 +1,592 @@
+{
+ "titulo": "Albion Online no es lo que crees: elige tu camino (PvE, PvP o CRAFT)",
+ "formato": "16:9 1920x1080. Cada escena = fondo del juego + cuadros que aparecen grandes y se colocan pequeños en su sitio del diagrama + imagen de referencia + voz + subtítulos. Ritmo calmado: cada cuadro se queda mientras dura su frase.",
+ "notas_voz": "Leer PvE como 'pe uve e', PvP como 'pe uve pe', ZvZ como 'zeta contra zeta', 1v1 como 'uno contra uno', T8 como 'tier ocho'.",
+ "escenas": [
+  {
+   "id": "miniatura",
+   "dur_min": 1.0,
+   "fondo": "fondo épico del juego, oscurecido",
+   "pantalla": [
+    "ALBION ONLINE",
+    "NO ES LO QUE CREES",
+    "ELIGE TU CAMINO",
+    "PvE · PvP · CRAFT"
+   ],
+   "voz": ""
+  },
+  {
+   "id": "gancho",
+   "fondo": "paisaje del Continente Real",
+   "pantalla": [
+    "resumen visual rápido: los 3 caminos con 3 iconos"
+   ],
+   "voz": "En Albion puedes hacerte rico sin matar a nadie, o perderlo todo en diez segundos. Si eres nuevo, o estás pensando en volver, hay algo que casi nadie te explica: Albion no es un solo juego. Yo lo divido en tres caminos, y cada uno se puede jugar de forma tranquila o muy peligrosa. Aquí te explico los tres, para que elijas el tuyo."
+  },
+  {
+   "id": "arbol_albion",
+   "fondo": "ciudad real (Martlock o Lymhurst)",
+   "pantalla": [
+    "ALBION ONLINE"
+   ],
+   "voz": "Esto es Albion Online. Un mundo abierto donde casi todo lo fabrican los jugadores, y donde lo que llevas encima se puede perder."
+  },
+  {
+   "id": "arbol_pve",
+   "pantalla": [
+    "PvE · Jugador contra el entorno"
+   ],
+   "imagen": "monstruo del juego o jefe de mazmorra",
+   "voz": "El primer camino es el pe uve e: jugar contra los monstruos del juego para ganar fama, plata y equipo."
+  },
+  {
+   "id": "arbol_pvp",
+   "pantalla": [
+    "PvP · Jugador contra jugador"
+   ],
+   "imagen": "captura de pelea o arma T8 icónica",
+   "voz": "El segundo es el pe uve pe: pelear contra otros jugadores, desde duelos sin riesgo hasta guerras de gremios donde lo pierdes todo."
+  },
+  {
+   "id": "arbol_craft",
+   "pantalla": [
+    "CRAFT · Economía sin pelear"
+   ],
+   "imagen": "estación de crafteo / mercado",
+   "voz": "Y el tercero lo llamo CRAFT: el camino de la economía, ganar plata sin necesidad de pelear."
+  },
+  {
+   "id": "acronimo_C",
+   "pantalla": [
+    "C · Crafteo"
+   ],
+   "imagen": "icono martillo/estación de herrería",
+   "voz": "La C es de crafteo: fabricar armas, armaduras, comida y pociones, y refinar materiales."
+  },
+  {
+   "id": "acronimo_R",
+   "pantalla": [
+    "R · Reventa"
+   ],
+   "imagen": "mercado de una ciudad",
+   "voz": "La R es de reventa: comprar barato y vender caro."
+  },
+  {
+   "id": "acronimo_A",
+   "pantalla": [
+    "A · Agricultura (granja)"
+   ],
+   "imagen": "isla personal con cultivos / animales",
+   "voz": "La A es de agricultura: tu granja en la isla, con cultivos, animales y monturas."
+  },
+  {
+   "id": "acronimo_F",
+   "pantalla": [
+    "F · Farmeo (recolección y pesca)"
+   ],
+   "imagen": "herramientas de recolección T8 (pico, hacha, hoz, cuchillo)",
+   "voz": "La F es de farmeo: recolectar recursos y pescar."
+  },
+  {
+   "id": "acronimo_T",
+   "pantalla": [
+    "T · Transporte"
+   ],
+   "imagen": "buey o mamut de carga",
+   "voz": "Y la T es de transporte: llevar mercancía a donde se paga más."
+  },
+  {
+   "id": "serie",
+   "pantalla": [
+    "Próximamente: una serie para cada camino",
+    "PvE · PvP · CRAFT"
+   ],
+   "imagen": "los 3 cuadros del árbol",
+   "voz": "Hoy te doy el resumen de cada camino. Luego subiré una serie para cada uno, explicando en detalle cada actividad y cómo hacerla."
+  },
+  {
+   "id": "sorteo",
+   "pantalla": [
+    "SORTEO: 3 PREMIUM",
+    "1.er puesto · 1 mes de premium",
+    "2.º puesto · 7 días de premium",
+    "3.er puesto · 7 días de premium"
+   ],
+   "imagen": "icono de premium EN GRANDE (sin fondo) + lista de puestos que aparece uno a uno",
+   "voz": "Y quédate en el vídeo, porque voy a sortear tres premium. Primer puesto: un mes de premium. Segundo y tercer puesto: siete días de premium cada uno.",
+   "efectos": "premium entra de golpe y brilla; cada puesto aparece al nombrarlo"
+  },
+  {
+   "id": "sorteo_pasos",
+   "pantalla": [
+    "PARA PARTICIPAR",
+    "Comenta qué camino haces: PvE, PvP o CRAFT",
+    "Y si te gusta el contenido: suscríbete y dale like (no es requisito)"
+   ],
+   "imagen": "icono de comentario grande; iconos de suscribirse y like más pequeños abajo; premium pequeño en una esquina",
+   "efectos": "el comentario entra con golpe; luego los iconos de suscribirse y like con rebote suave",
+   "voz": "Para participar solo tienes que hacer una cosa: comentar cuál de estos tres caminos haces tú. Y si te gusta el contenido, suscríbete y dale like, que me ayuda mucho."
+  },
+  {
+   "id": "regla_riesgo",
+   "pantalla": [
+    "Cuanto más riesgo, más beneficio"
+   ],
+   "voz": "Y en los tres caminos se cumple una regla: cuanto más riesgo aceptas, más ganas. Y ese riesgo depende de la zona donde juegas."
+  },
+  {
+   "id": "zonas_titulo",
+   "fondo": "mapa del mundo de Albion",
+   "pantalla": [
+    "LAS ZONAS DE ALBION"
+   ],
+   "imagen": "mapa del mundo con colores de zonas",
+   "voz": "El mapa de Albion tiene colores, y cada color te dice dos cosas: quién te puede atacar y qué pierdes si mueres."
+  },
+  {
+   "id": "zona_azul",
+   "pantalla": [
+    "Azul · Nadie te ataca · Conservas todo"
+   ],
+   "imagen": "icono de zona azul + paisaje cerca de ciudad",
+   "voz": "Zona azul: nadie te puede atacar y no pierdes tu equipo. Es donde se aprende."
+  },
+  {
+   "id": "zona_amarilla",
+   "pantalla": [
+    "Amarilla · Solo con bandera PvP · Conservas todo"
+   ],
+   "imagen": "icono de zona amarilla",
+   "voz": "Zona amarilla: solo pelean los que activan la bandera, y si te derriban tampoco pierdes tu equipo. Perfecta para practicar."
+  },
+  {
+   "id": "zona_roja",
+   "pantalla": [
+    "Roja · Con bandera · Lo pierdes todo"
+   ],
+   "imagen": "icono de zona roja con calavera",
+   "voz": "Zona roja: los jugadores con bandera te pueden atacar, y si mueres lo pierdes todo. Atacar a quien no tiene bandera baja tu reputación."
+  },
+  {
+   "id": "zona_negra",
+   "pantalla": [
+    "Negra · Todos contra todos · Lo pierdes todo"
+   ],
+   "imagen": "icono de zona negra con calavera + Outlands",
+   "voz": "Zona negra, las Tierras Lejanas: todos contra todos, sin bandera. Si mueres lo pierdes todo, pero aquí están los mejores recursos y las guerras de gremios."
+  },
+  {
+   "id": "zona_naranja",
+   "pantalla": [
+    "Naranja · Conservas lo puesto · Pierdes lo de dentro",
+    "Las Profundidades",
+    "Tierras Ancestrales (portal de zona amarilla)"
+   ],
+   "imagen": "rombo naranja + grieta roja de las Profundidades + portal de Tierras Ancestrales",
+   "voz": "Y la zona naranja, más nueva: si mueres conservas lo que llevas puesto, pero pierdes lo de la mochila. La tienes en las Profundidades y en las Tierras Ancestrales cuando entras por zona amarilla."
+  },
+  {
+   "id": "zonas_especiales",
+   "pantalla": [
+    "Caminos de Ávalon · como zona negra",
+    "La Niebla · solo, dúo o letal · Brecilien"
+   ],
+   "imagen": "portal de Ávalon, Brecilien, grieta roja, portal de dragón",
+   "voz": "Además están los Caminos de Ávalon, que funcionan como zona negra, y la Niebla, con su ciudad Brecilien."
+  },
+  {
+   "id": "pve_titulo",
+   "fondo": "mazmorra oscura",
+   "pantalla": [
+    "PvE"
+   ],
+   "voz": "Empecemos por el pe uve e. Se juega solo o en grupo, y en casi todas las zonas."
+  },
+  {
+   "id": "pve_solo",
+   "pantalla": [
+    "EN MODO SOLITARIO"
+   ],
+   "voz": "En modo solitario puedes hacer esto:"
+  },
+  {
+   "id": "pve_s1",
+   "pantalla": [
+    "Bichos del mundo abierto"
+   ],
+   "imagen": "captura de mobs en mundo abierto",
+   "voz": "Matar monstruos en el mundo abierto."
+  },
+  {
+   "id": "pve_s2",
+   "pantalla": [
+    "Mazmorras en solitario"
+   ],
+   "imagen": "entrada verde de mazmorra + icono de mapa de mazmorra (solo)",
+   "voz": "Mazmorras en solitario, con su entrada verde o con un mapa de mazmorra."
+  },
+  {
+   "id": "pve_s3",
+   "pantalla": [
+    "Mazmorras corruptas"
+   ],
+   "imagen": "entrada de mazmorra corrupta",
+   "voz": "Mazmorras corruptas, donde otro jugador puede invadirte para un duelo."
+  },
+  {
+   "id": "pve_s4",
+   "pantalla": [
+    "Niebla en solitario"
+   ],
+   "imagen": "Brecilien / fuego fatuo / araña de cristal",
+   "voz": "La Niebla en solitario, con cofres y el fuego fatuo."
+  },
+  {
+   "id": "pve_s5",
+   "pantalla": [
+    "Campamentos y cofres"
+   ],
+   "imagen": "campamento de mobs en Outlands + moneda de contrabandista",
+   "voz": "Campamentos y cofres en la zona negra."
+  },
+  {
+   "id": "pve_s6",
+   "pantalla": [
+    "Tierras Ancestrales · portal pequeño"
+   ],
+   "imagen": "portal de Tierras Ancestrales / draco",
+   "voz": "Y el portal pequeño de las Tierras Ancestrales, cazando dracos."
+  },
+  {
+   "id": "pve_s7",
+   "pantalla": [
+    "Rastreo de criaturas"
+   ],
+   "imagen": "oficial wild_blood: rastreo (huellas)",
+   "voz": "El rastreo: seguir las huellas de una criatura hasta encontrarla y cazarla."
+  },
+  {
+   "id": "pve_grupo",
+   "pantalla": [
+    "EN GRUPO"
+   ],
+   "voz": "Y en grupo puedes hacer esto:"
+  },
+  {
+   "id": "pve_g1",
+   "pantalla": [
+    "Mazmorras de grupo"
+   ],
+   "imagen": "icono de mapa de mazmorra de grupo + grupo tanque/sanador",
+   "voz": "Mazmorras de grupo, con tanque, sanador y daño."
+  },
+  {
+   "id": "pve_g2",
+   "pantalla": [
+    "Mazmorras estáticas"
+   ],
+   "imagen": "captura de mazmorra estática",
+   "voz": "Mazmorras estáticas, en el mundo abierto, que dan muchísima fama."
+  },
+  {
+   "id": "pve_g3",
+   "pantalla": [
+    "Caminos de Ávalon"
+   ],
+   "imagen": "portal de Ávalon / cofre de grupo",
+   "voz": "Cofres de grupo en los Caminos de Ávalon."
+  },
+  {
+   "id": "pve_g4",
+   "pantalla": [
+    "Mazmorras de Ávalon"
+   ],
+   "imagen": "mazmorra de Ávalon",
+   "voz": "Mazmorras de Ávalon, para grupos grandes y organizados."
+  },
+  {
+   "id": "pve_g5",
+   "pantalla": [
+    "Tierras Ancestrales · portal grande"
+   ],
+   "imagen": "dracos",
+   "voz": "El portal grande de las Tierras Ancestrales, hasta veinte jugadores."
+  },
+  {
+   "id": "pve_g6",
+   "pantalla": [
+    "Santuario del Dragón"
+   ],
+   "imagen": "dragón Azaryon / armadura matadragones",
+   "voz": "Y el Santuario del Dragón, una raid de veinte jugadores sin pe uve pe."
+  },
+  {
+   "id": "pve_g7",
+   "pantalla": [
+    "Ataques de dragones"
+   ],
+   "imagen": "oficial dragonfire: ataques de dragones",
+   "voz": "Y los ataques de dragones en el mundo abierto: por sorpresa en el Continente Real, y con aviso en las Tierras Lejanas."
+  },
+  {
+   "id": "suscripcion_mitad",
+   "pantalla": [
+    "¿Te está sirviendo? Suscríbete y dale like"
+   ],
+   "voz": "Si te está sirviendo, suscríbete y dale like. Y recuerda: para el sorteo solo tienes que comentar qué camino haces. Seguimos con el pe uve pe."
+  },
+  {
+   "id": "pvp_titulo",
+   "fondo": "batalla de jugadores",
+   "pantalla": [
+    "PvP"
+   ],
+   "voz": "En el pe uve pe la pregunta clave siempre es: ¿es letal o no?"
+  },
+  {
+   "id": "pvp_solo",
+   "pantalla": [
+    "EN SOLITARIO O EN PAREJA"
+   ],
+   "voz": "En solitario o en pareja puedes hacer esto:"
+  },
+  {
+   "id": "pvp_s1",
+   "pantalla": [
+    "Arena 1v1"
+   ],
+   "imagen": "arena",
+   "voz": "La arena uno contra uno, sin perder equipo."
+  },
+  {
+   "id": "pvp_s2",
+   "pantalla": [
+    "Mazmorras corruptas"
+   ],
+   "imagen": "duelo en mazmorra corrupta",
+   "voz": "Invadir mazmorras corruptas para un duelo."
+  },
+  {
+   "id": "pvp_s3",
+   "pantalla": [
+    "Ganking con bandera"
+   ],
+   "imagen": "icono de bandera / espadas cruzadas",
+   "voz": "Cazar jugadores con la bandera, en zona amarilla y roja."
+  },
+  {
+   "id": "pvp_s4",
+   "pantalla": [
+    "Roaming en zona negra"
+   ],
+   "imagen": "Outlands",
+   "voz": "Roaming en zona negra, todos contra todos."
+  },
+  {
+   "id": "pvp_s5",
+   "pantalla": [
+    "Facciones · transportes, campamentos, ciudades"
+   ],
+   "imagen": "estandartes de las 6 facciones",
+   "voz": "Las facciones: transportes, campamentos y peleas por una ciudad."
+  },
+  {
+   "id": "pvp_s6",
+   "pantalla": [
+    "Hellgate 2v2"
+   ],
+   "imagen": "portal de Hellgate",
+   "voz": "Las Hellgates de dos contra dos."
+  },
+  {
+   "id": "pvp_s7",
+   "pantalla": [
+    "Niebla dúo y letal"
+   ],
+   "imagen": "Niebla",
+   "voz": "Y la Niebla en dúo o letal."
+  },
+  {
+   "id": "pvp_grupo",
+   "pantalla": [
+    "EN GRUPO"
+   ],
+   "voz": "Y en grupo:"
+  },
+  {
+   "id": "pvp_g1",
+   "pantalla": [
+    "Arena 5v5"
+   ],
+   "imagen": "arena",
+   "voz": "La arena de cinco contra cinco."
+  },
+  {
+   "id": "pvp_g2",
+   "pantalla": [
+    "Arena y Liga de Cristal"
+   ],
+   "imagen": "cristal / logo de temporada",
+   "voz": "La arena y la liga de cristal, para tu gremio."
+  },
+  {
+   "id": "pvp_g3",
+   "pantalla": [
+    "Hellgates 5v5 y 10v10"
+   ],
+   "imagen": "Hellgate",
+   "voz": "Las Hellgates de cinco y de diez."
+  },
+  {
+   "id": "pvp_g4",
+   "pantalla": [
+    "Las Profundidades"
+   ],
+   "imagen": "grieta roja en la ciudad",
+   "voz": "Las Profundidades, en equipos de dos o tres."
+  },
+  {
+   "id": "pvp_g5",
+   "pantalla": [
+    "Facciones en grupo"
+   ],
+   "imagen": "Asalto Bandido",
+   "voz": "Las facciones en grupo y el Asalto Bandido."
+  },
+  {
+   "id": "pvp_g6",
+   "pantalla": [
+    "Tierras Ancestrales"
+   ],
+   "imagen": "portal grande",
+   "voz": "Las Tierras Ancestrales por zona roja o negra."
+  },
+  {
+   "id": "pvp_g8",
+   "pantalla": [
+    "Asaltos a territorios y escondites"
+   ],
+   "imagen": "oficial crystal_raiders: asaltos de territorios",
+   "voz": "Asaltar territorios y escondites de otros gremios."
+  },
+  {
+   "id": "pvp_g7",
+   "pantalla": [
+    "ZvZ y territorios"
+   ],
+   "imagen": "castillo / ZvZ",
+   "voz": "Y lo más grande: zeta contra zeta, gremios peleando por territorios y castillos."
+  },
+  {
+   "id": "craft_titulo",
+   "fondo": "mercado o taller de ciudad",
+   "pantalla": [
+    "CRAFT"
+   ],
+   "voz": "Y el camino CRAFT. No necesitas pelear, y para algunas cosas ni especialización. Pero también tiene versión segura y arriesgada."
+  },
+  {
+   "id": "craft_C",
+   "pantalla": [
+    "C · seguro: estaciones de la ciudad · arriesgado: hideout del gremio en zona negra"
+   ],
+   "imagen": "estación de herrería + hideout",
+   "voz": "Crafteo: seguro en las estaciones de la ciudad; arriesgado en el hideout del gremio en zona negra."
+  },
+  {
+   "id": "craft_R",
+   "pantalla": [
+    "R · seguro: mercado de la ciudad · arriesgado: Mercado Negro y contrabandistas"
+   ],
+   "imagen": "Mercado Negro de Caerleon",
+   "voz": "Reventa: segura en el mercado de la ciudad; arriesgada en el Mercado Negro de Caerleon o con los contrabandistas."
+  },
+  {
+   "id": "craft_A",
+   "pantalla": [
+    "A · isla personal · cultivos, animales y monturas · riesgo cero"
+   ],
+   "imagen": "isla con cultivos y animales",
+   "voz": "Agricultura: en tu isla, cultivando y criando animales y monturas, con riesgo cero."
+  },
+  {
+   "id": "craft_F",
+   "pantalla": [
+    "F · seguro: azul y amarilla · arriesgado: roja, negra y Ávalon"
+   ],
+   "imagen": "recursos T8 (piel, madera, mineral)",
+   "voz": "Farmeo: seguro en zona azul y amarilla; mucho más rentable, y peligroso, en roja, negra y Ávalon."
+  },
+  {
+   "id": "craft_F_pesca",
+   "pantalla": [
+    "F · Pesca · seguro: ríos y costas de zona azul y amarilla · arriesgado: roja, negra y Ávalon"
+   ],
+   "imagen": "caña de pescar T8 + banco de peces + pescado",
+   "voz": "Y la pesca, igual: tranquila en zona azul y amarilla, mejores peces en las zonas peligrosas."
+  },
+  {
+   "id": "craft_T",
+   "pantalla": [
+    "T · seguro: entre ciudades · arriesgado: Caerleon, Ávalon y Tierras Lejanas"
+   ],
+   "imagen": "buey de transporte + poción de gigantismo",
+   "voz": "Transporte: seguro entre ciudades; arriesgado hacia Caerleon y las Tierras Lejanas, donde se paga más."
+  },
+  {
+   "id": "empezar",
+   "pantalla": [
+    "¿Por dónde empiezo?",
+    "1. CRAFT y PvE en zona azul",
+    "2. PvE y PvP no letal en amarilla",
+    "3. Roja, negra y Ávalon cuando tengas plata para perder equipo"
+   ],
+   "imagen": "ciudad real",
+   "voz": "Si eres nuevo: aprende en zona azul, practica en amarilla, y entra a roja, negra y Ávalon cuando puedas perder un equipo sin que te duela. Nunca lleves algo que no puedas permitirte perder."
+  },
+  {
+   "id": "cierre_arbol",
+   "pantalla": [
+    "ALBION ONLINE → PvP · PvE · CRAFT"
+   ],
+   "voz": "Y ese es Albion: tres caminos y varias zonas, y en cada uno decides cuánto arriesgar."
+  },
+  {
+   "id": "cierre_pregunta",
+   "pantalla": [
+    "¿Cuál es tu camino?"
+   ],
+   "voz": "Comenta qué camino haces tú, pe uve e, pe uve pe o CRAFT, y así participas en el sorteo de los premium."
+  },
+  {
+   "id": "cierre_suscripcion",
+   "pantalla": [
+    "SUSCRÍBETE · Serie de cada camino, paso a paso"
+   ],
+   "voz": "Suscríbete y dale like, que voy a subir una serie de cada camino explicándolo todo paso a paso."
+  }
+ ],
+ "version": "v7",
+ "nota": "Vídeo RESUMEN: cada actividad una frase corta; el detalle irá en una serie por camino. No decir el nombre del canal. v6: añadidas actividades que faltaban según las actualizaciones oficiales (rastreo, ataques de dragones, asaltos a territorios, transportes/campamentos de facción, pociones, crías y monturas) y quitado el nombre del canal de las pantallas. v7: subtítulos con PvE/PvP/ZvZ escritos (la voz sigue leyendo la forma fonética), 'modo solitario', sorteo por puestos + pasos con iconos, gancho más fuerte. v7b: el sorteo se participa SOLO comentando (política de YouTube); suscribirse y like son invitación aparte.",
+ "subtitulos_reemplazos": {
+  "pe uve e": "PvE",
+  "pe uve pe": "PvP",
+  "zeta contra zeta": "ZvZ",
+  "uno contra uno": "1v1",
+  "dos contra dos": "2v2",
+  "cinco contra cinco": "5v5"
+ },
+ "cambios_v7": [
+  "gancho",
+  "pve_solo",
+  "pvp_solo",
+  "pve_grupo",
+  "pve_g7",
+  "sorteo",
+  "sorteo_pasos (nueva)"
+ ],
+ "cambios_v7b": [
+  "sorteo_pasos",
+  "suscripcion_mitad"
+ ]
+}

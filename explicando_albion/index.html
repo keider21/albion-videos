@@ -1,0 +1,258 @@
+<!DOCTYPE html>
+<html><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1920px;height:1080px;overflow:hidden;background:#07080d;font-family:'Inter',sans-serif;color:#f3efe4}
+#bg{position:absolute;inset:0}
+#dim{position:absolute;inset:0;background:#05060a;opacity:0;pointer-events:none}
+.scene{position:absolute;left:0;top:0;width:1920px;height:1080px;transform-origin:0 0}
+.card{position:absolute;transform-origin:50% 50%;border-radius:18px;display:flex;flex-direction:column;justify-content:center;
+ background:linear-gradient(180deg,rgba(30,33,46,.96),rgba(16,18,26,.96));border:3px solid var(--c,#c9a45a);
+ box-shadow:0 0 0 1px rgba(0,0,0,.6),0 12px 40px rgba(0,0,0,.55),0 0 26px -6px var(--c,#c9a45a);padding:0 26px;opacity:0}
+.card .ti{font-weight:800;letter-spacing:.5px;line-height:1.05}
+.card .su{font-weight:500;color:#cfc8b6;margin-top:6px;line-height:1.2}
+.box{align-items:center;text-align:center}
+.box .ti{font-size:54px}
+.item{flex-direction:row;align-items:center;justify-content:flex-start;gap:18px;padding:0 18px}
+.item .tx{flex:1;min-width:0}
+.item .ti{font-size:31px}
+.item .su{font-size:20px}
+.dots{display:flex;gap:6px;flex:none;align-items:center}
+.dots i{width:20px;height:20px;transform:rotate(45deg);border:2px solid #c9a45a;border-radius:3px;opacity:.18}
+.dots i.on{opacity:1}
+.tag{flex:none;font-weight:800;font-size:15px;padding:4px 8px;border-radius:6px;border:2px solid #8b84a8;color:#d9d3ff;letter-spacing:1px}
+.badge{flex:none;font-weight:800;font-size:17px;padding:8px 12px;border-radius:10px;letter-spacing:1px;color:#0b0b0b;text-align:center;min-width:132px}
+.zc{align-items:center;text-align:center;padding:16px}
+.dia{width:130px;height:130px;transform:rotate(45deg);border:9px solid #c9a45a;border-radius:10px;margin:18px auto 30px;position:relative;box-shadow:0 0 30px rgba(0,0,0,.6) inset}
+.sk{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-45deg);font-family:'DejaVu Sans';font-size:74px;color:#efe7d2;text-shadow:0 3px 6px #000}
+.zc .ti{font-size:40px}.zc .su{font-size:22px}
+.letter{align-items:center;justify-content:center;padding:0}
+.letter .ti{font-size:84px}
+.letter .su{font-size:15px;margin-top:2px;font-weight:700}
+svg.lines{position:absolute;left:0;top:0;width:1920px;height:1080px;overflow:visible}
+svg.lines path{fill:none;stroke:#c9a45a;stroke-width:5;stroke-linecap:round}
+#mini{position:absolute;left:28px;top:22px;width:300px;height:130px;opacity:0}
+#mini .m{position:absolute;border:2px solid #c9a45a;border-radius:6px;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;background:#141722;color:#eee}
+.big{font-weight:900;text-align:center;position:absolute;left:0;width:1920px}
+</style></head><body>
+<canvas id="bg" width="480" height="270" style="width:1920px;height:1080px"></canvas>
+<div id="world"></div>
+<div id="dim"></div>
+<div id="mini"></div>
+<script>
+const W=1920,H=1080;
+const ZC={a:'#2f7fe0',y:'#f0c419',r:'#e0371f',n:'#3a3a48'};
+const RISK={'SEGURO':'#3fcf6e','MEDIO':'#f0d23a','NO LETAL':'#3fcf6e','SEGÚN ZONA':'#f0a32a','SEGÚN PORTAL':'#f0a32a','SEGÚN MODO':'#f0a32a','MOCHILA':'#ff8a3a','ALTO':'#ff5a3a','LETAL':'#ff3b30'};
+const COL={pve:'#4fd27a',pvp:'#ff4b3e',craft:'#f2c14e',gold:'#c9a45a'};
+const world=document.getElementById('world');
+const scenes=[];let T=0;
+const ease=x=>x<0?0:x>1?1:x<.5?4*x*x*x:1-Math.pow(-2*x+2,3)/2;
+const cl=x=>x<0?0:x>1?1:x;
+function scene(o){const el=document.createElement('div');el.className='scene';world.appendChild(el);
+ const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','lines');el.appendChild(svg);
+ const s=Object.assign({el,svg,cards:[],lines:[],extra:[],start:T,end:1e9,exit:'mini'},o);el.style.zIndex=scenes.length+1;scenes.push(s);return s;}
+function endScene(s,gap=0.9){s.end=T+gap;T+=gap+0.2;}
+function mk(cls,html,r,c){const d=document.createElement('div');d.className='card '+cls;d.innerHTML=html;
+ Object.assign(d.style,{left:r[0]+'px',top:r[1]+'px',width:r[2]+'px',height:r[3]+'px'});if(c)d.style.setProperty('--c',c);return d;}
+// add card: o={cls,html,rect,c,hold,fly,quick,title}
+function card(s,o){const d=mk(o.cls||'box',o.html,o.rect,o.c);s.el.appendChild(d);
+ const q=o.quick;const hold=q?0:(o.hold??2.2),fly=q?0:(o.fly??0.75);
+ const c={d,r:o.rect,t0:T,hold,fly,quick:q,ti:d.querySelector('.ti'),full:null,S:o.S};
+ if(c.ti){c.full=c.ti.textContent;}
+ s.cards.push(c);T+=q?(o.step??0.35):hold+fly+0.05;return c;}
+function line(s,dstr,c,dur=0.5){const p=document.createElementNS('http://www.w3.org/2000/svg','path');p.setAttribute('d',dstr);p.setAttribute('pathLength','1');
+ if(c)p.style.stroke=c;s.svg.appendChild(p);s.lines.push({p,t0:T,dur});T+=dur*0.6;}
+function wait(x){T+=x;}
+
+/* ---------- 0. Miniatura (1 s) ---------- */
+const s0=scene({exit:'none'});
+s0.el.innerHTML+=`<div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 45%,#2a2140 0%,#0a0a12 70%)"></div>
+<div class="big" style="top:95px;font-size:44px;letter-spacing:6px;color:#c9a45a">ALBION ONLINE</div>
+<div class="big" style="top:170px;font-size:128px;line-height:1;color:#fff;text-shadow:0 8px 30px #000">NO ES LO QUE<br><span style="color:#f2c14e">CREES</span></div>
+<div class="big" style="top:470px;font-size:52px;letter-spacing:4px;color:#e9e2cf">ELIGE TU CAMINO</div>
+<div style="position:absolute;top:610px;left:0;width:1920px;display:flex;justify-content:center;gap:60px">
+ <div style="font-size:92px;font-weight:900;padding:18px 54px;border:6px solid ${COL.pve};border-radius:22px;color:${COL.pve};background:#0d1a12">PvE</div>
+ <div style="font-size:92px;font-weight:900;padding:18px 54px;border:6px solid ${COL.pvp};border-radius:22px;color:${COL.pvp};background:#1d0d0c">PvP</div>
+ <div style="font-size:92px;font-weight:900;padding:18px 54px;border:6px solid ${COL.craft};border-radius:22px;color:${COL.craft};background:#1d170a">CRAFT</div></div>
+<div class="big" style="top:930px;font-size:30px;color:#9c94b8;letter-spacing:3px">GUÍA COMPLETA · ZONAS · SOLO Y EN GRUPO</div>`;
+T=1.0;s0.end=1.0;T=1.1;
+
+/* ---------- 1. Árbol general ---------- */
+const OV={alb:[660,90,600,140],pvp:[90,470,480,150],pve:[720,470,480,150],craft:[1350,470,480,150]};
+const s1=scene({});
+card(s1,{html:`<div class="ti" style="font-size:66px">ALBION ONLINE</div>`,rect:OV.alb,c:COL.gold,hold:1.6});
+line(s1,'M960 230 L960 340 M330 340 L1590 340',COL.gold);
+line(s1,'M960 340 L960 470',COL.gold,0.3);
+card(s1,{html:`<div class="ti" style="font-size:80px;color:${COL.pve}">PvE</div><div class="su" style="font-size:24px">Jugador contra el entorno</div>`,rect:OV.pve,c:COL.pve});
+line(s1,'M330 340 L330 470',COL.gold,0.3);
+card(s1,{html:`<div class="ti" style="font-size:80px;color:${COL.pvp}">PvP</div><div class="su" style="font-size:24px">Jugador contra jugador</div>`,rect:OV.pvp,c:COL.pvp});
+line(s1,'M1590 340 L1590 470',COL.gold,0.3);
+card(s1,{html:`<div class="ti" style="font-size:80px;color:${COL.craft}">CRAFT</div><div class="su" style="font-size:24px">Economía sin pelear</div>`,rect:OV.craft,c:COL.craft});
+wait(0.3);
+// CRAFT acrónimo (escena encima)
+const sA=scene({exit:'to',to:OV.craft});
+sA.el.innerHTML='<div style="position:absolute;inset:0;background:rgba(5,6,10,.86)"></div>';
+const ACR=[['C','Crafteo'],['R','Reventa'],['A','Agricultura (granja)'],['F','Farmeo (recolección)'],['T','Transporte']];
+ACR.forEach(([l,w],i)=>{const y=90+i*185;
+ const L=mk('letter',`<div class="ti" style="color:${COL.craft}">${l}</div>`,[560,y,150,150],COL.craft);sA.el.appendChild(L);
+ sA.cards.push({d:L,r:[560,y,150,150],t0:T,hold:0,fly:0,quick:1,pop:1});
+ const Wd=mk('box',`<div class="ti" style="font-size:58px">${w}</div>`,[740,y+15,640,120],COL.craft);Wd.style.alignItems='flex-start';Wd.style.textAlign='left';sA.el.appendChild(Wd);
+ sA.cards.push({d:Wd,r:[740,y+15,640,120],t0:T+0.35,hold:0,fly:0,quick:1,ti:Wd.querySelector('.ti'),full:w,type:1});
+ T+=1.5;});
+wait(1.2);endScene(sA,0.9);
+// subtítulos
+const SUB=[[OV.pve,'Monstruos · mazmorras · fama',COL.pve],[OV.pvp,'Jugadores · arenas · guerras',COL.pvp],[OV.craft,'Plata sin necesidad de pelear',COL.craft]];
+SUB.forEach(([r,t,c])=>card(s1,{cls:'box',html:`<div class="ti" style="font-size:24px;font-weight:700;color:#e8e1cf">${t}</div>`,rect:[r[0]+20,r[1]+175,r[2]-40,62],c,quick:1,step:0.6}));
+const rk=card(s1,{html:`<div class="ti" style="font-size:44px">Cuanto más riesgo, <span style="color:#f2c14e">más beneficio</span></div>`,rect:[460,790,1000,120],c:COL.gold,hold:2.2});
+rk.ti=null;
+wait(1);endScene(s1,0.9);
+
+/* ---------- helpers de rama ---------- */
+function zoneLegend(s){const xs=[700,830,960,1090];['a','y','r','n'].forEach((z,i)=>{
+ card(s,{cls:'zc',html:`<div style="width:44px;height:44px;transform:rotate(45deg);border:4px solid #c9a45a;border-radius:4px;background:${ZC[z]}"></div>`,rect:[xs[i]-40,138,80,80],c:'transparent',quick:1,step:0.15});});
+ s.cards.slice(-4).forEach(c=>{c.d.style.background='none';c.d.style.boxShadow='none';c.d.style.border='none';});}
+function dots(z){return `<div class="dots">${['a','y','r','n'].map((k,i)=>`<i class="${z[i]=='1'?'on':''}" style="background:${ZC[k]}"></i>`).join('')}</div>`;}
+function itemHTML(it){const left=it.z?dots(it.z):`<div class="tag">${it.tag}</div>`;
+ return `${left}<div class="tx"><div class="ti">${it.t}</div><div class="su">${it.s}</div></div><div class="badge" style="background:${RISK[it.r]}">${it.r}</div>`;}
+function branch(key,label,sub,colA,colB,A,B){
+ const c=COL[key];const s=scene({key});
+ card(s,{html:`<div class="ti" style="font-size:64px;color:${c}">${label}</div><div class="su" style="font-size:20px">${sub}</div>`,rect:[700,20,520,110],c,hold:1.6});
+ zoneLegend(s);
+ line(s,'M960 220 L960 236 M520 236 L1400 236 M520 236 L520 255 M1400 236 L1400 255',c);
+ card(s,{html:`<div class="ti" style="font-size:40px">${colA}</div>`,rect:[110,255,820,70],c,hold:1.5});
+ A.forEach((it,i)=>card(s,{cls:'item',html:itemHTML(it),rect:[110,340+i*100,820,90],c:'#3a3f55',hold:2.6}));
+ card(s,{html:`<div class="ti" style="font-size:40px">${colB}</div>`,rect:[990,255,820,70],c,hold:1.5});
+ B.forEach((it,i)=>card(s,{cls:'item',html:itemHTML(it),rect:[990,340+i*100,820,90],c:'#3a3f55',hold:2.6}));
+ wait(2.5);endScene(s,1.0);return s;}
+
+/* ---------- 2. Zonas ---------- */
+const sZ=scene({key:'zonas'});
+card(sZ,{html:`<div class="ti" style="font-size:56px">LAS ZONAS DE ALBION</div>`,rect:[560,30,800,100],c:COL.gold,hold:1.5});
+const ZD=[['a','Azul','Nadie te ataca','Conservas todo',0],['y','Amarilla','Solo con bandera PvP','Conservas todo',0],['r','Roja','Con bandera · reputación','Lo pierdes todo',1],['n','Negra','Todos contra todos','Lo pierdes todo',1]];
+ZD.forEach(([z,n,a,b,sk],i)=>card(sZ,{cls:'zc',html:`<div class="dia" style="background:${ZC[z]}">${sk?'<div class="sk">☠</div>':''}</div><div class="ti">${n}</div><div class="su">${a}<br><b style="color:${sk?'#ff6b5e':'#7fe39b'}">${b}</b></div>`,rect:[70+i*455,150,410,410],c:z=='n'?'#777':ZC[z],hold:2.4}));
+const ar=card(sZ,{html:`<div style="height:14px;width:100%;border-radius:7px;background:linear-gradient(90deg,#2f7fe0,#f0c419,#e0371f,#222)"></div><div class="ti" style="font-size:30px;margin-top:10px;text-align:center">MÁS RIESGO  →  MÁS BENEFICIO</div>`,rect:[200,590,1520,110],c:COL.gold,hold:2.0});ar.ti=null;
+const ZS=[['Caminos de Ávalon','Como zona negra · T6–T8'],['La Niebla','Solo, dúo o letal · Brecilien'],['Las Profundidades','Conservas lo puesto, pierdes la mochila'],['Tierras Ancestrales','Letal o no según el portal']];
+ZS.forEach(([n,d],i)=>card(sZ,{html:`<div class="ti" style="font-size:32px">${n}</div><div class="su" style="font-size:20px">${d}</div>`,rect:[70+i*455,760,410,150],c:'#8b6fe0',hold:2.2}));
+wait(2);endScene(sZ,1.0);
+
+/* ---------- 3. PvE ---------- */
+branch('pve','PvE','Matar monstruos: fama, plata y botín','EN SOLITARIO','EN GRUPO',[
+ {t:'Bichos del mundo abierto',s:'Fama y botín; más en zona negra',z:'1111',r:'SEGÚN ZONA'},
+ {t:'Mazmorras en solitario',s:'Entrada verde o mapa de mazmorra T4–T8',z:'1111',r:'SEGÚN ZONA'},
+ {t:'Mazmorras corruptas',s:'Cazador no letal · Acechador y Asesino letales',z:'1111',r:'SEGÚN MODO'},
+ {t:'Niebla en solitario',s:'Cofres, arañas de cristal, fuego fatuo',tag:'NIEBLA',r:'MEDIO'},
+ {t:'Campamentos y cofres',s:'Botín y monedas de contrabandista',z:'0001',r:'LETAL'},
+ {t:'Tierras Ancestrales',s:'Portal pequeño · cofres y sangre de dragón',z:'0111',r:'SEGÚN PORTAL'}],[
+ {t:'Mazmorras de grupo',s:'5 o más: tanque, sanador y daño',z:'1111',r:'SEGÚN ZONA'},
+ {t:'Mazmorras estáticas',s:'Fama muy eficiente; se disputan',z:'0011',r:'ALTO'},
+ {t:'Caminos de Ávalon',s:'Campamentos y cofres de grupo',tag:'ÁVALON',r:'LETAL'},
+ {t:'Mazmorras de Ávalon',s:'Grupo grande y organizado',tag:'ÁVALON',r:'LETAL'},
+ {t:'Tierras Ancestrales',s:'Portal grande · hasta 20 · dracos',z:'0111',r:'SEGÚN PORTAL'},
+ {t:'Santuario del Dragón',s:'Raid de 20 jugadores, sin PvP',tag:'RAID',r:'SEGURO'}]);
+
+/* ---------- suscripción a mitad ---------- */
+const sS=scene({exit:'fade'});
+const sc=card(sS,{html:`<div class="ti" style="font-size:64px">¿Te está sirviendo?</div><div class="su" style="font-size:34px;margin-top:16px">Suscríbete a <b style="color:#fff">RediekYT</b>: cada semana desglosamos Albion así</div><div style="margin:30px auto 0;background:#e62117;color:#fff;font-weight:900;font-size:40px;padding:14px 44px;border-radius:12px">SUSCRIBIRSE</div>`,rect:[360,300,1200,460],c:'#e62117',hold:0,fly:0,quick:1,step:0});
+sc.ti=null;wait(4);endScene(sS,0.6);
+
+/* ---------- 4. PvP ---------- */
+branch('pvp','PvP','Pelear contra otros jugadores','EN SOLITARIO O PAREJA','EN GRUPO',[
+ {t:'Arena 1v1',s:'Desde la ciudad · fama, plata y fichas',tag:'CIUDAD',r:'NO LETAL'},
+ {t:'Mazmorras corruptas',s:'Duelo 1v1 · te llevas su mochila',z:'1111',r:'SEGÚN MODO'},
+ {t:'Ganking con bandera',s:'Amarilla no letal · roja letal (reputación)',z:'0110',r:'SEGÚN ZONA'},
+ {t:'Roaming en zona negra',s:'Todos contra todos · su equipo es tuyo',z:'0001',r:'LETAL'},
+ {t:'Facciones',s:'Puntos → plata, corazones y monturas',z:'0110',r:'SEGÚN ZONA'},
+ {t:'Hellgate 2v2',s:'Cofres con plata, runas y artefactos',z:'0111',r:'SEGÚN PORTAL'},
+ {t:'Niebla dúo y letal',s:'Puestos, cofres y fuego fatuo',tag:'NIEBLA',r:'LETAL'}],[
+ {t:'Arena 5v5',s:'Desde la ciudad · sin perder equipo',tag:'CIUDAD',r:'NO LETAL'},
+ {t:'Arena y Liga de Cristal',s:'Puntos de temporada de gremio',tag:'INSTANCIA',r:'NO LETAL'},
+ {t:'Hellgates 5v5 y 10v10',s:'Cofres · letal o no según el portal',z:'0111',r:'SEGÚN PORTAL'},
+ {t:'Las Profundidades',s:'Equipos de 2 o 3 · bóveda del nivel 3',tag:'GRIETA',r:'MOCHILA'},
+ {t:'Facciones en grupo',s:'Puestos, Asalto Bandido y estandartes',z:'0110',r:'SEGÚN ZONA'},
+ {t:'Tierras Ancestrales',s:'Portal grande · hasta 20 jugadores',z:'0011',r:'LETAL'},
+ {t:'ZvZ y territorios',s:'Castillos y puestos · temporada de gremio',z:'0001',r:'LETAL'}]);
+
+/* ---------- 5. CRAFT ---------- */
+const sC=scene({key:'craft'});
+card(sC,{html:`<div class="ti" style="font-size:64px;color:${COL.craft}">CRAFT</div><div class="su" style="font-size:20px">Ganar plata sin necesidad de pelear</div>`,rect:[700,20,520,110],c:COL.craft,hold:1.6});
+card(sC,{html:`<div class="ti" style="font-size:34px;color:#7fe39b">SEGURO</div><div class="su" style="font-size:18px">Ciudad · isla · azul y amarilla</div>`,rect:[180,150,780,80],c:'#3fcf6e',hold:1.4});
+card(sC,{html:`<div class="ti" style="font-size:34px;color:#ff6b5e">ARRIESGADO</div><div class="su" style="font-size:18px">Roja · negra · Ávalon</div>`,rect:[990,150,830,80],c:'#ff3b30',hold:1.4});
+const CR=[['C','SPEC: SÍ','Crafteo y refinado','Estaciones de cada ciudad · bonus de refinado','Estaciones del hideout del gremio en zona negra'],
+['R','SPEC: NO','Reventa','Órdenes de compra y venta en cada ciudad','Mercado Negro de Caerleon · mercado de contrabandistas'],
+['A','SPEC: NO','Agricultura','Isla personal: cultivos y hierbas cada 22 h, animales','Sin versión peligrosa: riesgo cero'],
+['F','SPEC: SÍ','Farmeo','Recolectar: azul hasta T4 · amarilla hasta T5','Roja hasta T7 · negra T8 · Ávalon T6–T8'],
+['T','SPEC: NO','Transporte','Entre las ciudades reales','A Caerleon (roja) · Ávalon y Outlands (negra)']];
+CR.forEach(([l,sp,n,a,b],i)=>{const y=250+i*162;
+ card(sC,{cls:'letter',html:`<div class="ti" style="color:${COL.craft}">${l}</div><div class="su" style="color:#e8e1cf">${sp}</div>`,rect:[40,y,130,146],c:COL.craft,hold:1.2,fly:0.6});
+ card(sC,{cls:'item',html:`<div class="tx"><div class="ti" style="font-size:28px;color:#7fe39b">${n}</div><div class="su" style="font-size:21px">${a}</div></div>`,rect:[180,y+8,780,130],c:'#3fcf6e',hold:2.4});
+ card(sC,{cls:'item',html:`<div class="tx"><div class="ti" style="font-size:28px;color:#ff6b5e">${n}</div><div class="su" style="font-size:21px">${b}</div></div>`,rect:[990,y+8,830,130],c:'#ff3b30',hold:2.4});});
+wait(2.5);endScene(sC,1.0);
+
+/* ---------- 6. Cierre ---------- */
+const sF=scene({exit:'none'});
+card(sF,{html:`<div class="ti" style="font-size:66px">ALBION ONLINE</div>`,rect:OV.alb,c:COL.gold,quick:1,step:0.2});
+line(sF,'M960 230 L960 340 M330 340 L1590 340 M330 340 L330 470 M960 340 L960 470 M1590 340 L1590 470',COL.gold,0.6);
+[['pvp','PvP','14 actividades'],['pve','PvE','12 actividades'],['craft','CRAFT','5 formas de ganar plata']].forEach(([k,n,d])=>
+ card(sF,{html:`<div class="ti" style="font-size:80px;color:${COL[k]}">${n}</div><div class="su" style="font-size:24px">${d}</div>`,rect:OV[k],c:COL[k],quick:1,step:0.45}));
+wait(0.6);
+const q=card(sF,{html:`<div class="ti" style="font-size:60px">¿Cuál es <span style="color:#f2c14e">tu camino</span>?</div><div class="su" style="font-size:28px">Déjalo en los comentarios</div>`,rect:[510,690,900,150],c:COL.gold,hold:2.6});q.ti=null;
+const sb=card(sF,{html:`<div style="display:flex;align-items:center;gap:30px;justify-content:center"><div style="background:#e62117;color:#fff;font-weight:900;font-size:36px;padding:12px 36px;border-radius:12px">SUSCRÍBETE</div><div class="su" style="font-size:28px;text-align:left;margin:0">Guías completas de Albion<br>cada semana en RediekYT</div></div>`,rect:[460,870,1000,140],c:'#e62117',hold:2.6});sb.ti=null;
+wait(1.5);
+const TOTAL=T;window.TOTAL=TOTAL;
+
+/* ---------- minimapa ---------- */
+const mini=document.getElementById('mini');
+mini.innerHTML=`<div class="m" style="left:90px;top:0;width:120px;height:34px">ALBION</div>
+<svg style="position:absolute;left:0;top:0" width="300" height="130"><path d="M150 34 V52 M45 52 H255 M45 52 V70 M150 52 V70 M255 52 V70" stroke="#c9a45a" stroke-width="2" fill="none"/></svg>
+<div class="m" id="m_pvp" style="left:0;top:70px;width:90px;height:40px">PvP</div><div class="m" id="m_pve" style="left:105px;top:70px;width:90px;height:40px">PvE</div><div class="m" id="m_craft" style="left:210px;top:70px;width:90px;height:40px">CRAFT</div>`;
+
+/* ---------- fondo ---------- */
+const bg=document.getElementById('bg'),g=bg.getContext('2d');
+function drawBg(t,tint){g.fillStyle='#07080d';g.fillRect(0,0,480,270);
+ const x1=240+120*Math.sin(t*0.07),y1=135+50*Math.cos(t*0.05);
+ let gr=g.createRadialGradient(x1,y1,0,x1,y1,300);gr.addColorStop(0,tint+'40');gr.addColorStop(1,'#07080d00');g.fillStyle=gr;g.fillRect(0,0,480,270);
+ const x2=240-150*Math.cos(t*0.045),y2=200+40*Math.sin(t*0.06);
+ gr=g.createRadialGradient(x2,y2,0,x2,y2,220);gr.addColorStop(0,'#3a2a6033');gr.addColorStop(1,'#07080d00');g.fillStyle=gr;g.fillRect(0,0,480,270);
+ g.strokeStyle='rgba(201,164,90,0.05)';g.lineWidth=1;const o=(t*3)%30;
+ for(let x=-30+o;x<480;x+=30){g.beginPath();g.moveTo(x,0);g.lineTo(x,270);g.stroke();}
+ for(let y=-30+o;y<270;y+=30){g.beginPath();g.moveTo(0,y);g.lineTo(480,y);g.stroke();}}
+
+/* ---------- render ---------- */
+function render(t){let dim=0,tint='#c9a45a',activeKey=null,miniOn=0;
+ for(const s of scenes){const el=s.el;
+  if(t<s.start-0.01||t>s.end+0.01){el.style.display='none';continue;}el.style.display='block';
+  let op=s.start<=0?1:cl((t-s.start)/0.4);let tr='';
+  if(t>s.end-0.9&&s.exit!=='none'){const k=ease((t-(s.end-0.9))/0.9);
+   if(s.exit==='mini'){tr=`translate(${(28-0)*k}px,${(22)*k}px) scale(${1-0.84*k})`;op*=1-k;}
+   else if(s.exit==='to'){const r=s.to;const sc=1-0.75*k;const cx=r[0]+r[2]/2,cy=r[1]+r[3]/2;tr=`translate(${(cx-960*sc)*k}px,${(cy-540*sc)*k}px) scale(${sc})`;op*=1-k;}
+   else op*=1-k;}
+  el.style.opacity=op;el.style.transform=tr;
+  if(s.key&&['pve','pvp','craft'].includes(s.key)){activeKey=s.key;tint=COL[s.key];}
+  if(s.key)miniOn=Math.max(miniOn,op);
+  for(const c of s.cards){const d=c.d,p=t-c.t0;
+   if(p<0){d.style.opacity=0;continue;}
+   if(c.quick){const k=cl(p/0.35);d.style.opacity=k;d.style.transform=`scale(${0.85+0.15*ease(k)})`;
+    if(c.type&&c.ti){const n=Math.floor(c.full.length*cl(p/0.6));c.ti.textContent=c.full.slice(0,n);}continue;}
+   const r=c.r,S=c.S||Math.min(1500/r[2],520/r[3],2.6);
+   const dx=960-(r[0]+r[2]/2),dy=540-(r[1]+r[3]/2);
+   let k,sc,ox,oy,o=1;
+   if(p<c.hold){const pop=ease(cl(p/0.35));o=pop;sc=S*(0.7+0.3*pop);ox=dx;oy=dy;dim=Math.max(dim,0.62*pop);
+    if(c.ti&&c.full){const n=Math.ceil(c.full.length*cl(p/0.7));c.ti.textContent=c.full.slice(0,n);}}
+   else{k=ease(cl((p-c.hold)/c.fly));sc=S+(1-S)*k;ox=dx*(1-k);oy=dy*(1-k);if(k<1)dim=Math.max(dim,0.62*(1-k));if(c.ti&&c.full)c.ti.textContent=c.full;}
+   d.style.opacity=o;d.style.transform=`translate(${ox}px,${oy}px) scale(${sc})`;d.style.zIndex=p<c.hold+c.fly?50:1;}
+  for(const l of s.lines){const k=ease(cl((t-l.t0)/l.dur));l.p.style.strokeDasharray='1';l.p.style.strokeDashoffset=1-k;l.p.style.opacity=k>0?1:0;}
+ }
+ // dim layer must sit between landed cards and big card: emulate by raising big cards above dim via z-index in scene
+ document.getElementById('dim').style.opacity=0;
+ for(const s of scenes){for(const c of s.cards){}}
+ world.style.filter='';
+ applyDim(dim);
+ const m=document.getElementById('mini');m.style.opacity=miniOn;
+ ['pve','pvp','craft'].forEach(k=>{const e=document.getElementById('m_'+k);const on=k===activeKey;e.style.borderColor=on?COL[k]:'#555';e.style.background=on?COL[k]:'#141722';e.style.color=on?'#000':'#888';});
+ drawBg(t,tint);}
+// dim: put a per-scene overlay under the big card
+scenes.forEach(s=>{const o=document.createElement('div');o.style.cssText='position:absolute;inset:0;background:#05060a;opacity:0;z-index:40;pointer-events:none';s.el.appendChild(o);s.dimEl=o;});
+function applyDim(dv){for(const s of scenes)s.dimEl.style.opacity=dv;}
+window.render=render;window.TOTAL=TOTAL;
+render(0);
+</script></body></html>

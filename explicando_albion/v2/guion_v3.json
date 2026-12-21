@@ -1,0 +1,498 @@
+{
+ "titulo": "Albion Online no es lo que crees: elige tu camino (PvE, PvP o CRAFT)",
+ "formato": "16:9 1920x1080. Cada escena = fondo del juego + cuadros que aparecen grandes y se colocan pequeños en su sitio del diagrama + imagen de referencia + voz + subtítulos. Ritmo calmado: cada cuadro se queda mientras dura su frase.",
+ "notas_voz": "Leer PvE como 'pe uve e', PvP como 'pe uve pe', ZvZ como 'zeta contra zeta', 1v1 como 'uno contra uno', T8 como 'tier ocho'.",
+ "escenas": [
+  {
+   "id": "miniatura",
+   "dur_min": 1.0,
+   "fondo": "fondo épico del juego, oscurecido",
+   "pantalla": [
+    "ALBION ONLINE",
+    "NO ES LO QUE CREES",
+    "ELIGE TU CAMINO",
+    "PvE · PvP · CRAFT"
+   ],
+   "voz": ""
+  },
+  {
+   "id": "gancho",
+   "fondo": "paisaje del Continente Real",
+   "pantalla": [
+    "resumen visual rápido: los 3 caminos con 3 iconos"
+   ],
+   "voz": "Si eres nuevo en Albion, o estás pensando en volver, hay algo que casi nadie te explica bien al principio. Albion no es un solo juego. Dentro hay tres formas de jugar muy distintas, y cada una se puede jugar de forma tranquila o de forma muy peligrosa. En este vídeo te las explico todas, una por una, con calma, para que al terminar sepas exactamente qué quieres hacer y dónde."
+  },
+  {
+   "id": "arbol_albion",
+   "fondo": "ciudad real (Martlock o Lymhurst)",
+   "pantalla": [
+    "ALBION ONLINE"
+   ],
+   "voz": "Empecemos por lo básico. Esto es Albion Online: un mundo abierto donde casi todo lo que usas lo fabrica otro jugador, y donde lo que llevas encima se puede perder. Por eso es tan importante entender cómo está organizado."
+  },
+  {
+   "id": "arbol_pve",
+   "pantalla": [
+    "PvE · Jugador contra el entorno"
+   ],
+   "imagen": "monstruo del juego o jefe de mazmorra",
+   "voz": "El primer camino es el pe uve e, jugador contra el entorno. Aquí te enfrentas a los monstruos del juego: bichos del mundo abierto, mazmorras, jefes. Con eso ganas fama para subir tus especializaciones, plata y equipo."
+  },
+  {
+   "id": "arbol_pvp",
+   "pantalla": [
+    "PvP · Jugador contra jugador"
+   ],
+   "imagen": "captura de pelea o arma T8 icónica",
+   "voz": "El segundo camino es el pe uve pe, jugador contra jugador. Aquí el rival es otra persona. Puede ser un duelo en la arena donde no pierdes nada, o una guerra de gremios en zona negra donde, si caes, pierdes todo lo que llevas."
+  },
+  {
+   "id": "arbol_craft",
+   "pantalla": [
+    "CRAFT · Economía sin pelear"
+   ],
+   "imagen": "estación de crafteo / mercado",
+   "voz": "Y el tercer camino lo llamo CRAFT. Es el camino de la economía, y mucha gente no sabe que se puede jugar Albion así: ganando plata sin necesidad de pelear con nadie. Cada letra de la palabra es una forma de hacerlo."
+  },
+  {
+   "id": "acronimo_C",
+   "pantalla": [
+    "C · Crafteo"
+   ],
+   "imagen": "icono martillo/estación de herrería",
+   "voz": "La C es de crafteo. Fabricar armas, armaduras, herramientas, comida y pociones, y también refinar materiales: convertir la piel en cuero, la madera en tablas o el mineral en lingotes. En Albion casi todo lo hacen los jugadores, así que siempre hay alguien que necesita lo que fabricas."
+  },
+  {
+   "id": "acronimo_R",
+   "pantalla": [
+    "R · Reventa"
+   ],
+   "imagen": "mercado de una ciudad",
+   "voz": "La R es de reventa. Comprar barato y vender caro. Puede ser en el mismo mercado, comprando con órdenes y vendiendo más caro, o entre ciudades, porque cada ciudad tiene sus propios precios."
+  },
+  {
+   "id": "acronimo_A",
+   "pantalla": [
+    "A · Agricultura (granja)"
+   ],
+   "imagen": "isla personal con cultivos / animales",
+   "voz": "La A es de agricultura, o sea, la granja. En tu isla plantas cultivos y hierbas, y crías animales que dan leche, huevos, carne e incluso monturas."
+  },
+  {
+   "id": "acronimo_F",
+   "pantalla": [
+    "F · Farmeo (recolección)"
+   ],
+   "imagen": "herramientas de recolección T8 (pico, hacha, hoz, cuchillo)",
+   "voz": "La F es de farmeo, que aquí significa recolectar. Talar madera, picar piedra y mineral, cosechar fibra y despellejar animales para sacar piel. Todo lo que se fabrica en el juego empieza aquí."
+  },
+  {
+   "id": "acronimo_T",
+   "pantalla": [
+    "T · Transporte"
+   ],
+   "imagen": "buey o mamut de carga",
+   "voz": "Y la T es de transporte. Llevar mercancía de una ciudad a otra donde se paga más. Parece simple, pero con mucho peso vas lento, y en ciertas rutas te pueden estar esperando."
+  },
+  {
+   "id": "regla_riesgo",
+   "pantalla": [
+    "Cuanto más riesgo, más beneficio"
+   ],
+   "voz": "Antes de entrar en cada camino, hay una regla que vale para los tres y que tienes que tener siempre en la cabeza: cuanto más riesgo aceptas, más ganas. Y ese riesgo depende casi siempre de una sola cosa: el color de la zona donde estás jugando."
+  },
+  {
+   "id": "zonas_titulo",
+   "fondo": "mapa del mundo de Albion",
+   "pantalla": [
+    "LAS ZONAS DE ALBION"
+   ],
+   "imagen": "mapa del mundo con colores de zonas",
+   "voz": "Así que hablemos de las zonas. El mapa de Albion tiene cuatro colores. Lo que cambia entre ellos son dos cosas: quién te puede atacar, y qué pierdes si mueres. Mira el color de la zona antes de entrar, siempre."
+  },
+  {
+   "id": "zona_azul",
+   "pantalla": [
+    "Azul · Nadie te ataca · Conservas todo"
+   ],
+   "imagen": "icono de zona azul + paisaje cerca de ciudad",
+   "voz": "La zona azul es la más segura, y es donde empieza todo el mundo, alrededor de las ciudades. Aquí ningún jugador te puede atacar. Si un monstruo te derriba, te levantas con todo tu equipo; solo pierde algo de durabilidad. Los recursos y los monstruos son de tier bajo, así que es el sitio ideal para aprender a usar un arma y probar builds sin miedo."
+  },
+  {
+   "id": "zona_amarilla",
+   "pantalla": [
+    "Amarilla · Solo con bandera PvP · Conservas todo"
+   ],
+   "imagen": "icono de zona amarilla",
+   "voz": "La zona amarilla ya tiene pe uve pe, pero con una condición: solo pueden pelear los jugadores que activan la bandera. Si te derriban, no pierdes tu equipo, solo algo de durabilidad. Por eso es perfecta para practicar peleas contra jugadores sin miedo a perderlo todo. Un detalle: en zona azul y amarilla el poder de objeto se recorta a partir de mil doscientos, así que no compensa llevar el equipo más caro."
+  },
+  {
+   "id": "zona_roja",
+   "pantalla": [
+    "Roja · Con bandera · Lo pierdes todo"
+   ],
+   "imagen": "icono de zona roja con calavera",
+   "voz": "La zona roja es otra historia. Está en el centro del continente, alrededor de Caerleon. Aquí los jugadores con bandera hostil te pueden atacar, y si mueres pierdes todo lo que llevas puesto y lo que llevas en la mochila. Eso sí, atacar a alguien que no tiene bandera baja tu reputación, y con mala reputación te ponen castigos, como no poder entrar en las ciudades. A cambio, hay recursos y monstruos de tier más alto."
+  },
+  {
+   "id": "zona_negra",
+   "pantalla": [
+    "Negra · Todos contra todos · Lo pierdes todo"
+   ],
+   "imagen": "icono de zona negra con calavera + Outlands",
+   "voz": "Y la zona negra, las Outlands, es otro continente entero. Aquí es todos contra todos: no hay bandera ni reputación, cualquiera que no sea de tu grupo, gremio o alianza te puede atacar. Si mueres, lo pierdes todo. Pero aquí están los mejores recursos, los monstruos más ricos y las guerras de gremios por territorios y castillos. Se llega por los portales de cada ciudad real o por los Caminos de Ávalon. Y hay sitios seguros dentro, como las guaridas de contrabandistas."
+  },
+  {
+   "id": "zonas_especiales",
+   "pantalla": [
+    "Caminos de Ávalon",
+    "La Niebla",
+    "Las Profundidades",
+    "Tierras Ancestrales"
+   ],
+   "imagen": "portal de Ávalon, Brecilien, grieta roja, portal de dragón",
+   "voz": "Además de los cuatro colores, hay zonas especiales con sus propias reglas. Los Caminos de Ávalon, que aparecen como portales y funcionan como zona negra. La Niebla, que tiene su propia ciudad, Brecilien, y versiones en solitario, en dúo y letal. Las Profundidades, a las que se entra por unas grietas rojas en cada ciudad: ahí conservas lo que llevas puesto pero pierdes lo de la mochila. Y las nuevas Tierras Ancestrales, de la actualización de los dragones: si entras por un portal de zona amarilla no es letal, y si entras por zona roja o negra, sí. Además, lo que llevas al entrar queda protegido."
+  },
+  {
+   "id": "pve_titulo",
+   "fondo": "mazmorra oscura",
+   "pantalla": [
+    "PvE"
+   ],
+   "voz": "Ahora sí, entremos en el primer camino: el pe uve e. Se puede jugar en solitario o en grupo, y casi todo existe desde la zona azul hasta la zona negra. Cuanto más oscura la zona, más fama y más botín, y también más riesgo de que otro jugador te encuentre."
+  },
+  {
+   "id": "pve_solo",
+   "pantalla": [
+    "EN SOLITARIO"
+   ],
+   "voz": "Vamos primero con todo lo que puedes hacer tú solo, sin depender de nadie."
+  },
+  {
+   "id": "pve_s1",
+   "pantalla": [
+    "Bichos del mundo abierto"
+   ],
+   "imagen": "captura de mobs en mundo abierto",
+   "voz": "Lo más simple: matar monstruos en el mundo abierto. Vas por el mapa, buscas grupos de bichos y los limpias. En zona azul y amarilla es completamente tranquilo. En zona roja y negra los monstruos dan más fama y mejor botín, sobre todo los mejorados, pero tienes que vigilar el mapa porque te pueden cazar."
+  },
+  {
+   "id": "pve_s2",
+   "pantalla": [
+    "Mazmorras en solitario"
+   ],
+   "imagen": "entrada verde de mazmorra + icono de mapa de mazmorra (solo)",
+   "voz": "Las mazmorras en solitario se ven en el mapa como una entrada verde. Entras, y al poco se cierra detrás de ti, así que la limpias solo. Dentro hay monstruos, minijefes y cofres con plata, runas y artefactos. El tier de la mazmorra depende de la zona. Y si no encuentras una, puedes comprar un mapa de mazmorra en solitario del tier que quieras: al usarlo cerca de una zona de ese tier, te revela una entrada oculta. Un consejo: entra en mazmorras de tu nivel, porque si el tier es más alto que tu especialización haces menos daño y recibes más."
+  },
+  {
+   "id": "pve_s3",
+   "pantalla": [
+    "Mazmorras corruptas"
+   ],
+   "imagen": "entrada de mazmorra corrupta",
+   "voz": "Las mazmorras corruptas mezclan pe uve e con duelo. Tú limpias monstruos y, mientras tanto, otro jugador puede invadir tu mazmorra para pelear uno contra uno. Hay tres dificultades. En Cazador no es letal: si pierdes, solo te derriban. En Acechador y en Asesino sí es letal, y el que gana se lleva lo del otro. Además, ganar te sube la infamia, que mejora las recompensas de las siguientes."
+  },
+  {
+   "id": "pve_s4",
+   "pantalla": [
+    "Niebla en solitario"
+   ],
+   "imagen": "Brecilien / fuego fatuo / araña de cristal",
+   "voz": "La Niebla en solitario es una zona especial a la que entras por portales o desde Brecilien. Dentro hay cofres, arañas de cristal, criaturas raras y el fuego fatuo: lo escoltas hasta un punto escondido y paga muy bien, pero mientras lo llevas no puedes montar. También está la Abadía de Knightfall, una mazmorra temporal dentro de la Niebla."
+  },
+  {
+   "id": "pve_s5",
+   "pantalla": [
+    "Campamentos y cofres"
+   ],
+   "imagen": "campamento de mobs en Outlands + moneda de contrabandista",
+   "voz": "En las Outlands, la zona negra, hay campamentos de monstruos y cofres repartidos por todo el mapa. Dan buen botín y, además, monedas de contrabandista, que sirven para subir tu reputación con los contrabandistas. Pero recuerda: estás en zona negra, y esas monedas se pierden si mueres."
+  },
+  {
+   "id": "pve_s6",
+   "pantalla": [
+    "Tierras Ancestrales · portal pequeño"
+   ],
+   "imagen": "portal de Tierras Ancestrales / draco",
+   "voz": "Y desde este año tenemos las Tierras Ancestrales. El portal pequeño es para jugar solo o en grupos pequeños, y te empareja con grupos de tamaño parecido. Empiezas en una isla, consigues una piedra llave, activas los teletransportes y vas cazando dracos. Dan cofres, sangre de dragón y fragmentos de piedra espiritual. Si entras por zona amarilla no es letal; por zona roja o negra, sí."
+  },
+  {
+   "id": "pve_grupo",
+   "pantalla": [
+    "EN GRUPO"
+   ],
+   "voz": "Ahora pasemos a lo que se hace en grupo, que es donde está la mejor fama del juego."
+  },
+  {
+   "id": "pve_g1",
+   "pantalla": [
+    "Mazmorras de grupo"
+   ],
+   "imagen": "icono de mapa de mazmorra de grupo + grupo tanque/sanador",
+   "voz": "Las mazmorras de grupo son para cinco jugadores o más, con un tanque que aguanta, un sanador que cura y el resto haciendo daño. Puedes entrar por las entradas del mapa o con un mapa de mazmorra de grupo. Dan más fama y mejor botín que en solitario, y como en todas, el riesgo depende de la zona."
+  },
+  {
+   "id": "pve_g2",
+   "pantalla": [
+    "Mazmorras estáticas"
+   ],
+   "imagen": "captura de mazmorra estática",
+   "voz": "Las mazmorras estáticas son diferentes: no son una instancia, están en el mundo abierto y cualquiera puede entrar. Tienen grupos de monstruos fuertes muy juntos, así que dan muchísima fama por hora. Pero en zona roja y negra otros grupos pueden llegar, y se pelean por ellas."
+  },
+  {
+   "id": "pve_g3",
+   "pantalla": [
+    "Caminos de Ávalon"
+   ],
+   "imagen": "portal de Ávalon / cofre de grupo",
+   "voz": "En los Caminos de Ávalon hay campamentos y, sobre todo, cofres de grupo, que son de los más valiosos del juego. Se juega bien en parejas o grupos pequeños. Recuerda que funciona como zona negra, y que los caminos se cierran y cambian, así que mira siempre por dónde vas a salir."
+  },
+  {
+   "id": "pve_g4",
+   "pantalla": [
+    "Mazmorras de Ávalon"
+   ],
+   "imagen": "mazmorra de Ávalon",
+   "voz": "Las mazmorras de Ávalon son el pe uve e más exigente: grupos grandes y organizados, con roles claros y mecánicas difíciles. Dan muchísima fama, pero necesitas buen equipo y un grupo que sepa lo que hace."
+  },
+  {
+   "id": "pve_g5",
+   "pantalla": [
+    "Tierras Ancestrales · portal grande"
+   ],
+   "imagen": "dracos",
+   "voz": "El portal grande de las Tierras Ancestrales admite grupos de hasta veinte jugadores. Ahí se cazan los cuatro dracos marcados para llegar al draco de fuego central, con cofres y materiales de draco."
+  },
+  {
+   "id": "pve_g6",
+   "pantalla": [
+    "Santuario del Dragón"
+   ],
+   "imagen": "dragón Azaryon / armadura matadragones",
+   "voz": "Y el Santuario del Dragón es una raid de veinte jugadores, sin pe uve pe. Hace falta una piedra del santuario para encontrar la entrada. Dentro hay varios jefes y, al final, Azaryon, el dragón de fuego. De ahí sale la armadura matadragones y el huevo de draco, que se puede criar como montura."
+  },
+  {
+   "id": "suscripcion_mitad",
+   "pantalla": [
+    "¿Te está sirviendo? Suscríbete a RediekYT"
+   ],
+   "voz": "Si esto te está ayudando a entender Albion, suscríbete a RediekYT. Cada semana desglosamos el juego así, para que no pierdas el tiempo ni el equipo. Y ahora vamos con el segundo camino: el pe uve pe."
+  },
+  {
+   "id": "pvp_titulo",
+   "fondo": "batalla de jugadores",
+   "pantalla": [
+    "PvP"
+   ],
+   "voz": "El pe uve pe va desde partidas donde no pierdes absolutamente nada, hasta guerras donde lo pierdes todo. La pregunta clave antes de entrar a cualquier actividad es siempre la misma: ¿es letal o no es letal?"
+  },
+  {
+   "id": "pvp_solo",
+   "pantalla": [
+    "EN SOLITARIO O EN PAREJA"
+   ],
+   "voz": "Empecemos por lo que puedes hacer solo o con un compañero."
+  },
+  {
+   "id": "pvp_s1",
+   "pantalla": [
+    "Arena 1v1"
+   ],
+   "imagen": "arena",
+   "voz": "La arena uno contra uno se busca desde el menú, estando en la ciudad. No es letal: no pierdes tu equipo pase lo que pase. Ganas fama, plata y fichas. Es la mejor forma de aprender a pelear con tu arma contra otras personas."
+  },
+  {
+   "id": "pvp_s2",
+   "pantalla": [
+    "Mazmorras corruptas"
+   ],
+   "imagen": "duelo en mazmorra corrupta",
+   "voz": "Las mazmorras corruptas también son pe uve pe. Puedes ser tú el que invade: entras en la mazmorra de otro jugador y lucháis uno contra uno. En Cazador no es letal; en Acechador y Asesino, quien gana se lleva lo del otro."
+  },
+  {
+   "id": "pvp_s3",
+   "pantalla": [
+    "Ganking con bandera"
+   ],
+   "imagen": "icono de bandera / espadas cruzadas",
+   "voz": "Con la bandera activada puedes cazar a otros jugadores que también la tengan. En zona amarilla no es letal, así que es buena práctica. En zona roja sí es letal, y si atacas a alguien sin bandera pierdes reputación. Activar y quitar la bandera tarda un poco, así que piensa antes de hacerlo."
+  },
+  {
+   "id": "pvp_s4",
+   "pantalla": [
+    "Roaming en zona negra"
+   ],
+   "imagen": "Outlands",
+   "voz": "En la zona negra no hace falta bandera: todo el que no sea de tu grupo o alianza es un objetivo, y tú también lo eres. Si ganas, su equipo es tuyo. Para moverte, hay santuarios de invisibilidad junto a los portales que te dan dos minutos para salir sin que te vean."
+  },
+  {
+   "id": "pvp_s5",
+   "pantalla": [
+    "Facciones"
+   ],
+   "imagen": "estandartes de las 6 facciones",
+   "voz": "Las facciones te permiten unirte a una ciudad real y pelear por ella. Para empezar necesitas el nodo de Aventurero experto del tablero del destino y equipo de al menos setecientos de poder. Ganas puntos de facción, que se cambian por plata, corazones, monturas y más."
+  },
+  {
+   "id": "pvp_s6",
+   "pantalla": [
+    "Hellgate 2v2"
+   ],
+   "imagen": "portal de Hellgate",
+   "voz": "Las Hellgates de dos contra dos son portales demoníacos. Entras con tu compañero, limpias demonios para abrir cofres con plata, runas y artefactos, y otra pareja intenta lo mismo. Hay versión letal y no letal."
+  },
+  {
+   "id": "pvp_s7",
+   "pantalla": [
+    "Niebla dúo y letal"
+   ],
+   "imagen": "Niebla",
+   "voz": "Y en la Niebla en dúo o letal el pe uve pe siempre está activo. Se capturan puestos y se pelea por los cofres y por el fuego fatuo."
+  },
+  {
+   "id": "pvp_grupo",
+   "pantalla": [
+    "EN GRUPO"
+   ],
+   "voz": "Ahora, el pe uve pe en grupo, que es donde Albion se hace enorme."
+  },
+  {
+   "id": "pvp_g1",
+   "pantalla": [
+    "Arena 5v5"
+   ],
+   "imagen": "arena",
+   "voz": "La arena de cinco contra cinco: dos equipos se pelean por controlar puntos del mapa, y gana el que deja al otro sin puntuación. No pierdes equipo."
+  },
+  {
+   "id": "pvp_g2",
+   "pantalla": [
+    "Arena y Liga de Cristal"
+   ],
+   "imagen": "cristal / logo de temporada",
+   "voz": "La arena y la liga de cristal son partidas organizadas que dan puntos para la temporada de tu gremio. Tampoco son letales."
+  },
+  {
+   "id": "pvp_g3",
+   "pantalla": [
+    "Hellgates 5v5 y 10v10"
+   ],
+   "imagen": "Hellgate",
+   "voz": "Las Hellgates de cinco y de diez jugadores: la misma idea que las de dos, pero con grupos más grandes. Letales o no según el portal."
+  },
+  {
+   "id": "pvp_g4",
+   "pantalla": [
+    "Las Profundidades"
+   ],
+   "imagen": "grieta roja en la ciudad",
+   "voz": "Las Profundidades son pe uve pe y pe uve e a la vez. Se entra gratis por una grieta roja en cada ciudad, que se abre cinco minutos y se cierra otros cinco. Vais en equipos de dos o tres, aunque se puede entrar con menos. Hay tres niveles: cuanto más bajas, más difícil y mejor botín, y en el tercero se abre una bóveda durante sesenta segundos antes de que todo se derrumbe. Si mueres, conservas lo que llevas puesto y solo pierdes la mochila."
+  },
+  {
+   "id": "pvp_g5",
+   "pantalla": [
+    "Facciones en grupo"
+   ],
+   "imagen": "Asalto Bandido",
+   "voz": "Las facciones en grupo: capturar puestos, defender zonas y, sobre todo, el Asalto Bandido, que convierte la zona roja en un campo de batalla varias veces al día. Da muchísimos puntos de facción, y de paso sirve para que otros jugadores escolten sus transportes."
+  },
+  {
+   "id": "pvp_g6",
+   "pantalla": [
+    "Tierras Ancestrales"
+   ],
+   "imagen": "portal grande",
+   "voz": "Las Tierras Ancestrales por zona roja o negra, con el portal grande, son letales: hasta veinte jugadores por grupo, cazando dracos y peleando por el botín con otros grupos."
+  },
+  {
+   "id": "pvp_g7",
+   "pantalla": [
+    "ZvZ y territorios"
+   ],
+   "imagen": "castillo / ZvZ",
+   "voz": "Y lo más grande de Albion: el zeta contra zeta. Gremios y alianzas de decenas de jugadores, guiados por un líder, pelean por territorios, castillos y puestos de castillo en la zona negra. Cada territorio tiene su hora de guerra, y al final de la temporada los mejores gremios ganan recompensas y prestigio."
+  },
+  {
+   "id": "craft_titulo",
+   "fondo": "mercado o taller de ciudad",
+   "pantalla": [
+    "CRAFT"
+   ],
+   "voz": "Y llegamos al tercer camino, CRAFT. Aquí no necesitas pelear con nadie, y para algunas cosas ni siquiera necesitas especialización. Pero, igual que los otros dos, cada letra tiene una versión segura y una versión arriesgada. Vamos letra por letra."
+  },
+  {
+   "id": "craft_C",
+   "pantalla": [
+    "C · seguro: estaciones de la ciudad · arriesgado: hideout del gremio en zona negra"
+   ],
+   "imagen": "estación de herrería + hideout",
+   "voz": "El crafteo seguro se hace en las estaciones de cualquier ciudad. Además, cada ciudad da bonus para refinar un material distinto, así que conviene refinar cada cosa en su ciudad. Si tienes premium, el foco reduce mucho el coste. La versión arriesgada es craftear en el hideout de tu gremio en zona negra o en los Caminos de Ávalon, cerca de donde están los recursos buenos. Aquí sí hace falta especialización: cuanto más subes, más rinde."
+  },
+  {
+   "id": "craft_R",
+   "pantalla": [
+    "R · seguro: mercado de la ciudad · arriesgado: Mercado Negro y contrabandistas"
+   ],
+   "imagen": "Mercado Negro de Caerleon",
+   "voz": "La reventa segura es usar el mercado de la ciudad: pones órdenes de compra más baratas y vendes más caro, o compras en una ciudad y vendes en otra. La arriesgada es llevar objetos al Mercado Negro de Caerleon, que compra en grandes cantidades y a menudo paga mejor, pero Caerleon está rodeada de zona roja. O comerciar en las treinta y cinco guaridas de contrabandistas de las Outlands, que comparten un solo mercado. No necesitas especialización: solo plata, paciencia y saber leer los precios."
+  },
+  {
+   "id": "craft_A",
+   "pantalla": [
+    "A · isla personal · riesgo cero"
+   ],
+   "imagen": "isla con cultivos y animales",
+   "voz": "La agricultura se hace en tu isla personal, y para eso necesitas premium. Plantas cultivos y hierbas que se cosechan cada veintidós horas, y crías animales que dan leche, huevos o carne. Con premium, además, la cosecha se duplica. No tiene versión peligrosa: es el único camino de Albion con riesgo cero, perfecto si tienes poco tiempo al día."
+  },
+  {
+   "id": "craft_F",
+   "pantalla": [
+    "F · seguro: azul y amarilla · arriesgado: roja, negra y Ávalon"
+   ],
+   "imagen": "recursos T8 (piel, madera, mineral)",
+   "voz": "El farmeo seguro es recolectar en zona azul y amarilla, con recursos de tier bajo y medio. Se gana poco, pero no pierdes nada. En zona roja, en zona negra y en los Caminos de Ávalon están los recursos de tier más alto, y ahí se gana muchísimo más, pero te pueden cazar con todo lo recolectado encima. Aquí la especialización sí importa, para poder recolectar tiers más altos y sacar más."
+  },
+  {
+   "id": "craft_T",
+   "pantalla": [
+    "T · seguro: entre ciudades · arriesgado: Caerleon, Ávalon y Outlands"
+   ],
+   "imagen": "buey de transporte + poción de gigantismo",
+   "voz": "Y el transporte seguro es mover mercancía entre las ciudades reales. El arriesgado es llevarla a Caerleon, a su Mercado Negro, o hacia las Outlands, donde se paga más. Un detalle importante: si pasas del cien por cien de peso vas más lento, y por encima del ciento treinta vas a la mitad de velocidad. Por eso se usan monturas de carga como el buey o el oso, y pociones de gigantismo. No necesitas especialización: solo una buena montura y saber por dónde moverte."
+  },
+  {
+   "id": "empezar",
+   "pantalla": [
+    "¿Por dónde empiezo?",
+    "1. CRAFT y PvE en zona azul",
+    "2. PvE y PvP no letal en amarilla",
+    "3. Roja, negra y Ávalon cuando tengas plata para perder equipo"
+   ],
+   "imagen": "ciudad real",
+   "voz": "Y si eres nuevo, te recomiendo empezar así. Primero, aprende en zona azul: recolecta, craftea algo, haz mazmorras en solitario. Segundo, pasa a la zona amarilla, prueba la arena y el pe uve pe no letal, sin miedo a perder nada. Y tercero, cuando ya tengas plata suficiente como para perder un equipo sin que te duela, entra en zona roja, negra y Ávalon. Ahí es donde de verdad se gana. La regla de oro de Albion: nunca lleves algo que no puedas permitirte perder."
+  },
+  {
+   "id": "cierre_arbol",
+   "pantalla": [
+    "ALBION ONLINE → PvP · PvE · CRAFT"
+   ],
+   "voz": "Y ese es Albion. Tres caminos: pe uve e, pe uve pe y CRAFT. Cuatro colores de zona, y en cada actividad tú decides cuánto quieres arriesgar. Lo mejor es que no tienes que elegir uno para siempre: muchos jugadores farmean, craftean lo que recolectan, lo venden, y con esa plata se equipan para el pe uve pe."
+  },
+  {
+   "id": "cierre_pregunta",
+   "pantalla": [
+    "¿Cuál es tu camino?"
+   ],
+   "voz": "Así que dime: ¿cuál es tu camino? ¿Pe uve e, pe uve pe o CRAFT? Déjamelo en los comentarios."
+  },
+  {
+   "id": "cierre_suscripcion",
+   "pantalla": [
+    "SUSCRÍBETE · Guías completas de Albion cada semana en RediekYT"
+   ],
+   "voz": "Y si quieres más, suscríbete a RediekYT: estaré subiendo guías completas de cada camino a mi canal de YouTube."
+  }
+ ],
+ "version": "v3"
+}

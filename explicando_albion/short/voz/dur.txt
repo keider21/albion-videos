@@ -1,0 +1,9 @@
+cierre 3.040000
+craft 6.560000
+gancho 4.640000
+largo 8.960000
+nuevo 6.800000
+pve 6.720000
+pvp 5.760000
+tres 3.280000
+zonas 10.080000
