@@ -1,0 +1,103 @@
+{
+ "titulo": "Short: los 3 caminos de Albion + sorteo",
+ "formato": "9:16 1080x1920, ~1:05, estilo épico dorado, música baja, miniatura en el primer segundo",
+ "subtitulos_reemplazos": {
+  "pe uve e": "PvE",
+  "pe uve pe": "PvP"
+ },
+ "escenas": [
+  {
+   "id": "mini",
+   "voz": "",
+   "pantalla": [
+    "ALBION ONLINE",
+    "ELIGE TU CAMINO",
+    "PvE · PvP · CRAFT",
+    "SORTEO 3 PREMIUM"
+   ],
+   "imagen": "miniatura del Short durante 1 s"
+  },
+  {
+   "id": "gancho",
+   "voz": "En Albion puedes hacerte rico sin matar a nadie, o perderlo todo en diez segundos.",
+   "pantalla": [
+    "HAZTE RICO sin matar a nadie",
+    "o PIÉRDELO TODO en 10 segundos"
+   ],
+   "imagen": "fondo épico; texto temblando"
+  },
+  {
+   "id": "tres",
+   "voz": "Porque Albion no es un solo juego: son tres caminos.",
+   "pantalla": [
+    "ALBION = 3 CAMINOS"
+   ],
+   "imagen": "logo de Albion + 3 cuadros"
+  },
+  {
+   "id": "pve",
+   "voz": "Uno: pe uve e. Mazmorras, la Niebla, los Caminos de Ávalon y hasta dragones, solo o en grupo.",
+   "pantalla": [
+    "1 · PvE",
+    "Mazmorras · Niebla · Ávalon · Dragones"
+   ],
+   "imagen": "imágenes oficiales que cambian al nombrarlas"
+  },
+  {
+   "id": "pvp",
+   "voz": "Dos: pe uve pe. Desde arenas donde no pierdes nada, hasta guerras de gremios donde lo pierdes todo.",
+   "pantalla": [
+    "2 · PvP",
+    "Arenas sin riesgo → guerras de gremios"
+   ],
+   "imagen": "arena + ZvZ"
+  },
+  {
+   "id": "craft",
+   "voz": "Y tres: CRAFT. Crafteo, reventa, agricultura, farmeo y transporte. Ganar plata sin pelear.",
+   "pantalla": [
+    "3 · CRAFT",
+    "Crafteo · Reventa · Agricultura · Farmeo · Transporte"
+   ],
+   "imagen": "letras CRAFT en vertical apareciendo una a una"
+  },
+  {
+   "id": "zonas",
+   "voz": "Y en los tres manda una regla: el color de la zona. Azul y amarilla son seguras. En roja y negra, si mueres, lo pierdes todo. Más riesgo, más ganancia.",
+   "pantalla": [
+    "EL COLOR DE LA ZONA MANDA",
+    "Azul y amarilla: seguras",
+    "Roja y negra: lo pierdes todo"
+   ],
+   "imagen": "rombos de zona de Keider entrando uno a uno"
+  },
+  {
+   "id": "nuevo",
+   "voz": "Si eres nuevo: aprende en azul, practica en amarilla, y entra a la roja cuando puedas perder tu equipo sin que te duela.",
+   "pantalla": [
+    "¿ERES NUEVO?",
+    "Azul → Amarilla → Roja"
+   ],
+   "imagen": "ciudad + rombos"
+  },
+  {
+   "id": "largo",
+   "voz": "En mi canal de YouTube está el vídeo completo, con todas las actividades de cada camino. Y ahí estoy sorteando tres premium: uno de un mes y dos de siete días.",
+   "pantalla": [
+    "VÍDEO COMPLETO EN MI CANAL DE YOUTUBE",
+    "SORTEO: 3 PREMIUM",
+    "1 mes · 7 días · 7 días"
+   ],
+   "imagen": "corona premium grande + icono de YouTube"
+  },
+  {
+   "id": "cierre",
+   "voz": "Suscríbete, y comenta: ¿cuál es tu camino?",
+   "pantalla": [
+    "SUSCRÍBETE",
+    "¿Cuál es tu camino? PvE · PvP · CRAFT"
+   ],
+   "imagen": "cierre con los 3 cuadros"
+  }
+ ]
+}

@@ -14,6 +14,7 @@ Albion Online no es un solo juego: son tres caminos. En este vídeo te resumo lo
 3.er puesto: 7 días de premium
 Para participar solo tienes que comentar qué camino haces: PvE, PvP o CRAFT.
 Si te gusta el contenido, suscríbete y dale like (no es requisito para el sorteo).
+Los ganadores los anuncio en mi canal de WhatsApp (enlace abajo).
 
 📌 Próximamente: una serie para cada camino, explicando cada actividad paso a paso.
 
