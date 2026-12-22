@@ -1,0 +1,3 @@
+const fs=require('fs'),{chromium}=require('playwright');(async()=>{const F='/tmp/f/node_modules/@fontsource/';const f=(n,p)=>`@font-face{font-family:${n};font-weight:100 900;src:url(data:font/woff2;base64,${fs.readFileSync(F+p).toString('base64')})}`;
+fs.writeFileSync('_m.html',fs.readFileSync('mini.html','utf8').replace('FUENTES',f('T','cinzel/files/cinzel-latin-700-normal.woff2')+f('C','gelasio/files/gelasio-latin-700-normal.woff2')));
+const b=await chromium.launch();const p=await b.newPage({viewport:{width:1280,height:720},deviceScaleFactor:1.5});await p.goto('file://'+process.cwd()+'/_m.html');await p.waitForTimeout(600);await p.screenshot({path:'miniatura.png'});await b.close();fs.unlinkSync('_m.html')})()
