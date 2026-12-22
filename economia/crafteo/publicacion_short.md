@@ -6,7 +6,7 @@
 **Descripción:**
 La misma túnica te hace perder 1.034 de plata o ganar 1.645: todo depende de dónde la fabricas y dónde la vendes. Estos son los 5 pasos para craftear sin perder plata.
 
-▶ Guía completa de crafteo, paso a paso: [PEGA AQUÍ EL ENLACE DEL LARGO]
+▶ Guía completa de crafteo, paso a paso: https://youtu.be/HHkhCh7KBrg
 
 💬 ¿Tú crafteas, o lo compras todo hecho?
 
@@ -24,13 +24,13 @@ La misma túnica: en un sitio pierdes 1.034 de plata y en otro ganas 1.645 🔨 
 ## Facebook (reel, el Short)
 La misma túnica te hace perder 1.034 de plata o ganar 1.645: todo depende de dónde la fabricas y dónde la vendes 🔨
 Estos son los 5 pasos para craftear sin perder plata en Albion Online.
-▶ Guía completa: [PEGA AQUÍ EL ENLACE DEL LARGO]
+▶ Guía completa: https://youtu.be/HHkhCh7KBrg
 💬 ¿Tú crafteas, o lo compras todo hecho?
 #AlbionOnline #Albion #Crafteo
 
 ## Facebook (vídeo normal, el largo)
 DEJA DE PERDER PLATA CRAFTEANDO 🔨 Guía de crafteo en 5 pasos: qué fabricar, cuánto cuesta de verdad, en qué ciudad, si usar foco y dónde vender. Con la cuenta completa y precios reales.
 Es el primer vídeo de la serie del camino CRAFT: Crafteo, Reventa, Agricultura, Farmeo y Transporte.
-▶ En YouTube: [PEGA AQUÍ EL ENLACE DEL LARGO]
+▶ En YouTube: https://youtu.be/HHkhCh7KBrg
 💬 ¿Qué camino hago después?
 #AlbionOnline #Albion #Crafteo
