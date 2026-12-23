@@ -70,7 +70,8 @@ img('keider_avatar_recortado',S+.3,h,140,390,260,2,entrada='abajo',dur=.4,sombra
 T('¿DE QUÉ\nFACCIÓN ERES?',h,E,150,50);son('impacto',h,.35)
 for k,n in enumerate(('MARTLOCK','LYMHURST','FORTSTERLING','BRIDGEWATCH','THETFORD','CAERLEON')): img('T8_CAPEITEM_FW_'+n,h+.08*k,E,60+(k%3)*145,300+(k//3)*145,130,5,entrada='golpe',dur=.3,sombra=12)
 img('comentar',h+.5,E,230,610,80,6,entrada='golpe',dur=.3,late=.05)
-add(tipo='audio',src=media('musica_epica_75s.wav'),ini=0,fin=min(73.9,TOTAL),vol=.07,capa=13)
+t=0
+while t<TOTAL-1: add(tipo='audio',src=media('musica_epica_75s.wav'),ini=t,fin=min(t+59.1,TOTAL),vol=.07,capa=13);t+=57.5
 for l in L:
     if l.get('fx') and not l['fx'].get('entrada',1): l['fx'].pop('entrada');l['fx'].pop('dur',None)
 L.sort(key=lambda x:x['ini'])

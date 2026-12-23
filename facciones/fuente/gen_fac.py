@@ -194,7 +194,7 @@ for k,n in enumerate(('MARTLOCK','LYMHURST','FORTSTERLING','BRIDGEWATCH','THETFO
 img('comentar',S+.8,E,430,310,100,6,entrada='golpe',dur=.35,late=.05)
 sus('cierre_sub')
 t=0
-while t<TOTAL-1: add(tipo='audio',src=media('musica_epica_75s.wav'),ini=t,fin=min(t+73.9,TOTAL),vol=.07,capa=13);t+=73.4
+while t<TOTAL-1: add(tipo='audio',src=media('musica_epica_75s.wav'),ini=t,fin=min(t+59.1,TOTAL),vol=.07,capa=13);t+=57.5
 for l in L:
     if l.get('fx') and not l['fx'].get('entrada',1): l['fx'].pop('entrada');l['fx'].pop('dur',None)
 L.sort(key=lambda x:x['ini'])
