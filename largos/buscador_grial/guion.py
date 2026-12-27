@@ -1,0 +1,65 @@
+# Guion "Buscador de grial" (largo). {lo que se ve|lo que se lee en voz}
+G=[
+("miniatura",""),
+("gancho1","Esta es la vara de Avalon: Buscador de grial. Gana casi {6 de cada 10|seis de cada diez} duelos parejos, y hoy te llevas tres builds: una para duelos, otra para cazar en grupo, y otra para farmear."),
+("gancho2","La idea es muy simple: aturdes a tu rival, levantas un muro de energía debajo de él, y se queda clavado. Y cuando se acaba el muro, le levantas otro."),
+("gancho3","Te explico cada habilidad, a qué nivel se desbloquea, cuánto maná gasta, el combo paso a paso, y contra qué armas gana y pierde."),
+("que_es","Buscador de grial es un bastón de combate, de la misma familia que la Vara normal. Es de dos manos, así que no lleva mano secundaria. Las {Q|cu} y las {W|doble u} son las mismas en toda la familia. Lo que la hace especial es la E."),
+("e1","Por eso empezamos por ahí. La E se llama Agitador de almas, y la tienes desde el principio. Golpeas el suelo, y sale una línea de {20|veinte} metros que hace daño. Y encima de esa línea queda un muro de energía."),
+("e2","El muro dura tres segundos y medio. El enemigo que lo toca queda inmovilizado mientras el muro exista. Y si va montado, también lo frena: dos segundos."),
+("e3","Y no se queda ahí: tienes {5|cinco} segundos para lanzarla otra vez. Dos muros seguidos son siete segundos. Eso sí: con un solo muro recarga en {20|veinte} segundos. Con dos, tarda {20|veinte} más."),
+("e4","Dos cuidados. Uno: la línea es larga, pero muy estrecha, solo dos metros. Es fácil fallarla. Dos: inmovilizado no es aturdido. No se puede mover, pero sí te puede pegar."),
+("q1","Ahora la {Q|cu}. Desde el inicio tienes dos. Combo contundente: tres golpes. Los dos primeros ralentizan, y el tercero aturde casi un segundo y medio. Cada golpe gasta solo {3|tres} de maná. Es la mejor para duelos."),
+("q2","Golpes giratorios: giras y le pegas a todos a tu alrededor, mientras caminas. Gasta {5|cinco}. Esa es para farmear. Y al nivel {40|cuarenta} llega Pirueta: corres {8|ocho} metros y empujas a todos los que cruzas. Gasta {7|siete}."),
+("w1","En la {W|doble u} tienes cinco. Danza vendaval, desde el inicio: tres golpes en línea, y si aciertas los tres, corres más y pegas más fuerte. Y al nivel {3|tres}, la más importante: Carrera aturdidora."),
+("w2","Con Carrera aturdidora corres un {30 %|treinta por ciento} más durante {4|cuatro} segundos, y tu primer golpe aturde al enemigo dos segundos. Gasta {14|catorce} de maná, y recarga en {15|quince} segundos."),
+("w3","Al {15|quince}, Oscilación contundente: empujas a todos, y durante {5|cinco} segundos hacen la mitad de daño. Al {70|setenta}, Golpe creciente: lanza por el aire a los que tengas delante. Y al {85|ochenta y cinco}, Separador: inmoviliza a tu objetivo dos segundos, y a los demás jugadores los manda a volar {12|doce} metros."),
+("pas","Las pasivas. Al inicio, Golpe aturdidor: cada {10|diez} auto ataques, un aturdimiento corto. Al {6|seis}, Enérgico: cada auto ataque te devuelve maná. Al {20|veinte}, Drenar sangre: te curas más, cuanto menos vida le quede al rival. Y al {50|cincuenta}, Combate aterrador: cada {8|ocho} auto ataques, tus controles duran más."),
+("secreto","Y aquí está el secreto de esta arma. El muro es estrecho, y tarda medio segundo en salir. Si lo lanzas a un rival que se mueve, lo esquiva. Pero si primero lo aturdes con Carrera aturdidora, no tiene cómo salir."),
+("secreto2","Las cuentas: unos tres segundos aturdido, más dos muros de tres segundos y medio. Bien encadenado, son unos {8|ocho} segundos sin poder escapar. En un duelo, eso es una eternidad."),
+("niveles","¿Y mientras subes? Buena noticia: esta build funciona casi desde el principio. Al nivel {3|tres} ya tienes Carrera aturdidora, y al {20|veinte}, Drenar sangre. Pirueta y Separador son mejoras para después."),
+("b1","Build uno: uno contra uno. No la inventé. Revisé más de {600|seiscientas} victorias en duelos con esta arma, para ver qué llevan puesto los que ganan."),
+("b1_casco","En la cabeza, lo más usado es el Hábito de mago, con Aliento de fuego: quemas a tu rival, y le bajas las resistencias durante {3|tres} segundos. Úsalo cuando ya esté clavado en el muro. De pasiva, Agresión: más daño."),
+("b1_pecho","En el pecho, Armadura de valor, con Retribución: subes tus resistencias, y al que te pegue lo silencias dos segundos. Es perfecta, porque el rival clavado solo puede pegarte. Si te pega, se queda sin habilidades. De pasiva, Autoridad: tus controles duran más."),
+("b1_botas","En los pies, Zapatos de cazador, con Ráfaga. Corres muchísimo más durante {3|tres} segundos, y además tus controles duran un {35 %|treinta y cinco por ciento} más. O sea: con Ráfaga activa, tu Carrera aturdidora pasa de aturdir dos segundos, a casi tres. De pasiva, Mente equilibrada."),
+("b1_capa","La capa es la Capa demoníaca: la lleva más de la mitad de los que ganan. Tu auto ataque abre un charco de lava debajo del rival, que quema durante {5|cinco} segundos. Y claro: si está clavado en el muro, se la come entera. Recarga en un minuto."),
+("b1_comida","De poción, veneno mayor: daño verdadero, y cada golpe tuyo lo ralentiza. Y de comida, guiso de ternera: más daño. En el arma, Combo contundente, Carrera aturdidora, y Drenar sangre."),
+("b1_var","¿Y si no te llega para la Armadura de valor? Usa Armadura de soldado, con Furia: cada golpe que recibes te sube el daño y la duración de tus controles. ¿Prefieres pegar más y aguantar menos? Chaqueta de asesino, que es la segunda más usada."),
+("mana","Hablemos del maná. Tienes {120|ciento veinte}. Un combo completo, con los dos muros, la carrera y los tres golpes, gasta {47|cuarenta y siete}. Con Retribución, {55|cincuenta y cinco}: casi la mitad. Te da para dos rondas, no para tres. Si te quedas corto, cambia Drenar sangre por Enérgico."),
+("combo1","Ahora, el combo. Uno: activa Ráfaga, y enseguida Carrera aturdidora. Llegas volando a tu rival, y tu primer golpe lo aturde. Ese mismo golpe ya le abre la lava de la capa."),
+("combo2","Dos: mientras está aturdido, lanza la E, de cerca, y apuntando al centro. Cuando se acaba el aturdimiento, el muro ya lo tiene clavado."),
+("combo3","Tres: mételo todo ahora. Aliento de fuego, veneno, y Combo contundente. El tercer golpe vuelve a aturdir."),
+("combo4","Cuatro: justo antes de que se acabe el muro, lanza la E otra vez. Y sigue pegando: con poca vida, Drenar sangre te cura mucho."),
+("combo5","¿Te está pegando mucho? Retribución, y lo silencias. ¿Y si se limpia el primer muro? Entonces no tires el segundo enseguida. Guárdalo para cuando gaste su huida: tienes {5|cinco} segundos."),
+("sub_mitad","Si te está sirviendo, suscríbete y dale like. Vamos con las otras dos builds."),
+("b2","Build dos: cazar en grupo pequeño. Aquí esta arma brilla todavía más, porque tu trabajo no es matar. Tu trabajo es que nadie escape. En la {Q|cu}, Pirueta. En la {W|doble u}, Carrera aturdidora. Y de pasiva, Golpe aturdidor."),
+("b2_casco","En la cabeza, Casco de demonio, con Chitón: una nube que silencia a todos más de tres segundos. Y desde hace poco recarga más rápido. Clavados y en silencio, no pueden hacer casi nada. De pasiva, Autoridad."),
+("b2_pecho","En el pecho, Armadura de guardatumbas, con Encadenar alma: enganchas a un enemigo, y a los dos segundos lo arrastras hasta ti, aunque se haya ido a {30|treinta} metros. De pasiva, Autoridad otra vez."),
+("b2_resto","En los pies, los mismos Zapatos de cazador, con Ráfaga y Mente equilibrada. Capa demoníaca, y veneno mayor. Y de comida, bocadillo de ternera, para tener más vida."),
+("b2_rot","La rotación: Ráfaga, Carrera aturdidora, y muro. Si alguien se queda al borde, empújalo con Pirueta. Y después, el segundo muro. Un consejo: el muro es buenísimo en puentes y pasillos, porque ahí nadie lo puede rodear. Y acuérdate: también frena a los que van montados."),
+("b3","Build tres: farmear en modo solitario. En la {Q|cu}, Golpes giratorios, para pegarle a todos a la vez. En la {W|doble u}, Danza vendaval, y cuando llegues al {85|ochenta y cinco}, Separador. De pasiva, Drenar sangre, que te mantiene con vida."),
+("b3_equipo","Hábito de mago, otra vez con Aliento de fuego y Agresión. Chaqueta de mercenario, con Sed de sangre: te curas cada vez que haces daño, y pegándole a un grupo te curas muy rápido. De pasiva, Mente equilibrada. Y los mismos Zapatos de cazador."),
+("b3_resto","De capa, la demoníaca si la tienes, o una normal para empezar. Guiso de ternera, y poción de curación. Y ojo con el maná: Golpes giratorios gasta {5|cinco} cada {3|tres} segundos. Si te quedas seco, cambia a Enérgico."),
+("b3_rot","La rotación: junta a los monstruos, muro para que no se muevan, Aliento de fuego, y a girar. Cuando te baje la vida, Sed de sangre. Con grupos normales, un solo muro basta. Guarda el segundo por si aparece otro jugador."),
+("gana","¿Contra quién gana? A Hacha de guerra, casi {8 de cada 10|ocho de cada diez}. A Arco de guerra y a Lanzasaetas, {7 de cada 10|siete de cada diez}. A Bastón ígneo, dos de cada tres. Y a la Vara normal, casi {6 de cada 10|seis de cada diez}."),
+("pierde","¿Y con quién sufre? Contra Martillo de la tumba ganó {16|dieciséis} de {39|treinta y nueve}. Contra Hoja doble fantasma, {10|diez} de {26|veintiséis}. Y contra Gran bastón de hielo, {6|seis} de {19|diecinueve}. Son pocos duelos, tómalo como una pista."),
+("poder","Y mira el poder de objeto del rival. Con {150|ciento cincuenta} puntos de desventaja, o más, esta arma ganó {59|cincuenta y nueve} de {388|trescientos ochenta y ocho}. Por muy bueno que sea el muro, si te lleva tanto equipo, vete."),
+("errores1","Los errores que más se pagan. Uno: abrir con el muro, sin aturdir antes. Dos: tirar los dos muros seguidos por nervios, y quedarte {40|cuarenta} segundos sin tu mejor habilidad."),
+("errores2","Tres: gastar todo tu daño antes de clavarlo. Y cuatro: olvidar que clavado todavía pega. Contra un arma de cuerpo a cuerpo, puedes alejarte unos pasos y esperar a que recarguen tus cosas."),
+("donde","¿Dónde usarla? En zona azul y amarilla, practica el combo sin arriesgar todo tu equipo. En roja y negra, busca duelos en modo solitario, o ve de cazador con tu grupo, pero lleva solo lo que puedas perder. El {T4|tier cuatro}, con encantamiento, es lo que más llevan los que ganan."),
+("precio","¿Cuánto cuesta? El arma, en {T4|tier cuatro} y en Europa, unos {40.000|cuarenta mil} de plata. Lo caro es el resto: la Capa demoníaca, unos {75.000|setenta y cinco mil}. Y la Armadura de valor pasa de {150.000|ciento cincuenta mil}."),
+("barato","¿Versión barata? Hábito de mago, Armadura de soldado, Zapatos de cazador, y una capa normal. Las cuatro cosas, por unos {10.000|diez mil}. Y conservas lo importante: Ráfaga, Carrera aturdidora, y los dos muros."),
+("parches","¿Y los últimos parches? Combo contundente mejoró: ahora sus dos primeros golpes ralentizan. Pirueta gasta un poco más de maná. Y los bastones de combate perdieron penetración de resiliencia, que se nota en peleas grandes, no en duelos. El muro sigue igual."),
+("resumen","Aquí tienes la build uno completa. Hazle una captura. Y recuerda el orden: Ráfaga, carrera, muro, todo tu daño, y segundo muro."),
+("cierre","¿Te animas a probarla, o te quedas con la Vara normal? Cuéntamelo en los comentarios, y dime qué arma quieres que haga ahora."),
+("cierre_sub","Y suscríbete, que estaré subiendo guías completas de las armas a mi canal de YouTube."),
+]
+import re
+TOK=re.compile(r'\{[^}]*\}[^\s{]*|\S+')
+def tokens(s):
+    out=[]
+    for t in TOK.findall(s):
+        m=re.match(r'\{([^|]*)\|([^}]*)\}(.*)',t)
+        out.append((m[1]+m[3],m[2]+m[3]) if m else (t,t))
+    return out
+def hablado(s): return ' '.join(b for a,b in tokens(s))
