@@ -64,6 +64,7 @@ for i,s in G:
     for a,b in tokens(s):
         n=len(b.split());pares.append((a,W[j][1],W[j+n-1][2]));j+=n
     S=t;A=t+.15;E=A+fin_+(.55 if i in('gancho2','resumen','base_consejo','p1_datos','p2_impuesto','sub_mitad','p4_sin','p5_riesgo','cuenta_aviso') else .3)
+    if i=='b1': E=S+9.19  # duración fija: así no se mueve el resto del vídeo
     V[i]=(S,E,A,pares);t=E
 TOTAL=t+1.2
 u=V['cierre_sub'];V['cierre_sub']=(u[0],TOTAL,u[2],u[3])

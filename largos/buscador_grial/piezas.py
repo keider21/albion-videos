@@ -36,7 +36,7 @@ def pieza(i,item,nom,pct,act,pas,lineas,ids=None,cur=0,tam=38):
     a,sp,n,t=act;hh=166 if lineas else 180;caja(a,E,284,84,640,150,CRAFT,3,entrada='derecha',dur=.35);ico('SPELL_'+sp,a,E,298,98,122);son('pop',a,.5)
     txt('ACTIVA · '+n,a,E,430,98,486,24 if len(n)<22 else 21,AMA,5,True)
     for k,(b,x) in enumerate(t): cajat(x,b,E,434,136+k*44,474,40,19,ORO,4,entrada='derecha',dur=.3);son('pop',b,.35)
-    a,sp,n,t=pas;caja(a,E,284,244,640,70,VERDE,3,entrada='derecha',dur=.35);ico('SPELL_'+sp,a,E,298,250,58);txt('PASIVA · '+n+': '+t,a,E,366,266,548,22 if len(n+t)<36 else 18,CLARO,5,True);son('pop',a,.4)
+    a,sp,n,t=pas;caja(a,E,284,244,640,70,VERDE,3,entrada='derecha',dur=.35);ico('SPELL_'+sp,a,E,298,250,58);txt('PASIVA · '+n+': '+t,a,E,366,266,548,22 if len(n+t)<24 else 19,CLARO,5,True);son('pop',a,.4)
     for b,x,c,fl in lineas: linea(i,b,E,x,284,324,640,56,22,c,fl)
     if ids: tira(ids,S,E,cur)
 def tira(ids,S,E,cur=-1,y=392,s=54):
