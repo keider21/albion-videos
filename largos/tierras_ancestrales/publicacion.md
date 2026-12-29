@@ -6,7 +6,7 @@ Lo pidió Keider. No publicar hasta su OK.
 ## 1. LARGO · YouTube
 
 ### Título
-ESTE PEZ VALE 80.000 🐟 Y TE ESPERA UN DRACO 🐉 | Guía de Tierras Ancestrales | Albion Online
+UN DRACO, UN PEZ DE 80.000 Y TODOS TE BUSCAN 🐉 | Guía de Tierras Ancestrales | Albion Online
 
 ### Descripción
 Hay un pez que se vende por unos 80.000 de plata, un dragón que te puede dejar una pieza de 76.000, y otros jugadores que quieren quitarte las dos cosas. Todo eso está dentro de las Tierras Ancestrales de Albion Online.
@@ -66,7 +66,7 @@ Contenido no oficial. Imágenes de Albion Online © Sandbox Interactive.
 albion online, albion online español, tierras ancestrales albion online, guia tierras ancestrales, ancient lands albion, draco albion online, draco de fuego albion, build tierras ancestrales, build espada ancha albion, build lanza albion, pesca albion online, leyaleta dragontina, piedra angular albion, matadragones albion, albion online pve, albion online pvp, ganar plata albion online, albion online principiantes
 
 ### Miniatura
-miniatura_v2.jpg (en el primer segundo del vídeo sale la primera versión, miniatura.png)
+miniatura_dragones.jpg (pendiente del OK de Keider; en el primer segundo del vídeo sale la primera versión, miniatura.png)
 
 ### Lista de reproducción
 La del camino PvE
