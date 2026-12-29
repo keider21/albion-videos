@@ -6,7 +6,7 @@ Lo pidió Keider. No publicar hasta su OK.
 ## 1. LARGO · YouTube
 
 ### Título
-UN DRACO, UN PEZ DE 80.000 Y TODOS TE BUSCAN 🐉 | Guía de Tierras Ancestrales | Albion Online
+TIERRAS ANCESTRALES: ¿SALES VIVO? 🐉 Dragones, Botín y 2 Builds | Albion Online
 
 ### Descripción
 Hay un pez que se vende por unos 80.000 de plata, un dragón que te puede dejar una pieza de 76.000, y otros jugadores que quieren quitarte las dos cosas. Todo eso está dentro de las Tierras Ancestrales de Albion Online.
@@ -66,10 +66,48 @@ Contenido no oficial. Imágenes de Albion Online © Sandbox Interactive.
 albion online, albion online español, tierras ancestrales albion online, guia tierras ancestrales, ancient lands albion, draco albion online, draco de fuego albion, build tierras ancestrales, build espada ancha albion, build lanza albion, pesca albion online, leyaleta dragontina, piedra angular albion, matadragones albion, albion online pve, albion online pvp, ganar plata albion online, albion online principiantes
 
 ### Miniatura
-miniatura_dragones.jpg (pendiente del OK de Keider; en el primer segundo del vídeo sale la primera versión, miniatura.png)
+miniatura_keider.jpg (la hizo Keider; también sale en el primer segundo del vídeo)
 
 ### Lista de reproducción
 La del camino PvE
 
 ### Comentario fijado
 Extraño Misterioso al lado del Draco: ¿PELEAS ⚔️ o TE VAS 🏃? Dilo aquí 👇
+
+---
+## 2. SHORT · YouTube
+{L} = enlace del largo. No subir ningún Short hasta que Keider lo vea.
+
+### Título
+TIERRAS ANCESTRALES: ¿SALES VIVO? 🐉 Un pez de 80.000 y un Draco | Albion Online
+
+### Descripción
+En las Tierras Ancestrales hay dragones, un pez que vale unos 80.000 de plata y otros jugadores que te lo quieren quitar. Aquí tienes cómo entrar, qué pierdes en cada zona, para qué sirve la Piedra Angular y la regla para ganarle al Draco.
+
+🎥 Vídeo completo, con 2 builds y los 5 ataques del Draco: {L}
+🔔 Suscríbete para más.
+📲 Canal de WhatsApp: https://whatsapp.com/channel/0029VbEMxdk4inokjimMIr0C
+
+💬 ¿Peleas, o te vas?
+
+Contenido no oficial. Imágenes de Albion Online © Sandbox Interactive.
+
+#AlbionOnline #Albion #PvE
+
+### Etiquetas
+albion online, tierras ancestrales albion, draco albion online, pesca albion online, albion online español, albion pve, albion pvp, ganar plata albion
+
+### Miniatura
+miniatura_short.png (también sale en el primer segundo)
+
+---
+## 3. SHORT · TikTok (lo sube Keider; sin enlaces)
+Un dragón, un pez de 80.000 de plata y otro jugador que te lo quiere quitar 🐉 Así son las Tierras Ancestrales: cómo entrar, qué pierdes en cada zona y la regla para ganarle al Draco. El vídeo completo está en mi canal de YouTube. ¿Tú peleas o te vas?
+#albiononline #albion #albiononlineespañol #pve #mmorpg
+
+## 4. SHORT · Facebook, reel
+🐉 TIERRAS ANCESTRALES: ¿SALES VIVO? Dragones, un pez de unos 80.000 de plata y otros jugadores buscándote. Cómo entrar, qué pierdes en cada zona y la regla para ganarle al Draco.
+🎥 Vídeo completo en YouTube: {L}
+📲 WhatsApp: https://whatsapp.com/channel/0029VbEMxdk4inokjimMIr0C
+💬 ¿Peleas o te vas?
+#AlbionOnline #Albion #PvE
