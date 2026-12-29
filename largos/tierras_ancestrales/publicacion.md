@@ -1,0 +1,73 @@
+# Tierras Ancestrales (serie del camino PvE con PvP, con la voz de Keider)
+
+Lo pidió Keider. No publicar hasta su OK.
+
+---
+## 1. LARGO · YouTube
+
+### Título
+MATA AL DRACO Y SAL VIVO 🐉 | Guía de Tierras Ancestrales PvE y PvP | Albion Online
+
+### Descripción
+Un dragón te puede dejar una pieza de 76.000 de plata, un solo pez se vende por unos 80.000, y mientras tanto otro jugador te está buscando. En esta guía te enseño las Tierras Ancestrales en 11 pasos: cómo encontrar el portal, en qué zona no pierdes tu equipo, cómo funcionan las islas y la Piedra Angular, los 5 ataques del Draco y cómo esquivarlos, el Draco de Fuego, dos builds con sus habilidades y pasivas, cómo pelear contra otros jugadores, dónde pescar, qué vale plata y cuándo salir.
+
+Es un vídeo del camino PvE, de la serie de los tres caminos de Albion, y este lleva también mucho PvP. Si empiezas en modo solitario, mira antes esta guía: https://youtu.be/nq131ASHBds
+
+⏱️ Capítulos
+0:00 Un dragón, un pez y un rival
+0:27 El camino PvE con PvP
+0:38 Qué son las Tierras Ancestrales
+1:06 Paso 1: la entrada
+1:48 Paso 2: zona naranja o negra
+2:35 El tope de poder, explicado
+3:12 Repaso rápido
+3:22 Paso 3: islas y Piedra Angular
+4:56 Paso 4: Esencia Espiritual
+5:53 Paso 5: el Draco y sus 5 ataques
+7:24 Paso 6: el Draco de Fuego
+7:53 Segundo repaso
+8:04 Paso 7: el equipo
+8:11 Build 1: Espada ancha
+9:58 Build 2: Lanza
+11:16 Grupo de cinco y Poción Guardavida
+11:49 Paso 8: contra otro jugador
+12:42 Paso 9: la pesca
+13:30 Paso 10: qué vale plata
+14:22 Paso 11: cuándo salir
+14:47 4 errores que cuestan caro
+15:02 Tu plan para hoy
+
+🗡️ Build 1 (barata, unos 124.000 en 4.2)
+Espada ancha y Antorcha: Golpe heroico, Ciclón de cuchillas (contra jugadores: Interrumpir o Golpe fugaz), Golpe poderoso y Cortes profundos
+Casco de guardián: Escudo de emergencia y Dureza
+Chaqueta de mercenario: Sed de sangre y Mente equilibrada
+Zapatos de asesino: Corte veloz y Mente equilibrada
+Capa normal, guiso de ternera y poción de curación
+
+🔱 Build 2 (para cazar)
+Lanza y Antorcha: Golpe acuchillador, Lisiar o Empalador, Carga temeraria y Drenar sangre
+Casco de guardián: Escudo de emergencia y Dureza
+Chaqueta de asesino: Emboscada y Mente equilibrada
+Zapatos de asesino: Sprint vigorizante y Mente equilibrada
+Capa de muerto viviente
+
+📊 Los precios son de Europa y cambian cada día: mira siempre los de tu servidor.
+Contenido no oficial. Imágenes de Albion Online © Sandbox Interactive.
+
+📲 Sigue el canal de RediekYT Albion Online en WhatsApp: https://whatsapp.com/channel/0029VbEMxdk4inokjimMIr0C
+
+💬 Si te cruzas con un Extraño Misterioso al lado del Draco, ¿peleas o te vas?
+
+#AlbionOnline #Albion #PvE
+
+### Etiquetas
+albion online, albion online español, tierras ancestrales albion online, guia tierras ancestrales, ancient lands albion, draco albion online, draco de fuego albion, build tierras ancestrales, build espada ancha albion, build lanza albion, pesca albion online, leyaleta dragontina, piedra angular albion, matadragones albion, albion online pve, albion online pvp, ganar plata albion online, albion online principiantes
+
+### Miniatura
+miniatura.png (también sale en el primer segundo del vídeo)
+
+### Lista de reproducción
+La del camino PvE
+
+### Comentario fijado
+Extraño Misterioso al lado del Draco: ¿PELEAS ⚔️ o TE VAS 🏃? Dilo aquí 👇
