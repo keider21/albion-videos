@@ -6,10 +6,12 @@ Lo pidió Keider. No publicar hasta su OK.
 ## 1. LARGO · YouTube
 
 ### Título
-MATA AL DRACO Y SAL VIVO 🐉 | Guía de Tierras Ancestrales PvE y PvP | Albion Online
+ESTE PEZ VALE 80.000 🐟 Y TE ESPERA UN DRACO 🐉 | Guía de Tierras Ancestrales | Albion Online
 
 ### Descripción
-Un dragón te puede dejar una pieza de 76.000 de plata, un solo pez se vende por unos 80.000, y mientras tanto otro jugador te está buscando. En esta guía te enseño las Tierras Ancestrales en 11 pasos: cómo encontrar el portal, en qué zona no pierdes tu equipo, cómo funcionan las islas y la Piedra Angular, los 5 ataques del Draco y cómo esquivarlos, el Draco de Fuego, dos builds con sus habilidades y pasivas, cómo pelear contra otros jugadores, dónde pescar, qué vale plata y cuándo salir.
+Hay un pez que se vende por unos 80.000 de plata, un dragón que te puede dejar una pieza de 76.000, y otros jugadores que quieren quitarte las dos cosas. Todo eso está dentro de las Tierras Ancestrales de Albion Online.
+
+En esta guía te enseño en 11 pasos cómo entrar, en qué zona no pierdes tu equipo, cómo pasar de isla con la Piedra Angular, cómo esquivar los 5 ataques del Draco, dos builds con todas sus habilidades y pasivas, cómo pelear contra otros jugadores, dónde pescar, qué vale plata y cuándo salir vivo.
 
 Es un vídeo del camino PvE, de la serie de los tres caminos de Albion, y este lleva también mucho PvP. Si empiezas en modo solitario, mira antes esta guía: https://youtu.be/nq131ASHBds
 
@@ -64,7 +66,7 @@ Contenido no oficial. Imágenes de Albion Online © Sandbox Interactive.
 albion online, albion online español, tierras ancestrales albion online, guia tierras ancestrales, ancient lands albion, draco albion online, draco de fuego albion, build tierras ancestrales, build espada ancha albion, build lanza albion, pesca albion online, leyaleta dragontina, piedra angular albion, matadragones albion, albion online pve, albion online pvp, ganar plata albion online, albion online principiantes
 
 ### Miniatura
-miniatura.png (también sale en el primer segundo del vídeo)
+miniatura_v2.jpg (en el primer segundo del vídeo sale la primera versión, miniatura.png)
 
 ### Lista de reproducción
 La del camino PvE
